@@ -3,119 +3,7 @@
     "404": null,
     "url": "https://oscar.service-civique.gouv.fr",
     "http": {
-      "scan": {
-        "algorithmVersion": 4,
-        "grade": "C",
-        "error": null,
-        "score": 50,
-        "statusCode": 200,
-        "testsFailed": 3,
-        "testsPassed": 7,
-        "testsQuantity": 10,
-        "responseHeaders": {
-          "accept-ranges": "bytes",
-          "content-length": "1618",
-          "content-type": "text/html",
-          "date": "Sun, 22 Nov 2026 05:14:14 GMT",
-          "etag": "\"d59df6db416cdd1:0\"",
-          "last-modified": "Wed, 04 Nov 2026 09:50:01 GMT",
-          "server": "Microsoft-IIS/8.5",
-          "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
-          "x-powered-by": "ASP.NET",
-          "connection": "close"
-        }
-      },
-      "tests": {
-        "content-security-policy": {
-          "expectation": "csp-implemented-with-no-unsafe",
-          "pass": false,
-          "result": "csp-not-implemented",
-          "scoreModifier": -25,
-          "data": null,
-          "http": false,
-          "meta": false,
-          "policy": null,
-          "numPolicies": 0
-        },
-        "cookies": {
-          "expectation": "cookies-secure-with-httponly-sessions",
-          "pass": true,
-          "result": "cookies-not-found",
-          "scoreModifier": 0,
-          "data": null,
-          "sameSite": false
-        },
-        "cross-origin-resource-sharing": {
-          "expectation": "cross-origin-resource-sharing-not-implemented",
-          "pass": true,
-          "result": "cross-origin-resource-sharing-not-implemented",
-          "scoreModifier": 0,
-          "data": null
-        },
-        "redirection": {
-          "expectation": "redirection-to-https",
-          "pass": true,
-          "result": "redirection-to-https",
-          "scoreModifier": 0,
-          "destination": "https://oscar.service-civique.gouv.fr/",
-          "redirects": true,
-          "route": [
-            "http://oscar.service-civique.gouv.fr/",
-            "https://oscar.service-civique.gouv.fr/"
-          ],
-          "statusCode": 200
-        },
-        "referrer-policy": {
-          "expectation": "referrer-policy-private",
-          "pass": true,
-          "result": "referrer-policy-not-implemented",
-          "scoreModifier": 0,
-          "data": null,
-          "http": false,
-          "meta": false
-        },
-        "strict-transport-security": {
-          "expectation": "hsts-implemented-max-age-at-least-six-months",
-          "pass": true,
-          "result": "hsts-implemented-max-age-at-least-six-months",
-          "scoreModifier": 0,
-          "data": "max-age=31536000; includeSubDomains; preload",
-          "includeSubDomains": true,
-          "maxAge": 31536000,
-          "preload": true,
-          "preloaded": false
-        },
-        "subresource-integrity": {
-          "expectation": "sri-implemented-and-external-scripts-loaded-securely",
-          "pass": true,
-          "result": "sri-not-implemented-but-no-scripts-loaded",
-          "scoreModifier": 0,
-          "data": {}
-        },
-        "x-content-type-options": {
-          "expectation": "x-content-type-options-nosniff",
-          "pass": false,
-          "result": "x-content-type-options-not-implemented",
-          "scoreModifier": -5,
-          "data": null
-        },
-        "x-frame-options": {
-          "expectation": "x-frame-options-sameorigin-or-deny",
-          "pass": false,
-          "result": "x-frame-options-not-implemented",
-          "scoreModifier": -20,
-          "data": null
-        },
-        "cross-origin-resource-policy": {
-          "expectation": "corp-implemented-with-same-site",
-          "pass": true,
-          "result": "corp-not-implemented",
-          "scoreModifier": 0,
-          "data": null,
-          "http": false,
-          "meta": false
-        }
-      }
+      "error": "The site seems to be down."
     },
     "updownio": null,
     "nmap": {
@@ -1286,15 +1174,10 @@
       "trackers": [],
       "cookies": [],
       "headers": {
-        "accept-ranges": "bytes",
-        "content-length": "1618",
-        "content-type": "text/html",
-        "date": "Sun, 22 Nov 2026 05:14:28 GMT",
-        "etag": "\"d59df6db416cdd1:0\"",
-        "last-modified": "Wed, 04 Nov 2026 09:50:01 GMT",
-        "server": "Microsoft-IIS/8.5",
-        "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
-        "x-powered-by": "ASP.NET"
+        "content-length": "24",
+        "content-type": "text/plain; charset=UTF-8",
+        "date": "Sun, 29 Nov 2026 05:48:09 GMT",
+        "x-ogo-error": "dial tcp IP:443: i/o timeout"
       },
       "endpoints": [
         {
@@ -1519,729 +1402,9 @@
         "extracted-results": [
           "63fd5c77-a88a-424e-84a1-6aa0687fec4b"
         ],
-        "ip": "20.190.155.2",
-        "timestamp": "2026-11-22T05:17:43.691828093Z",
+        "ip": "40.126.62.129",
+        "timestamp": "2026-11-29T05:49:59.25028185Z",
         "curl-command": "curl -X 'GET' -d '' -H 'Cookie: ***' -H 'Host: login.microsoftonline.com' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://login.microsoftonline.com:443/service-civique.gouv.fr/v2.0/.well-known/openid-configuration'",
-        "matcher-status": true
-      },
-      {
-        "template": "http/misconfiguration/http-missing-security-headers.yaml",
-        "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
-        "template-id": "http-missing-security-headers",
-        "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
-        "info": {
-          "name": "HTTP Missing Security Headers",
-          "author": [
-            "socketz",
-            "geeknik",
-            "g4l1t0",
-            "convisoappsec",
-            "kurohost",
-            "dawid-czarnecki",
-            "forgedhallpass",
-            "jub0bs",
-            "userdehghani",
-            "celbahraoui",
-            "safejulian"
-          ],
-          "tags": [
-            "misconfig",
-            "headers",
-            "generic",
-            "vuln"
-          ],
-          "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
-          "severity": "info",
-          "metadata": {
-            "max-request": 1
-          },
-          "classification": {
-            "cve-id": null,
-            "cwe-id": [
-              "cwe-693"
-            ]
-          }
-        },
-        "matcher-name": "strict-transport-security",
-        "type": "http",
-        "host": "oscar.service-civique.gouv.fr",
-        "port": "443",
-        "scheme": "https",
-        "url": "https://oscar.service-civique.gouv.fr",
-        "matched-at": "https://oscar.service-civique.gouv.fr",
-        "ip": "37.59.251.196",
-        "timestamp": "2026-11-22T05:18:11.984169204Z",
-        "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://oscar.service-civique.gouv.fr'",
-        "matcher-status": true
-      },
-      {
-        "template": "http/misconfiguration/http-missing-security-headers.yaml",
-        "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
-        "template-id": "http-missing-security-headers",
-        "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
-        "info": {
-          "name": "HTTP Missing Security Headers",
-          "author": [
-            "socketz",
-            "geeknik",
-            "g4l1t0",
-            "convisoappsec",
-            "kurohost",
-            "dawid-czarnecki",
-            "forgedhallpass",
-            "jub0bs",
-            "userdehghani",
-            "celbahraoui",
-            "safejulian"
-          ],
-          "tags": [
-            "misconfig",
-            "headers",
-            "generic",
-            "vuln"
-          ],
-          "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
-          "severity": "info",
-          "metadata": {
-            "max-request": 1
-          },
-          "classification": {
-            "cve-id": null,
-            "cwe-id": [
-              "cwe-693"
-            ]
-          }
-        },
-        "matcher-name": "content-security-policy",
-        "type": "http",
-        "host": "oscar.service-civique.gouv.fr",
-        "port": "443",
-        "scheme": "https",
-        "url": "https://oscar.service-civique.gouv.fr",
-        "matched-at": "https://oscar.service-civique.gouv.fr",
-        "ip": "37.59.251.196",
-        "timestamp": "2026-11-22T05:18:11.984282705Z",
-        "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://oscar.service-civique.gouv.fr'",
-        "matcher-status": true
-      },
-      {
-        "template": "http/misconfiguration/http-missing-security-headers.yaml",
-        "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
-        "template-id": "http-missing-security-headers",
-        "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
-        "info": {
-          "name": "HTTP Missing Security Headers",
-          "author": [
-            "socketz",
-            "geeknik",
-            "g4l1t0",
-            "convisoappsec",
-            "kurohost",
-            "dawid-czarnecki",
-            "forgedhallpass",
-            "jub0bs",
-            "userdehghani",
-            "celbahraoui",
-            "safejulian"
-          ],
-          "tags": [
-            "misconfig",
-            "headers",
-            "generic",
-            "vuln"
-          ],
-          "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
-          "severity": "info",
-          "metadata": {
-            "max-request": 1
-          },
-          "classification": {
-            "cve-id": null,
-            "cwe-id": [
-              "cwe-693"
-            ]
-          }
-        },
-        "matcher-name": "permissions-policy",
-        "type": "http",
-        "host": "oscar.service-civique.gouv.fr",
-        "port": "443",
-        "scheme": "https",
-        "url": "https://oscar.service-civique.gouv.fr",
-        "matched-at": "https://oscar.service-civique.gouv.fr",
-        "ip": "37.59.251.196",
-        "timestamp": "2026-11-22T05:18:11.984361694Z",
-        "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://oscar.service-civique.gouv.fr'",
-        "matcher-status": true
-      },
-      {
-        "template": "http/misconfiguration/http-missing-security-headers.yaml",
-        "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
-        "template-id": "http-missing-security-headers",
-        "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
-        "info": {
-          "name": "HTTP Missing Security Headers",
-          "author": [
-            "socketz",
-            "geeknik",
-            "g4l1t0",
-            "convisoappsec",
-            "kurohost",
-            "dawid-czarnecki",
-            "forgedhallpass",
-            "jub0bs",
-            "userdehghani",
-            "celbahraoui",
-            "safejulian"
-          ],
-          "tags": [
-            "misconfig",
-            "headers",
-            "generic",
-            "vuln"
-          ],
-          "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
-          "severity": "info",
-          "metadata": {
-            "max-request": 1
-          },
-          "classification": {
-            "cve-id": null,
-            "cwe-id": [
-              "cwe-693"
-            ]
-          }
-        },
-        "matcher-name": "x-frame-options",
-        "type": "http",
-        "host": "oscar.service-civique.gouv.fr",
-        "port": "443",
-        "scheme": "https",
-        "url": "https://oscar.service-civique.gouv.fr",
-        "matched-at": "https://oscar.service-civique.gouv.fr",
-        "ip": "37.59.251.196",
-        "timestamp": "2026-11-22T05:18:11.984448194Z",
-        "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://oscar.service-civique.gouv.fr'",
-        "matcher-status": true
-      },
-      {
-        "template": "http/misconfiguration/http-missing-security-headers.yaml",
-        "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
-        "template-id": "http-missing-security-headers",
-        "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
-        "info": {
-          "name": "HTTP Missing Security Headers",
-          "author": [
-            "socketz",
-            "geeknik",
-            "g4l1t0",
-            "convisoappsec",
-            "kurohost",
-            "dawid-czarnecki",
-            "forgedhallpass",
-            "jub0bs",
-            "userdehghani",
-            "celbahraoui",
-            "safejulian"
-          ],
-          "tags": [
-            "misconfig",
-            "headers",
-            "generic",
-            "vuln"
-          ],
-          "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
-          "severity": "info",
-          "metadata": {
-            "max-request": 1
-          },
-          "classification": {
-            "cve-id": null,
-            "cwe-id": [
-              "cwe-693"
-            ]
-          }
-        },
-        "matcher-name": "x-content-type-options",
-        "type": "http",
-        "host": "oscar.service-civique.gouv.fr",
-        "port": "443",
-        "scheme": "https",
-        "url": "https://oscar.service-civique.gouv.fr",
-        "matched-at": "https://oscar.service-civique.gouv.fr",
-        "ip": "37.59.251.196",
-        "timestamp": "2026-11-22T05:18:11.984530197Z",
-        "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://oscar.service-civique.gouv.fr'",
-        "matcher-status": true
-      },
-      {
-        "template": "http/misconfiguration/http-missing-security-headers.yaml",
-        "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
-        "template-id": "http-missing-security-headers",
-        "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
-        "info": {
-          "name": "HTTP Missing Security Headers",
-          "author": [
-            "socketz",
-            "geeknik",
-            "g4l1t0",
-            "convisoappsec",
-            "kurohost",
-            "dawid-czarnecki",
-            "forgedhallpass",
-            "jub0bs",
-            "userdehghani",
-            "celbahraoui",
-            "safejulian"
-          ],
-          "tags": [
-            "misconfig",
-            "headers",
-            "generic",
-            "vuln"
-          ],
-          "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
-          "severity": "info",
-          "metadata": {
-            "max-request": 1
-          },
-          "classification": {
-            "cve-id": null,
-            "cwe-id": [
-              "cwe-693"
-            ]
-          }
-        },
-        "matcher-name": "x-permitted-cross-domain-policies",
-        "type": "http",
-        "host": "oscar.service-civique.gouv.fr",
-        "port": "443",
-        "scheme": "https",
-        "url": "https://oscar.service-civique.gouv.fr",
-        "matched-at": "https://oscar.service-civique.gouv.fr",
-        "ip": "37.59.251.196",
-        "timestamp": "2026-11-22T05:18:11.984609978Z",
-        "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://oscar.service-civique.gouv.fr'",
-        "matcher-status": true
-      },
-      {
-        "template": "http/misconfiguration/http-missing-security-headers.yaml",
-        "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
-        "template-id": "http-missing-security-headers",
-        "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
-        "info": {
-          "name": "HTTP Missing Security Headers",
-          "author": [
-            "socketz",
-            "geeknik",
-            "g4l1t0",
-            "convisoappsec",
-            "kurohost",
-            "dawid-czarnecki",
-            "forgedhallpass",
-            "jub0bs",
-            "userdehghani",
-            "celbahraoui",
-            "safejulian"
-          ],
-          "tags": [
-            "misconfig",
-            "headers",
-            "generic",
-            "vuln"
-          ],
-          "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
-          "severity": "info",
-          "metadata": {
-            "max-request": 1
-          },
-          "classification": {
-            "cve-id": null,
-            "cwe-id": [
-              "cwe-693"
-            ]
-          }
-        },
-        "matcher-name": "cross-origin-embedder-policy",
-        "type": "http",
-        "host": "oscar.service-civique.gouv.fr",
-        "port": "443",
-        "scheme": "https",
-        "url": "https://oscar.service-civique.gouv.fr",
-        "matched-at": "https://oscar.service-civique.gouv.fr",
-        "ip": "37.59.251.196",
-        "timestamp": "2026-11-22T05:18:11.984687514Z",
-        "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://oscar.service-civique.gouv.fr'",
-        "matcher-status": true
-      },
-      {
-        "template": "http/misconfiguration/http-missing-security-headers.yaml",
-        "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
-        "template-id": "http-missing-security-headers",
-        "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
-        "info": {
-          "name": "HTTP Missing Security Headers",
-          "author": [
-            "socketz",
-            "geeknik",
-            "g4l1t0",
-            "convisoappsec",
-            "kurohost",
-            "dawid-czarnecki",
-            "forgedhallpass",
-            "jub0bs",
-            "userdehghani",
-            "celbahraoui",
-            "safejulian"
-          ],
-          "tags": [
-            "misconfig",
-            "headers",
-            "generic",
-            "vuln"
-          ],
-          "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
-          "severity": "info",
-          "metadata": {
-            "max-request": 1
-          },
-          "classification": {
-            "cve-id": null,
-            "cwe-id": [
-              "cwe-693"
-            ]
-          }
-        },
-        "matcher-name": "cross-origin-opener-policy",
-        "type": "http",
-        "host": "oscar.service-civique.gouv.fr",
-        "port": "443",
-        "scheme": "https",
-        "url": "https://oscar.service-civique.gouv.fr",
-        "matched-at": "https://oscar.service-civique.gouv.fr",
-        "ip": "37.59.251.196",
-        "timestamp": "2026-11-22T05:18:11.984767204Z",
-        "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://oscar.service-civique.gouv.fr'",
-        "matcher-status": true
-      },
-      {
-        "template": "http/misconfiguration/http-missing-security-headers.yaml",
-        "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
-        "template-id": "http-missing-security-headers",
-        "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
-        "info": {
-          "name": "HTTP Missing Security Headers",
-          "author": [
-            "socketz",
-            "geeknik",
-            "g4l1t0",
-            "convisoappsec",
-            "kurohost",
-            "dawid-czarnecki",
-            "forgedhallpass",
-            "jub0bs",
-            "userdehghani",
-            "celbahraoui",
-            "safejulian"
-          ],
-          "tags": [
-            "misconfig",
-            "headers",
-            "generic",
-            "vuln"
-          ],
-          "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
-          "severity": "info",
-          "metadata": {
-            "max-request": 1
-          },
-          "classification": {
-            "cve-id": null,
-            "cwe-id": [
-              "cwe-693"
-            ]
-          }
-        },
-        "matcher-name": "referrer-policy",
-        "type": "http",
-        "host": "oscar.service-civique.gouv.fr",
-        "port": "443",
-        "scheme": "https",
-        "url": "https://oscar.service-civique.gouv.fr",
-        "matched-at": "https://oscar.service-civique.gouv.fr",
-        "ip": "37.59.251.196",
-        "timestamp": "2026-11-22T05:18:11.984871361Z",
-        "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://oscar.service-civique.gouv.fr'",
-        "matcher-status": true
-      },
-      {
-        "template": "http/misconfiguration/http-missing-security-headers.yaml",
-        "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
-        "template-id": "http-missing-security-headers",
-        "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
-        "info": {
-          "name": "HTTP Missing Security Headers",
-          "author": [
-            "socketz",
-            "geeknik",
-            "g4l1t0",
-            "convisoappsec",
-            "kurohost",
-            "dawid-czarnecki",
-            "forgedhallpass",
-            "jub0bs",
-            "userdehghani",
-            "celbahraoui",
-            "safejulian"
-          ],
-          "tags": [
-            "misconfig",
-            "headers",
-            "generic",
-            "vuln"
-          ],
-          "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
-          "severity": "info",
-          "metadata": {
-            "max-request": 1
-          },
-          "classification": {
-            "cve-id": null,
-            "cwe-id": [
-              "cwe-693"
-            ]
-          }
-        },
-        "matcher-name": "cross-origin-resource-policy",
-        "type": "http",
-        "host": "oscar.service-civique.gouv.fr",
-        "port": "443",
-        "scheme": "https",
-        "url": "https://oscar.service-civique.gouv.fr",
-        "matched-at": "https://oscar.service-civique.gouv.fr",
-        "ip": "37.59.251.196",
-        "timestamp": "2026-11-22T05:18:11.984942548Z",
-        "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://oscar.service-civique.gouv.fr'",
-        "matcher-status": true
-      },
-      {
-        "template": "dns/mx-fingerprint.yaml",
-        "template-url": "https://cloud.projectdiscovery.io/public/mx-fingerprint",
-        "template-id": "mx-fingerprint",
-        "template-path": "/home/runner/nuclei-templates/dns/mx-fingerprint.yaml",
-        "info": {
-          "name": "MX Record Detection",
-          "author": [
-            "pdteam"
-          ],
-          "tags": [
-            "dns",
-            "mx",
-            "discovery"
-          ],
-          "description": "An MX record was detected. MX records direct emails to a mail exchange server.",
-          "reference": [
-            "https://www.cloudflare.com/learning/dns/dns-records/dns-mx-record/",
-            "https://mxtoolbox.com/"
-          ],
-          "severity": "info",
-          "metadata": {
-            "max-request": 1
-          },
-          "classification": {
-            "cve-id": null,
-            "cwe-id": [
-              "cwe-200"
-            ]
-          }
-        },
-        "type": "dns",
-        "host": "oscar.service-civique.gouv.fr",
-        "matched-at": "oscar.service-civique.gouv.fr",
-        "extracted-results": [
-          "0 mx-front-zi-du.adc.education.fr."
-        ],
-        "timestamp": "2026-11-22T05:18:26.350472841Z",
-        "matcher-status": true
-      },
-      {
-        "template": "dns/spf-record-detect.yaml",
-        "template-url": "https://cloud.projectdiscovery.io/public/spf-record-detect",
-        "template-id": "spf-record-detect",
-        "template-path": "/home/runner/nuclei-templates/dns/spf-record-detect.yaml",
-        "info": {
-          "name": "SPF Record - Detection",
-          "author": [
-            "rxerium"
-          ],
-          "tags": [
-            "dns",
-            "spf",
-            "discovery"
-          ],
-          "description": "An SPF TXT record was detected\n",
-          "reference": [
-            "https://www.mimecast.com/content/how-to-create-an-spf-txt-record"
-          ],
-          "severity": "info",
-          "metadata": {
-            "max-request": 1
-          }
-        },
-        "type": "dns",
-        "host": "oscar.service-civique.gouv.fr",
-        "matched-at": "oscar.service-civique.gouv.fr",
-        "extracted-results": [
-          "v=spf1 ip4:178.32.192.69 -all\""
-        ],
-        "timestamp": "2026-11-22T05:18:26.357717643Z",
-        "matcher-status": true
-      },
-      {
-        "template": "dns/txt-fingerprint.yaml",
-        "template-url": "https://cloud.projectdiscovery.io/public/txt-fingerprint",
-        "template-id": "txt-fingerprint",
-        "template-path": "/home/runner/nuclei-templates/dns/txt-fingerprint.yaml",
-        "info": {
-          "name": "DNS TXT Record Detected",
-          "author": [
-            "pdteam"
-          ],
-          "tags": [
-            "dns",
-            "txt",
-            "discovery"
-          ],
-          "description": "A DNS TXT record was detected. The TXT record lets a domain admin leave notes on a DNS server.",
-          "reference": [
-            "https://www.netspi.com/blog/technical/network-penetration-testing/analyzing-dns-txt-records-to-fingerprint-service-providers/"
-          ],
-          "severity": "info",
-          "metadata": {
-            "max-request": 1
-          },
-          "classification": {
-            "cve-id": null,
-            "cwe-id": [
-              "cwe-200"
-            ]
-          }
-        },
-        "type": "dns",
-        "host": "oscar.service-civique.gouv.fr",
-        "matched-at": "oscar.service-civique.gouv.fr",
-        "extracted-results": [
-          "\"v=spf1 ip4:178.32.192.69 -all\""
-        ],
-        "timestamp": "2026-11-22T05:18:26.357814289Z",
-        "matcher-status": true
-      },
-      {
-        "template": "ssl/detect-ssl-issuer.yaml",
-        "template-url": "https://cloud.projectdiscovery.io/public/ssl-issuer",
-        "template-id": "ssl-issuer",
-        "template-path": "/home/runner/nuclei-templates/ssl/detect-ssl-issuer.yaml",
-        "info": {
-          "name": "Detect SSL Certificate Issuer",
-          "author": [
-            "lingtren"
-          ],
-          "tags": [
-            "ssl",
-            "tls",
-            "discovery"
-          ],
-          "description": "Extract the issuer's organization from the target's certificate. Issuers are entities which sign and distribute certificates.\n",
-          "severity": "info",
-          "metadata": {
-            "max-request": 1
-          }
-        },
-        "type": "ssl",
-        "host": "oscar.service-civique.gouv.fr",
-        "port": "443",
-        "matched-at": "oscar.service-civique.gouv.fr:443",
-        "extracted-results": [
-          "Let's Encrypt"
-        ],
-        "ip": "37.59.251.196",
-        "timestamp": "2026-11-22T05:18:26.544222938Z",
-        "matcher-status": true
-      },
-      {
-        "template": "ssl/ssl-dns-names.yaml",
-        "template-url": "https://cloud.projectdiscovery.io/public/ssl-dns-names",
-        "template-id": "ssl-dns-names",
-        "template-path": "/home/runner/nuclei-templates/ssl/ssl-dns-names.yaml",
-        "info": {
-          "name": "SSL DNS Names",
-          "author": [
-            "pdteam"
-          ],
-          "tags": [
-            "ssl",
-            "tls",
-            "vuln"
-          ],
-          "description": "Extract the Subject Alternative Name (SAN) from the target's certificate. SAN facilitates the usage of additional hostnames with the same certificate.\n",
-          "severity": "info",
-          "metadata": {
-            "max-request": 1
-          }
-        },
-        "type": "ssl",
-        "host": "oscar.service-civique.gouv.fr",
-        "port": "443",
-        "matched-at": "oscar.service-civique.gouv.fr:443",
-        "extracted-results": [
-          "oscar.service-civique.gouv.fr"
-        ],
-        "ip": "37.59.251.196",
-        "timestamp": "2026-11-22T05:18:26.544377951Z",
-        "matcher-status": true
-      },
-      {
-        "template": "dns/aaaa-fingerprint.yaml",
-        "template-url": "https://cloud.projectdiscovery.io/public/aaaa-fingerprint",
-        "template-id": "aaaa-fingerprint",
-        "template-path": "/home/runner/nuclei-templates/dns/aaaa-fingerprint.yaml",
-        "info": {
-          "name": "AAAA Record - IPv6 Detection",
-          "author": [
-            "rxerium"
-          ],
-          "tags": [
-            "dns",
-            "aaaa",
-            "ipv6",
-            "discovery"
-          ],
-          "description": "An AAAA record was detected. AAAA records are used to map domain names to IPv6 addresses.\n",
-          "reference": [
-            "https://www.cloudflare.com/learning/dns/dns-records/dns-aaaa-record/",
-            "https://en.wikipedia.org/wiki/IPv6_address"
-          ],
-          "severity": "info",
-          "metadata": {
-            "max-request": 1
-          },
-          "classification": {
-            "cve-id": null,
-            "cwe-id": [
-              "cwe-200"
-            ]
-          }
-        },
-        "type": "dns",
-        "host": "oscar.service-civique.gouv.fr",
-        "matched-at": "oscar.service-civique.gouv.fr",
-        "extracted-results": [
-          "2001:41d0:303:f29c::1",
-          "2001:41d0:b00:d500::251",
-          "2001:41d0:203:9faf::1",
-          "2001:41d0:b00:d500::252"
-        ],
-        "timestamp": "2026-11-22T05:18:26.667191567Z",
         "matcher-status": true
       }
     ],
@@ -2408,7 +1571,6 @@
     "sonarcloud": null,
     "dsfr": null,
     "summary": {
-      "httpGrade": "C",
       "nmapGrade": "A",
       "nmapOpenPortsCount": 2,
       "nmapOpenPortsGrade": "A",
@@ -2436,7 +1598,155 @@
     "404": null,
     "url": "https://elisa.service-civique.gouv.fr",
     "http": {
-      "error": "The site seems to be down."
+      "scan": {
+        "algorithmVersion": 4,
+        "grade": "C-",
+        "error": null,
+        "score": 45,
+        "statusCode": 200,
+        "testsFailed": 4,
+        "testsPassed": 6,
+        "testsQuantity": 10,
+        "responseHeaders": {
+          "max-forwards": "20",
+          "via": "1.1 leto-p ()",
+          "connection": "close",
+          "x-correlationid": "Id-40bc0b6b06d15bc7b63bb70d 0; Id-40bc0b6b8eb81f08f4928988 0",
+          "cache-control": "no-cache",
+          "date": "Sun, 29 Nov 2026 05:46:40 GMT",
+          "last-modified": "Wed, 31 May 2023 08:41:50 GMT",
+          "pragma": "no-cache",
+          "set-cookie": [
+            "api-gateway-8380=169351084.48160.0000; path=/; Httponly",
+            "civiq=186128300.48160.0000; path=/; Httponly; Secure",
+            "TS01c3b0f5=01b74c0fddb4355bca16ddd3415d841c4bdc569c9958cce1e8f9cc80bc2965e168c34ed2adf0443076bb96f322fb30259169edb848; Path=/; Domain=.elisa.service-civique.gouv.fr; Secure; HttpOnly",
+            "TS01c3b0f5026=01c5582115bfb8139e2c33d44d7d555d09b4ccff3f46ccb6c8712cdb51e896ec378214319341ed9b88584917a837122a64a948a229ab36d48fab5d59d49c75c7dacff19db8; Path=/; Domain=.elisa.service-civique.gouv.fr; Secure; HttpOnly"
+          ],
+          "content-type": "text/html",
+          "strict-transport-security": "max-age=31536000; includeSubDomains",
+          "transfer-encoding": "chunked"
+        }
+      },
+      "tests": {
+        "content-security-policy": {
+          "expectation": "csp-implemented-with-no-unsafe",
+          "pass": false,
+          "result": "csp-not-implemented",
+          "scoreModifier": -25,
+          "data": null,
+          "http": false,
+          "meta": false,
+          "policy": null,
+          "numPolicies": 0
+        },
+        "cookies": {
+          "expectation": "cookies-secure-with-httponly-sessions",
+          "pass": false,
+          "result": "cookies-without-secure-flag-but-protected-by-hsts",
+          "scoreModifier": -5,
+          "data": {
+            "api-gateway-8380": {
+              "domain": "elisa.service-civique.gouv.fr",
+              "httponly": true,
+              "path": "/",
+              "port": null
+            },
+            "civiq": {
+              "domain": "elisa.service-civique.gouv.fr",
+              "httponly": true,
+              "path": "/",
+              "port": null,
+              "secure": true
+            },
+            "TS01c3b0f5": {
+              "domain": "elisa.service-civique.gouv.fr",
+              "httponly": true,
+              "path": "/",
+              "port": null,
+              "secure": true
+            },
+            "TS01c3b0f5026": {
+              "domain": "elisa.service-civique.gouv.fr",
+              "httponly": true,
+              "path": "/",
+              "port": null,
+              "secure": true
+            }
+          },
+          "sameSite": false
+        },
+        "cross-origin-resource-sharing": {
+          "expectation": "cross-origin-resource-sharing-not-implemented",
+          "pass": true,
+          "result": "cross-origin-resource-sharing-not-implemented",
+          "scoreModifier": 0,
+          "data": null
+        },
+        "redirection": {
+          "expectation": "redirection-to-https",
+          "pass": true,
+          "result": "redirection-to-https",
+          "scoreModifier": 0,
+          "destination": "https://elisa.service-civique.gouv.fr/civiqs/",
+          "redirects": true,
+          "route": [
+            "http://elisa.service-civique.gouv.fr/",
+            "https://elisa.service-civique.gouv.fr/",
+            "https://elisa.service-civique.gouv.fr/civiqs/"
+          ],
+          "statusCode": 200
+        },
+        "referrer-policy": {
+          "expectation": "referrer-policy-private",
+          "pass": true,
+          "result": "referrer-policy-not-implemented",
+          "scoreModifier": 0,
+          "data": null,
+          "http": false,
+          "meta": false
+        },
+        "strict-transport-security": {
+          "expectation": "hsts-implemented-max-age-at-least-six-months",
+          "pass": true,
+          "result": "hsts-implemented-max-age-at-least-six-months",
+          "scoreModifier": 0,
+          "data": "max-age=31536000; includeSubDomains",
+          "includeSubDomains": true,
+          "maxAge": 31536000,
+          "preload": false,
+          "preloaded": false
+        },
+        "subresource-integrity": {
+          "expectation": "sri-implemented-and-external-scripts-loaded-securely",
+          "pass": true,
+          "result": "sri-not-implemented-but-all-scripts-loaded-from-secure-origin",
+          "scoreModifier": 0,
+          "data": {}
+        },
+        "x-content-type-options": {
+          "expectation": "x-content-type-options-nosniff",
+          "pass": false,
+          "result": "x-content-type-options-not-implemented",
+          "scoreModifier": -5,
+          "data": null
+        },
+        "x-frame-options": {
+          "expectation": "x-frame-options-sameorigin-or-deny",
+          "pass": false,
+          "result": "x-frame-options-not-implemented",
+          "scoreModifier": -20,
+          "data": null
+        },
+        "cross-origin-resource-policy": {
+          "expectation": "corp-implemented-with-same-site",
+          "pass": true,
+          "result": "corp-not-implemented",
+          "scoreModifier": 0,
+          "data": null,
+          "http": false,
+          "meta": false
+        }
+      }
     },
     "updownio": null,
     "nmap": {
@@ -3501,11 +2811,11 @@
       "cookies": [
         {
           "name": "civiq",
-          "value": "2937200300.55839.0000",
+          "value": "186128300.48160.0000",
           "domain": "elisa.service-civique.gouv.fr",
           "path": "/",
           "expires": -1,
-          "size": 26,
+          "size": 25,
           "httpOnly": true,
           "secure": true,
           "session": true,
@@ -3514,8 +2824,22 @@
           "sameParty": false
         },
         {
+          "name": "api-gateway-8380",
+          "value": "186128300.48160.0000",
+          "domain": "elisa.service-civique.gouv.fr",
+          "path": "/",
+          "expires": -1,
+          "size": 36,
+          "httpOnly": true,
+          "secure": false,
+          "session": true,
+          "priority": "Medium",
+          "sourceScheme": "Secure",
+          "sameParty": false
+        },
+        {
           "name": "TS01c3b0f5",
-          "value": "01b74c0fdd5672970685bd24ee97c0840bf515174a3bde0481dc3c9780802496b6dca46566a4f5be2f889915c1702c04751e211aa7",
+          "value": "01b74c0fddf3d175c874a12ad46f3ce290c42919d9d0627ae7b65f16703ac9c8cb077e5c668b08beeecfbbf78ecdfd9a5f21661ae6",
           "domain": ".elisa.service-civique.gouv.fr",
           "path": "/",
           "expires": -1,
@@ -3526,25 +2850,36 @@
           "priority": "Medium",
           "sourceScheme": "Secure",
           "sameParty": false
+        },
+        {
+          "name": "TS01c3b0f5026",
+          "value": "01c5582115e067fa2c7e0e02f05818eb96655472bbcc7a152d5457a39d391f970b734b8fd1257db2eb99494bd1b89a77a4a58e54504937657d292a7889fec2d9195eca630d",
+          "domain": ".elisa.service-civique.gouv.fr",
+          "path": "/",
+          "expires": -1,
+          "size": 151,
+          "httpOnly": true,
+          "secure": true,
+          "session": true,
+          "priority": "Medium",
+          "sourceScheme": "Secure",
+          "sameParty": false
         }
       ],
       "headers": {
-        "accept-ranges": "bytes",
-        "connection": "Keep-Alive",
-        "content-language": "fr",
-        "content-length": "4382",
-        "content-security-policy": "default-src 'self' blob:; connect-src 'self' *.asp-public.fr/; frame-ancestors 'self' blob: *.asp-public.fr/; frame-src 'self' blob: *.asp-public.fr/; worker-src 'self' blob: *.asp-public.fr/; object-src 'self' *.asp-public.fr/; style-src 'self' 'unsafe-inline'; font-src 'self' data: 'unsafe-inline'; img-src 'self' data: *.asp-public.fr/; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.asp-public.fr/; media-src 'self' data: *.asp-public.fr/;",
+        "cache-control": "no-cache",
+        "connection": "close",
+        "content-encoding": "gzip",
         "content-type": "text/html",
-        "date": "Sun, 22 Nov 2026 05:15:53 GMT",
-        "etag": "\"111e-65f87fd5ee4ba\"",
-        "keep-alive": "timeout=60, max=1000",
-        "last-modified": "Thu, 05 Nov 2026 14:05:36 GMT",
-        "set-cookie": "civiq=2937200300.55839.0000; path=/; Httponly; Secure\nTS01c3b0f5=01b74c0fdd5672970685bd24ee97c0840bf515174a3bde0481dc3c9780802496b6dca46566a4f5be2f889915c1702c04751e211aa7; Path=/; Domain=.elisa.service-civique.gouv.fr; Secure; HttpOnly",
+        "date": "Sun, 29 Nov 2026 05:47:05 GMT",
+        "last-modified": "Wed, 31 May 2023 08:41:50 GMT",
+        "max-forwards": "20",
+        "pragma": "no-cache",
+        "set-cookie": "api-gateway-8380=186128300.48160.0000; path=/; Httponly\nciviq=186128300.48160.0000; path=/; Httponly; Secure\nTS01c3b0f5=01b74c0fddf3d175c874a12ad46f3ce290c42919d9d0627ae7b65f16703ac9c8cb077e5c668b08beeecfbbf78ecdfd9a5f21661ae6; Path=/; Domain=.elisa.service-civique.gouv.fr; Secure; HttpOnly\nTS01c3b0f5026=01c5582115e067fa2c7e0e02f05818eb96655472bbcc7a152d5457a39d391f970b734b8fd1257db2eb99494bd1b89a77a4a58e54504937657d292a7889fec2d9195eca630d; Path=/; Domain=.elisa.service-civique.gouv.fr; Secure; HttpOnly",
         "strict-transport-security": "max-age=31536000; includeSubDomains",
-        "x-content-security-policy": "allow 'self' *.asp-public.fr; options eval-script inline-script; connect-src 'self' *.asp-public.fr; frame-ancestors 'self' blob: *.asp-public.fr; frame-src 'self' blob: *.asp-public.fr; object-src 'self' *.asp-public.fr; style-src 'self' 'unsafe-inline'; font-src 'self' data: 'unsafe-inline'; img-src 'self' data: *.asp-public.fr; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.asp-public.fr; media-src 'self' data: *.asp-public.fr;",
-        "x-content-type-options": "nosniff",
-        "x-frame-options": "SAMEORIGIN",
-        "x-xss-protection": "1; mode=block"
+        "transfer-encoding": "chunked",
+        "via": "1.1 leto-p ()",
+        "x-correlationid": "Id-59bc0b6b99d198d93f2de9c1 0; Id-59bc0b6b9ad13d1cba7665da 0"
       },
       "endpoints": [
         {
@@ -3876,14 +3211,15 @@
     "sonarcloud": null,
     "dsfr": null,
     "summary": {
+      "httpGrade": "C-",
       "nmapGrade": "A",
       "nmapOpenPortsCount": 2,
       "nmapOpenPortsGrade": "A",
       "testsslExpireSoon": false,
       "testsslExpireDate": "2027-02-12T07:01:00.000Z",
       "testsslGrade": "B",
-      "cookiesGrade": "B",
-      "cookiesCount": 2,
+      "cookiesGrade": "C",
+      "cookiesCount": 4,
       "trackersGrade": "A",
       "trackersCount": 0,
       "lighthouse_performance": 0.92,
@@ -3914,19 +3250,19 @@
         "testsQuantity": 10,
         "responseHeaders": {
           "accept-ranges": "bytes",
-          "age": "0",
+          "age": "2",
           "cache-control": "must-revalidate, max-age=0",
           "content-length": "22387",
           "content-security-policy": "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://www.google.com https://www.gstatic.com https://sdk.woosmap.com https://platform.twitter.com https://connect.facebook.net https://genii-script.tolk.ai https://app.api-engagement.beta.gouv.fr https://funnel.service-civique.gouv.fr https://sdk.privacy-center.org https://tarteaucitron.io https://media.service-civique.gouv.fr https://s2.adform.net https://*.bing.com https://*.bing.net https://googleads.g.doubleclick.net https://www.clarity.ms https://scripts.clarity.ms https://server.adform.net https://www.tiktok.com https://*.ttwstatic.com https://youtube.com https://*.youtube.com https://sc-static.net https://analytics.tiktok.com https://tags.srv.stackadapt.com https://kwo.eulerian.net https://tr.snapchat.com; style-src 'self' 'unsafe-inline' https://sdk.privacy-center.org https://genii-script.tolk.ai https://storage.googleapis.com https://fonts.googleapis.com https://tags.srv.stackadapt.com https://genii-public.oos.cloudgouv-eu-west-1.outscale.com https://*.ttwstatic.com; img-src 'self' data: https://media.service-civique.gouv.fr https://www.facebook.com https://storage.googleapis.com https://www.service-civique.gouv.fr https://tile.openstreetmap.org https://*.tile.openstreetmap.org https://www.google.com https://www.google.fr https://*.bing.com https://*.bing.net https://*.clarity.ms https://www.googletagmanager.com https://server.adform.net https://ad.doubleclick.net https://tags.srv.stackadapt.com https://sdk.privacy-center.org https://genii-public.oos.cloudgouv-eu-west-1.outscale.com; connect-src 'self' https://funnel-ui.service-civique.gouv.fr https://funnel.service-civique.gouv.fr https://api.woosmap.com https://sdk.woosmap.com https://app.api-engagement.beta.gouv.fr https://api.api-engagement.beta.gouv.fr https://genii-api.tolk.ai https://genii-messages-01.tolk.ai wss://genii-messages-01.tolk.ai https://hooks.zapier.com https://api.privacy-center.org https://ad.doubleclick.net https://server.adform.net https://www.google.com https://google.com https://*.bing.com https://*.bing.net https://*.clarity.ms https://connect.facebook.net https://analytics.tiktok.com https://analytics-ipv6.tiktokw.us https://tr6.snapchat.com https://tr.snapchat.com; worker-src 'self' blob:; frame-src 'self' https://www.google.com https://youtube.com https://*.youtube.com https://www.facebook.com https://platform.twitter.com https://*.fls.doubleclick.net https://www.tiktok.com https://*.adform.net https://tr.snapchat.com; font-src 'self' data: https://cdn.jsdelivr.net https://fonts.gstatic.com https://sdk.woosmap.com https://genii-script.tolk.ai; frame-ancestors 'self'; form-action 'self'; base-uri 'self'",
           "content-type": "text/html; charset=utf-8",
-          "date": "Sun, 22 Nov 2026 05:17:38 GMT",
-          "etag": "W/\"21de0-UUK3/T7bpZIbs3T44wOKI4yM3mY\"",
-          "last-modified": "Sun, 22 Nov 2026 05:17:38 GMT",
+          "date": "Sun, 29 Nov 2026 05:48:12 GMT",
+          "etag": "W/\"21de0-9fhHarHdRUMKCsggR269WPp3lew\"",
+          "last-modified": "Sun, 29 Nov 2026 05:48:09 GMT",
           "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
           "vary": "Accept-Encoding",
           "x-content-type-options": "nosniff",
           "x-frame-options": "SAMEORIGIN",
-          "x-varnish": "11076888 7963989, 3807729",
+          "x-varnish": "269892619 273137712, 130236795",
           "connection": "close"
         }
       },
@@ -5367,19 +4703,11 @@
         },
         {
           "type": "unknown",
-          "url": "https://sdk.privacy-center.org/sdk/b8f9045e56e6542adebb1a8e2608138628b427ff/modern/sdk.b8f9045e56e6542adebb1a8e2608138628b427ff.js"
+          "url": "https://sdk.privacy-center.org/sdk/7b1fac51fc5134a7918ecea54c390232cdc10117/modern/sdk.7b1fac51fc5134a7918ecea54c390232cdc10117.js"
         },
         {
           "type": "unknown",
-          "url": "https://sdk.privacy-center.org/sdk/b8f9045e56e6542adebb1a8e2608138628b427ff/modern/src_sdk_core_modules_integrations_sdk-integrations_providers_gcm_gcm_js.b8f9045e56e6542adebb1a8e2608138628b427ff.js"
-        },
-        {
-          "type": "twitter",
-          "url": "https://platform.twitter.com/widgets.js",
-          "details": {
-            "id": "twitter",
-            "message": "Dont embed twitter scripts, use your own tweet embed"
-          }
+          "url": "https://sdk.privacy-center.org/sdk/7b1fac51fc5134a7918ecea54c390232cdc10117/modern/src_sdk_core_modules_integrations_sdk-integrations_providers_gcm_gcm_js.7b1fac51fc5134a7918ecea54c390232cdc10117.js"
         },
         {
           "type": "facebook",
@@ -5390,24 +4718,24 @@
           }
         },
         {
-          "type": "unknown",
-          "url": "https://www.tiktok.com/embed.js?_=1795324676405"
+          "type": "twitter",
+          "url": "https://platform.twitter.com/widgets.js",
+          "details": {
+            "id": "twitter",
+            "message": "Dont embed twitter scripts, use your own tweet embed"
+          }
         },
         {
           "type": "unknown",
-          "url": "https://genii-script.tolk.ai/v/81738da4ba8e/chunks/rolldown-runtime-CNC7AqOf.js"
+          "url": "https://www.tiktok.com/embed.js?_=1795931306814"
         },
         {
-          "type": "unknown",
-          "url": "https://genii-script.tolk.ai/v/81738da4ba8e/chunks/services-Dnb9Q-Mz.js"
-        },
-        {
-          "type": "unknown",
-          "url": "https://genii-script.tolk.ai/v/81738da4ba8e/chunks/chat.events-C42bzJBj.js"
-        },
-        {
-          "type": "unknown",
-          "url": "https://genii-script.tolk.ai/v/81738da4ba8e/lightchat.js"
+          "type": "facebook",
+          "url": "https://connect.facebook.net/fr_FR/bundle/sdk.js/",
+          "details": {
+            "id": "facebook",
+            "message": "Dont embed facebook scripts, use your own tweet embed"
+          }
         },
         {
           "type": "twitter",
@@ -5419,7 +4747,7 @@
         },
         {
           "type": "twitter",
-          "url": "https://syndication.twitter.com/settings?session_id=8c133ee58207d5fc91090f2928fca5a12625c7ea",
+          "url": "https://syndication.twitter.com/settings?session_id=4db47b99e33bdb6ae4565c5b6e4b1cff6c57fccc",
           "details": {
             "id": "twitter",
             "message": "Dont embed twitter scripts, use your own tweet embed"
@@ -5427,19 +4755,19 @@
         },
         {
           "type": "unknown",
-          "url": "https://genii-script.tolk.ai/v/81738da4ba8e/lightchat.css"
+          "url": "https://genii-script.tolk.ai/v/4517ca5f9b18/chunks/rolldown-runtime-CNC7AqOf.js"
         },
         {
           "type": "unknown",
-          "url": "https://genii-api.tolk.ai/v1/projects/358a1d8e-3b14-4e23-984e-a5fdb26449ac/widget-webchat"
+          "url": "https://genii-script.tolk.ai/v/4517ca5f9b18/chunks/node-guards-WVbEvKTX.js"
         },
         {
-          "type": "facebook",
-          "url": "https://connect.facebook.net/fr_FR/bundle/sdk.js/",
-          "details": {
-            "id": "facebook",
-            "message": "Dont embed facebook scripts, use your own tweet embed"
-          }
+          "type": "unknown",
+          "url": "https://genii-script.tolk.ai/v/4517ca5f9b18/chunks/chat.events-CHPMxjxP.js"
+        },
+        {
+          "type": "unknown",
+          "url": "https://genii-script.tolk.ai/v/4517ca5f9b18/lightchat.js"
         },
         {
           "type": "facebook",
@@ -5448,6 +4776,14 @@
             "id": "facebook",
             "message": "Dont embed facebook scripts, use your own tweet embed"
           }
+        },
+        {
+          "type": "unknown",
+          "url": "https://genii-script.tolk.ai/v/4517ca5f9b18/lightchat.css"
+        },
+        {
+          "type": "unknown",
+          "url": "https://genii-api.tolk.ai/v1/projects/358a1d8e-3b14-4e23-984e-a5fdb26449ac/widget-webchat"
         },
         {
           "type": "unknown",
@@ -5482,92 +4818,60 @@
           "url": "https://bat.bing.com/p/action/73010746.js"
         },
         {
-          "type": "google analytics",
-          "url": "https://ad.doubleclick.net/activity;src=9232743;type=nsite22;cat=allpag01;rcb=11;ord=1;num=4484070265876;npa=0;auiddc=1269021321.1795324678;gdid=dMTc4Zm;uaa=x86;uab=64;uafvl=Not%252FA)Brand%3B99.0.0.0%7CChromium%3B148.0.7778.97;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=IJA;gtm=45fe6bi0h2v9189600831za200zd9189600831xecxf1;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=3;tcfd=10000;tag_exp=115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034~123322201~123785232;epver=2;dc_random=1795324678_dwFRhufnl8fjkcWj2ixBaU_T1gYsZqNFzQ;~oref=https%3A%2F%2Fwww.service-civique.gouv.fr%2F?",
-          "details": {
-            "id": "google analytics",
-            "message": "Use hosted Matomo instance"
-          }
-        },
-        {
-          "type": "google analytics",
-          "url": "https://9232743.fls.doubleclick.net/activityi;src=9232743;type=nsite22;cat=allpag01;rcb=11;ord=1;num=4484070265876;npa=0;auiddc=1269021321.1795324678;gdid=dMTc4Zm;uaa=x86;uab=64;uafvl=Not%252FA)Brand%3B99.0.0.0%7CChromium%3B148.0.7778.97;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=IJA;gtm=45fe6bi0h2v9189600831za200zd9189600831xecxf1;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=2;tcfd=10000;tag_exp=115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034~123322201~123785232;epver=2;dc_random=1795324678_dwFRhufnl8fjkcWj2ixBaU_T1gYsZqNFzQ;_dc_test=1;~oref=https%3A%2F%2Fwww.service-civique.gouv.fr%2F?",
-          "details": {
-            "id": "google analytics",
-            "message": "Use hosted Matomo instance"
-          }
-        },
-        {
-          "type": "google tag manager",
-          "url": "https://www.googletagmanager.com/gtag/js?id=AW-1040415230&cx=c&gtm=4e6bi0h2",
-          "details": {
-            "id": "google tag manager",
-            "message": "Use hosted Matomo instance"
-          }
-        },
-        {
-          "type": "google tag manager",
-          "url": "https://www.google.com/ccm/collect?rcb=11&frm=0&apvc=1&auid=1269021321.1795324678&dt=Site%20Officiel%20du%20Service%20Civique&tid=DC-9232743&en=page_view&dl=https%3A%2F%2Fwww.service-civique.gouv.fr%2F&scrsrc=www.googletagmanager.com&rnd=1193395843.1795324678&navt=n&npa=0&gdid=dMTc4Zm&gtm=45fe6bi0h2v9189600831za208zd9189600831xecxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tcfd=10000&tag_exp=115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034~123322201~123785232&tft=1795324678221&tfd=3505&tids=DC-9232743&fmt=8",
-          "details": {
-            "id": "google tag manager",
-            "message": "Use hosted Matomo instance"
-          }
-        },
-        {
-          "type": "google analytics",
-          "url": "https://ad.doubleclick.net/ccm/s/collect?auid=1269021321.1795324678&gtm=45fe6bi0h2v9189600831za208zd9189600831xecxf1&fmt=8",
-          "details": {
-            "id": "google analytics",
-            "message": "Use hosted Matomo instance"
-          }
-        },
-        {
-          "type": "google analytics",
-          "url": "https://9232743.fls.doubleclick.net/activityi;dc_pre=CIe40M3pmpgDFd8jiAkdTs4TuQ;src=9232743;type=nsite22;cat=allpag01;rcb=11;ord=1;num=4484070265876;npa=0;auiddc=1269021321.1795324678;gdid=dMTc4Zm;uaa=x86;uab=64;uafvl=Not%252FA)Brand%3B99.0.0.0%7CChromium%3B148.0.7778.97;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=IJA;gtm=45fe6bi0h2v9189600831za200zd9189600831xecxf1;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=2;tcfd=10000;tag_exp=115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034~123322201~123785232;epver=2;dc_random=1795324678_dwFRhufnl8fjkcWj2ixBaU_T1gYsZqNFzQ;_dc_test=1;~oref=https%3A%2F%2Fwww.service-civique.gouv.fr%2F?",
-          "details": {
-            "id": "google analytics",
-            "message": "Use hosted Matomo instance"
-          }
-        },
-        {
-          "type": "google",
-          "url": "https://adservice.google.com/ddm/fls/z/dc_pre=CIe40M3pmpgDFd8jiAkdTs4TuQ;src=9232743;type=nsite22;cat=allpag01;rcb=11;ord=1;num=4484070265876;npa=0;auiddc=*;gdid=dMTc4Zm;uaa=x86;uab=64;uafvl=Not%252FA)Brand%3B99.0.0.0%7CChromium%3B148.0.7778.97;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=IJA;gtm=45fe6bi0h2v9189600831za200zd9189600831xecxf1;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=2;tcfd=10000;tag_exp=115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034~123322201~123785232;epver=2;dc_random=1795324678_dwFRhufnl8fjkcWj2ixBaU_T1gYsZqNFzQ;_dc_test=1;~oref=https%3A%2F%2Fwww.service-civique.gouv.fr%2F",
-          "details": {
-            "id": "google",
-            "message": "Use hosted Matomo instance"
-          }
-        },
-        {
           "type": "unknown",
           "url": "https://www.clarity.ms/tag/uet/73010746?conversions=1&insights=1"
         },
         {
           "type": "unknown",
-          "url": "https://bat.bing.com/action/0?ti=73010746&Ver=2&mid=effe899b-6f43-493e-b320-4918aed6d7e2&bo=1&sid=149694f0e63411f1b78e95e7b89ec52a&vid=1496ba30e63411f1a532bb1f4edfcd2c&vids=1&msclkid=N&pi=918639831&lg=en-US&sw=800&sh=600&sc=24&nwd=1&tl=Site%20Officiel%20du%20Service%20Civique&p=https%3A%2F%2Fwww.service-civique.gouv.fr%2F&r=&lt=2520&evt=pageLoad&sv=2&cdb=AQAS&rn=549218"
+          "url": "https://bat.bing.com/action/0?ti=73010746&Ver=2&mid=a1533ef4-1bdf-4403-b9d3-1d7eac1d6e04&bo=1&sid=807564c0ebb811f1a0286b27742e7851&vid=8075a670ebb811f19fc37f2a19672d4f&vids=1&msclkid=N&pi=918639831&lg=en-US&sw=800&sh=600&sc=24&nwd=1&tl=Site%20Officiel%20du%20Service%20Civique&p=https%3A%2F%2Fwww.service-civique.gouv.fr%2F&r=&lt=2306&evt=pageLoad&sv=2&cdb=AQAQ&rn=51469"
         },
         {
           "type": "google analytics",
-          "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1040415230/?random=1795324678381&cv=11&fst=1795324678381&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6bh1v9207082134za208zb9189600831zd9189600831xecxf1&gcd=13t3t3t3t5l1&dma=0&tcfd=10000&tag_exp=115616986~115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034~123322201~123785232&u_w=800&u_h=600&url=https%3A%2F%2Fwww.service-civique.gouv.fr%2F&rcb=15&frm=0&tiba=Site%20Officiel%20du%20Service%20Civique&did=dMTc4Zm&gdid=dMTc4Zm&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1269021321.1795324678&uaa=x86&uab=64&uafvl=Not%252FA)Brand%3B99.0.0.0%7CChromium%3B148.0.7778.97&uamb=0&uam=&uap=Linux&uapv=&uaw=0&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=4",
+          "url": "https://ad.doubleclick.net/activity;src=9232743;type=nsite22;cat=allpag01;rcb=13;ord=1;num=8413792134238;npa=0;auiddc=782939651.1795931309;gdid=dMTc4Zm;uaa=x86;uab=64;uafvl=Not%252FA)Brand%3B99.0.0.0%7CChromium%3B148.0.7778.97;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=IJA;gtm=45fe6bh1v9189600831za200zd9189600831xecxf1;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=3;tcfd=10000;tag_exp=115938466~115938468~120213116~120385423~120469145~120469153~121246026~121246034;epver=2;dc_random=1795931308_4bkaFPVA3IX0Z1so9UhVAiUjrLTyCHzwaQ;~oref=https%3A%2F%2Fwww.service-civique.gouv.fr%2F?",
           "details": {
             "id": "google analytics",
             "message": "Use hosted Matomo instance"
           }
         },
         {
-          "type": "google",
-          "url": "https://www.google.com/rmkt/collect/1040415230/?random=1795324678381&cv=11&fst=1795324678381&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6bh1v9207082134za208zb9189600831zd9189600831xecxf1&gcd=13t3t3t3t5l1&dma=0&tcfd=10000&tag_exp=115616986~115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034~123322201~123785232&u_w=800&u_h=600&url=https%3A%2F%2Fwww.service-civique.gouv.fr%2F&rcb=15&frm=0&tiba=Site%20Officiel%20du%20Service%20Civique&did=dMTc4Zm&gdid=dMTc4Zm&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1269021321.1795324678&uaa=x86&uab=64&uafvl=Not%252FA)Brand%3B99.0.0.0%7CChromium%3B148.0.7778.97&uamb=0&uam=&uap=Linux&uapv=&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+          "type": "google analytics",
+          "url": "https://9232743.fls.doubleclick.net/activityi;src=9232743;type=nsite22;cat=allpag01;rcb=13;ord=1;num=8413792134238;npa=0;auiddc=782939651.1795931309;gdid=dMTc4Zm;uaa=x86;uab=64;uafvl=Not%252FA)Brand%3B99.0.0.0%7CChromium%3B148.0.7778.97;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=IJA;gtm=45fe6bh1v9189600831za200zd9189600831xecxf1;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=2;tcfd=10000;tag_exp=115938466~115938468~120213116~120385423~120469145~120469153~121246026~121246034;epver=2;dc_random=1795931308_4bkaFPVA3IX0Z1so9UhVAiUjrLTyCHzwaQ;_dc_test=1;~oref=https%3A%2F%2Fwww.service-civique.gouv.fr%2F?",
           "details": {
-            "id": "google",
+            "id": "google analytics",
             "message": "Use hosted Matomo instance"
           }
         },
         {
           "type": "google tag manager",
-          "url": "https://www.google.com/ccm/collect?rcb=15&frm=0&apvc=0&auid=1269021321.1795324678&dt=Site%20Officiel%20du%20Service%20Civique&tid=AW-1040415230&en=page_view&dl=https%3A%2F%2Fwww.service-civique.gouv.fr%2F&scrsrc=www.googletagmanager.com&rnd=1193395843.1795324678&navt=n&npa=0&did=dMTc4Zm&gdid=dMTc4Zm&gtm=45be6bh1v9207082134za208zb9189600831zd9189600831xecxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tcfd=10000&tag_exp=115616986~115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034~123322201~123785232&tft=1795324678414&tfd=3698&tids=AW-1040415230&fmt=8",
+          "url": "https://www.googletagmanager.com/gtag/js?id=AW-1040415230&cx=c&gtm=4e6bh1",
           "details": {
             "id": "google tag manager",
             "message": "Use hosted Matomo instance"
           }
+        },
+        {
+          "type": "google tag manager",
+          "url": "https://www.google.com/ccm/collect?rcb=13&frm=0&apvc=1&auid=782939651.1795931309&dt=Site%20Officiel%20du%20Service%20Civique&tid=DC-9232743&en=page_view&dl=https%3A%2F%2Fwww.service-civique.gouv.fr%2F&scrsrc=www.googletagmanager.com&rnd=811812308.1795931309&navt=n&npa=0&gdid=dMTc4Zm&gtm=45fe6bh1v9189600831za208zd9189600831xecxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tcfd=10000&tag_exp=115938466~115938468~120213116~120385423~120469145~120469153~121246026~121246034&tft=1795931308764&tfd=3560&tids=DC-9232743&fmt=8",
+          "details": {
+            "id": "google tag manager",
+            "message": "Use hosted Matomo instance"
+          }
+        },
+        {
+          "type": "google analytics",
+          "url": "https://ad.doubleclick.net/ccm/s/collect?auid=782939651.1795931309&gtm=45fe6bh1v9189600831za208zd9189600831xecxf1&fmt=8",
+          "details": {
+            "id": "google analytics",
+            "message": "Use hosted Matomo instance"
+          }
+        },
+        {
+          "type": "unknown",
+          "url": "https://server.adform.net/Serving/TrackPoint/?pm=2867370&ADFPageName=2022-11-service-civique.gouv.fr-PageAccueil-PageAccueil&ADFdivider=%7C&ord=288652999529&ADFtpmode=2&loc=https%3A%2F%2Fwww.service-civique.gouv.fr%2F&Set1=en-US%7Cen-US%7C800x600%7C24"
+        },
+        {
+          "type": "unknown",
+          "url": "https://server.adform.net/Serving/TrackPoint/?pm=2867370&ADFPageName=2022-11-service-civique.gouv.fr-ToutesPages-ToutesPages&ADFdivider=%7C&ord=774764696394&ADFtpmode=2&itm=eyJzdjEiOiI8aW5zZXJ0IFBhZ2VVUkwgdmFsdWUgaGVyZT4ifQ&loc=https%3A%2F%2Fwww.service-civique.gouv.fr%2F&Set1=en-US%7Cen-US%7C800x600%7C24"
         },
         {
           "type": "unknown",
@@ -5578,8 +4882,44 @@
           "url": "https://c.clarity.ms/c.gif"
         },
         {
+          "type": "google analytics",
+          "url": "https://9232743.fls.doubleclick.net/activityi;dc_pre=CMTN0b29rJgDFQW_xQIdF_YzAQ;src=9232743;type=nsite22;cat=allpag01;rcb=13;ord=1;num=8413792134238;npa=0;auiddc=782939651.1795931309;gdid=dMTc4Zm;uaa=x86;uab=64;uafvl=Not%252FA)Brand%3B99.0.0.0%7CChromium%3B148.0.7778.97;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=IJA;gtm=45fe6bh1v9189600831za200zd9189600831xecxf1;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=2;tcfd=10000;tag_exp=115938466~115938468~120213116~120385423~120469145~120469153~121246026~121246034;epver=2;dc_random=1795931308_4bkaFPVA3IX0Z1so9UhVAiUjrLTyCHzwaQ;_dc_test=1;~oref=https%3A%2F%2Fwww.service-civique.gouv.fr%2F?",
+          "details": {
+            "id": "google analytics",
+            "message": "Use hosted Matomo instance"
+          }
+        },
+        {
+          "type": "google analytics",
+          "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1040415230/?random=1795931308866&cv=11&fst=1795931308866&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6bh1v9207082134za208zb9189600831zd9189600831xecxf1&gcd=13t3t3t3t5l1&dma=0&tcfd=10000&tag_exp=115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034&u_w=800&u_h=600&url=https%3A%2F%2Fwww.service-civique.gouv.fr%2F&rcb=6&frm=0&tiba=Site%20Officiel%20du%20Service%20Civique&did=dMTc4Zm&gdid=dMTc4Zm&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=782939651.1795931309&uaa=x86&uab=64&uafvl=Not%252FA)Brand%3B99.0.0.0%7CChromium%3B148.0.7778.97&uamb=0&uam=&uap=Linux&uapv=&uaw=0&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=4",
+          "details": {
+            "id": "google analytics",
+            "message": "Use hosted Matomo instance"
+          }
+        },
+        {
           "type": "google",
-          "url": "https://www.google.com/pagead/1p-user-list/1040415230/?random=1795324678381&cv=11&fst=1795323600000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6bh1v9207082134za208zb9189600831zd9189600831xecxf1&gcd=13t3t3t3t5l1&dma=0&tcfd=10000&tag_exp=115616986~115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034~123322201~123785232&u_w=800&u_h=600&url=https%3A%2F%2Fwww.service-civique.gouv.fr%2F&rcb=15&frm=0&tiba=Site%20Officiel%20du%20Service%20Civique&did=dMTc4Zm&gdid=dMTc4Zm&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1269021321.1795324678&uaa=x86&uab=64&uafvl=Not%252FA)Brand%3B99.0.0.0%7CChromium%3B148.0.7778.97&uamb=0&uam=&uap=Linux&uapv=&uaw=0&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS4QEAogo4dSFf_08ffr8oEUasnSK8mVG02um-mf1OjlMvZDG1E1cPe2_6DH-yvRo24MEr4UJsMLpzy-Yoi_GLBD3wYm8tRb1858-GvamkR8PXahyS-kgzmp_zQv8tn5tBUwXClkTq6fl1wWkVd_KIXllh2X61dEPszIytL_7seZgwJJ1jHc85zgrOFVzRLuxeed-gNBvyjVNVbkre5AvFxwG9NByil9R12dGuqgIsXPCDApuypOj2rYk7lND1TQ4n2DA0WDI65q2eTpXePHYFUTD4Ha-ajNnk43qcotCLaroUDHM&random=2744000867&rmt_tld=0&ipr=y",
+          "url": "https://www.google.com/rmkt/collect/1040415230/?random=1795931308866&cv=11&fst=1795931308866&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6bh1v9207082134za208zb9189600831zd9189600831xecxf1&gcd=13t3t3t3t5l1&dma=0&tcfd=10000&tag_exp=115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034&u_w=800&u_h=600&url=https%3A%2F%2Fwww.service-civique.gouv.fr%2F&rcb=6&frm=0&tiba=Site%20Officiel%20du%20Service%20Civique&did=dMTc4Zm&gdid=dMTc4Zm&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=782939651.1795931309&uaa=x86&uab=64&uafvl=Not%252FA)Brand%3B99.0.0.0%7CChromium%3B148.0.7778.97&uamb=0&uam=&uap=Linux&uapv=&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+          "details": {
+            "id": "google",
+            "message": "Use hosted Matomo instance"
+          }
+        },
+        {
+          "type": "google tag manager",
+          "url": "https://www.google.com/ccm/collect?rcb=6&frm=0&apvc=0&auid=782939651.1795931309&dt=Site%20Officiel%20du%20Service%20Civique&tid=AW-1040415230&en=page_view&dl=https%3A%2F%2Fwww.service-civique.gouv.fr%2F&scrsrc=www.googletagmanager.com&rnd=811812308.1795931309&navt=n&npa=0&did=dMTc4Zm&gdid=dMTc4Zm&gtm=45be6bh1v9207082134za208zb9189600831zd9189600831xecxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tcfd=10000&tag_exp=115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034&tft=1795931308891&tfd=3687&tids=AW-1040415230&fmt=8",
+          "details": {
+            "id": "google tag manager",
+            "message": "Use hosted Matomo instance"
+          }
+        },
+        {
+          "type": "unknown",
+          "url": "https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=EC646FD6B2CC4097814225797D3085A6&RedC=c.clarity.ms&MXFR=3890361BF10E607F08F02E3BF50E6EAE"
+        },
+        {
+          "type": "google",
+          "url": "https://adservice.google.com/ddm/fls/z/dc_pre=CMTN0b29rJgDFQW_xQIdF_YzAQ;src=9232743;type=nsite22;cat=allpag01;rcb=13;ord=1;num=8413792134238;npa=0;auiddc=*;gdid=dMTc4Zm;uaa=x86;uab=64;uafvl=Not%252FA)Brand%3B99.0.0.0%7CChromium%3B148.0.7778.97;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=IJA;gtm=45fe6bh1v9189600831za200zd9189600831xecxf1;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=2;tcfd=10000;tag_exp=115938466~115938468~120213116~120385423~120469145~120469153~121246026~121246034;epver=2;dc_random=1795931308_4bkaFPVA3IX0Z1so9UhVAiUjrLTyCHzwaQ;_dc_test=1;~oref=https%3A%2F%2Fwww.service-civique.gouv.fr%2F",
           "details": {
             "id": "google",
             "message": "Use hosted Matomo instance"
@@ -5587,31 +4927,27 @@
         },
         {
           "type": "unknown",
-          "url": "https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=8DFD4A1F20774CEE9687F053640BFF4C&RedC=c.clarity.ms&MXFR=08EFF41F504F6B2E28E9EC06544F6585"
+          "url": "https://c.clarity.ms/c.gif?ctsa=mr&CtsSyncId=EC646FD6B2CC4097814225797D3085A6&MUID=3A03F56F03376AB92BD2ED4F02F36B67"
+        },
+        {
+          "type": "google",
+          "url": "https://www.google.com/pagead/1p-user-list/1040415230/?random=1795931308866&cv=11&fst=1795928400000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6bh1v9207082134za208zb9189600831zd9189600831xecxf1&gcd=13t3t3t3t5l1&dma=0&tcfd=10000&tag_exp=115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034&u_w=800&u_h=600&url=https%3A%2F%2Fwww.service-civique.gouv.fr%2F&rcb=6&frm=0&tiba=Site%20Officiel%20du%20Service%20Civique&did=dMTc4Zm&gdid=dMTc4Zm&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=782939651.1795931309&uaa=x86&uab=64&uafvl=Not%252FA)Brand%3B99.0.0.0%7CChromium%3B148.0.7778.97&uamb=0&uam=&uap=Linux&uapv=&uaw=0&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS1AEAogo4dQr2-GpimhqUrSvQrxThfi8eaG7oZD3a_rRMA3NYqG1clFf8KKIiCfFE2sY5eDDeOaGVDRt3ll539vL-y6t5tCJzN6tSQAWdljHFf_hMYiZd1LNyiotjt2nLHMslsYyStgl5Gw0xuroTsosCCPR893tKr4GDE0h75CtzUj3ltKnat2ImZqhZoEuipQunQsWpqvI0OVORd0YO03PvdJAMD7Yhid2FnTl9fxbf71MQp3VL0r83kQ2EDL4bBmXM_bxrPXn8vuSiD-od_ICP7urX-w&random=3738501780&rmt_tld=0&ipr=y",
+          "details": {
+            "id": "google",
+            "message": "Use hosted Matomo instance"
+          }
         },
         {
           "type": "unknown",
-          "url": "https://c.clarity.ms/c.gif?ctsa=mr&CtsSyncId=8DFD4A1F20774CEE9687F053640BFF4C&MUID=0FAEF39F5FB46D5E30EAEB865E136CD4"
+          "url": "https://g.clarity.ms/collect"
         },
         {
           "type": "unknown",
-          "url": "https://server.adform.net/Serving/TrackPoint/?pm=2867370&ADFPageName=2022-11-service-civique.gouv.fr-PageAccueil-PageAccueil&ADFdivider=%7C&ord=26548435177&ADFtpmode=2&loc=https%3A%2F%2Fwww.service-civique.gouv.fr%2F&Set1=en-US%7Cen-US%7C800x600%7C24"
+          "url": "https://server.adform.net/Serving/TrackPoint/?CC=1&pm=2867370&ADFPageName=2022-11-service-civique.gouv.fr-PageAccueil-PageAccueil&ADFdivider=%7C&ord=288652999529&ADFtpmode=2&loc=https%3A%2F%2Fwww.service-civique.gouv.fr%2F&Set1=en-US%7Cen-US%7C800x600%7C24"
         },
         {
           "type": "unknown",
-          "url": "https://server.adform.net/Serving/TrackPoint/?pm=2867370&ADFPageName=2022-11-service-civique.gouv.fr-ToutesPages-ToutesPages&ADFdivider=%7C&ord=419847793586&ADFtpmode=2&itm=eyJzdjEiOiI8aW5zZXJ0IFBhZ2VVUkwgdmFsdWUgaGVyZT4ifQ&loc=https%3A%2F%2Fwww.service-civique.gouv.fr%2F&Set1=en-US%7Cen-US%7C800x600%7C24"
-        },
-        {
-          "type": "unknown",
-          "url": "https://h.clarity.ms/collect"
-        },
-        {
-          "type": "unknown",
-          "url": "https://server.adform.net/Serving/TrackPoint/?CC=1&pm=2867370&ADFPageName=2022-11-service-civique.gouv.fr-ToutesPages-ToutesPages&ADFdivider=%7C&ord=419847793586&ADFtpmode=2&itm=eyJzdjEiOiI8aW5zZXJ0IFBhZ2VVUkwgdmFsdWUgaGVyZT4ifQ&loc=https%3A%2F%2Fwww.service-civique.gouv.fr%2F&Set1=en-US%7Cen-US%7C800x600%7C24"
-        },
-        {
-          "type": "unknown",
-          "url": "https://server.adform.net/Serving/TrackPoint/?CC=1&pm=2867370&ADFPageName=2022-11-service-civique.gouv.fr-PageAccueil-PageAccueil&ADFdivider=%7C&ord=26548435177&ADFtpmode=2&loc=https%3A%2F%2Fwww.service-civique.gouv.fr%2F&Set1=en-US%7Cen-US%7C800x600%7C24"
+          "url": "https://server.adform.net/Serving/TrackPoint/?CC=1&pm=2867370&ADFPageName=2022-11-service-civique.gouv.fr-ToutesPages-ToutesPages&ADFdivider=%7C&ord=774764696394&ADFtpmode=2&itm=eyJzdjEiOiI8aW5zZXJ0IFBhZ2VVUkwgdmFsdWUgaGVyZT4ifQ&loc=https%3A%2F%2Fwww.service-civique.gouv.fr%2F&Set1=en-US%7Cen-US%7C800x600%7C24"
         }
       ],
       "cookies": [],
@@ -5623,14 +4959,14 @@
         "content-length": "22387",
         "content-security-policy": "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://www.google.com https://www.gstatic.com https://sdk.woosmap.com https://platform.twitter.com https://connect.facebook.net https://genii-script.tolk.ai https://app.api-engagement.beta.gouv.fr https://funnel.service-civique.gouv.fr https://sdk.privacy-center.org https://tarteaucitron.io https://media.service-civique.gouv.fr https://s2.adform.net https://*.bing.com https://*.bing.net https://googleads.g.doubleclick.net https://www.clarity.ms https://scripts.clarity.ms https://server.adform.net https://www.tiktok.com https://*.ttwstatic.com https://youtube.com https://*.youtube.com https://sc-static.net https://analytics.tiktok.com https://tags.srv.stackadapt.com https://kwo.eulerian.net https://tr.snapchat.com; style-src 'self' 'unsafe-inline' https://sdk.privacy-center.org https://genii-script.tolk.ai https://storage.googleapis.com https://fonts.googleapis.com https://tags.srv.stackadapt.com https://genii-public.oos.cloudgouv-eu-west-1.outscale.com https://*.ttwstatic.com; img-src 'self' data: https://media.service-civique.gouv.fr https://www.facebook.com https://storage.googleapis.com https://www.service-civique.gouv.fr https://tile.openstreetmap.org https://*.tile.openstreetmap.org https://www.google.com https://www.google.fr https://*.bing.com https://*.bing.net https://*.clarity.ms https://www.googletagmanager.com https://server.adform.net https://ad.doubleclick.net https://tags.srv.stackadapt.com https://sdk.privacy-center.org https://genii-public.oos.cloudgouv-eu-west-1.outscale.com; connect-src 'self' https://funnel-ui.service-civique.gouv.fr https://funnel.service-civique.gouv.fr https://api.woosmap.com https://sdk.woosmap.com https://app.api-engagement.beta.gouv.fr https://api.api-engagement.beta.gouv.fr https://genii-api.tolk.ai https://genii-messages-01.tolk.ai wss://genii-messages-01.tolk.ai https://hooks.zapier.com https://api.privacy-center.org https://ad.doubleclick.net https://server.adform.net https://www.google.com https://google.com https://*.bing.com https://*.bing.net https://*.clarity.ms https://connect.facebook.net https://analytics.tiktok.com https://analytics-ipv6.tiktokw.us https://tr6.snapchat.com https://tr.snapchat.com; worker-src 'self' blob:; frame-src 'self' https://www.google.com https://youtube.com https://*.youtube.com https://www.facebook.com https://platform.twitter.com https://*.fls.doubleclick.net https://www.tiktok.com https://*.adform.net https://tr.snapchat.com; font-src 'self' data: https://cdn.jsdelivr.net https://fonts.gstatic.com https://sdk.woosmap.com https://genii-script.tolk.ai; frame-ancestors 'self'; form-action 'self'; base-uri 'self'",
         "content-type": "text/html; charset=utf-8",
-        "date": "Sun, 22 Nov 2026 05:17:55 GMT",
-        "etag": "W/\"21de0-UUK3/T7bpZIbs3T44wOKI4yM3mY\"",
-        "last-modified": "Sun, 22 Nov 2026 05:17:51 GMT",
+        "date": "Sun, 29 Nov 2026 05:48:25 GMT",
+        "etag": "W/\"21de0-9fhHarHdRUMKCsggR269WPp3lew\"",
+        "last-modified": "Sun, 29 Nov 2026 05:48:21 GMT",
         "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
         "vary": "Accept-Encoding",
         "x-content-type-options": "nosniff",
         "x-frame-options": "SAMEORIGIN",
-        "x-varnish": "11076924 3445520\n5016358"
+        "x-varnish": "265906713 276306883"
       },
       "endpoints": [
         {
@@ -5691,21 +5027,8 @@
         },
         {
           "hostname": "sdk.privacy-center.org",
-          "ip": "18.160.46.121",
+          "ip": "143.204.204.13",
           "geoip": {
-            "city": {
-              "geoname_id": 5809844,
-              "names": {
-                "de": "Seattle",
-                "en": "Seattle",
-                "es": "Seattle",
-                "fr": "Seattle",
-                "ja": "シアトル",
-                "pt-BR": "Seattle",
-                "ru": "Сиэтл",
-                "zh-CN": "西雅图"
-              }
-            },
             "continent": {
               "code": "NA",
               "geoname_id": 6255149,
@@ -5735,14 +5058,10 @@
               }
             },
             "location": {
-              "accuracy_radius": 20,
-              "latitude": 47.6109,
-              "longitude": -122.3303,
-              "metro_code": 819,
-              "time_zone": "America/Los_Angeles"
-            },
-            "postal": {
-              "code": "98101"
+              "accuracy_radius": 1000,
+              "latitude": 37.751,
+              "longitude": -97.822,
+              "time_zone": "America/Chicago"
             },
             "registered_country": {
               "geoname_id": 6252001,
@@ -5757,23 +5076,7 @@
                 "ru": "США",
                 "zh-CN": "美国"
               }
-            },
-            "subdivisions": [
-              {
-                "geoname_id": 5815135,
-                "iso_code": "WA",
-                "names": {
-                  "de": "Washington",
-                  "en": "Washington",
-                  "es": "Washington",
-                  "fr": "Washington",
-                  "ja": "ワシントン州",
-                  "pt-BR": "Washington",
-                  "ru": "Вашингтон",
-                  "zh-CN": "华盛顿州"
-                }
-              }
-            ]
+            }
           }
         },
         {
@@ -5833,20 +5136,20 @@
           }
         },
         {
-          "hostname": "platform.twitter.com",
-          "ip": "146.75.28.157",
+          "hostname": "connect.facebook.net",
+          "ip": "157.240.254.7",
           "geoip": {
             "city": {
-              "geoname_id": 4744870,
+              "geoname_id": 4887398,
               "names": {
-                "de": "Ashburn",
-                "en": "Ashburn",
-                "es": "Ashburn",
-                "fr": "Ashburn",
-                "ja": "アッシュバーン",
-                "pt-BR": "Ashburn",
-                "ru": "Ашберн",
-                "zh-CN": "阿什本"
+                "de": "Chicago",
+                "en": "Chicago",
+                "es": "Chicago",
+                "fr": "Chicago",
+                "ja": "シカゴ",
+                "pt-BR": "Chicago",
+                "ru": "Чикаго",
+                "zh-CN": "芝加哥"
               }
             },
             "continent": {
@@ -5879,13 +5182,13 @@
             },
             "location": {
               "accuracy_radius": 20,
-              "latitude": 39.0469,
-              "longitude": -77.4903,
-              "metro_code": 511,
-              "time_zone": "America/New_York"
+              "latitude": 41.8483,
+              "longitude": -87.6517,
+              "metro_code": 602,
+              "time_zone": "America/Chicago"
             },
             "postal": {
-              "code": "20149"
+              "code": "60602"
             },
             "registered_country": {
               "geoname_id": 6252001,
@@ -5903,37 +5206,37 @@
             },
             "subdivisions": [
               {
-                "geoname_id": 6254928,
-                "iso_code": "VA",
+                "geoname_id": 4896861,
+                "iso_code": "IL",
                 "names": {
-                  "de": "Virginia",
-                  "en": "Virginia",
-                  "es": "Virginia",
-                  "fr": "Virginie",
-                  "ja": "バージニア州",
-                  "pt-BR": "Virgínia",
-                  "ru": "Вирджиния",
-                  "zh-CN": "弗吉尼亚州"
+                  "de": "Illinois",
+                  "en": "Illinois",
+                  "es": "Illinois",
+                  "fr": "Illinois",
+                  "ja": "イリノイ州",
+                  "pt-BR": "Ilinóis",
+                  "ru": "Иллинойс",
+                  "zh-CN": "伊利诺伊州"
                 }
               }
             ]
           }
         },
         {
-          "hostname": "connect.facebook.net",
-          "ip": "57.144.230.128",
+          "hostname": "platform.twitter.com",
+          "ip": "140.248.144.157",
           "geoip": {
             "city": {
-              "geoname_id": 4744870,
+              "geoname_id": 4887398,
               "names": {
-                "de": "Ashburn",
-                "en": "Ashburn",
-                "es": "Ashburn",
-                "fr": "Ashburn",
-                "ja": "アッシュバーン",
-                "pt-BR": "Ashburn",
-                "ru": "Ашберн",
-                "zh-CN": "阿什本"
+                "de": "Chicago",
+                "en": "Chicago",
+                "es": "Chicago",
+                "fr": "Chicago",
+                "ja": "シカゴ",
+                "pt-BR": "Chicago",
+                "ru": "Чикаго",
+                "zh-CN": "芝加哥"
               }
             },
             "continent": {
@@ -5966,42 +5269,41 @@
             },
             "location": {
               "accuracy_radius": 20,
-              "latitude": 39.0469,
-              "longitude": -77.4903,
-              "metro_code": 511,
-              "time_zone": "America/New_York"
+              "latitude": 41.8483,
+              "longitude": -87.6517,
+              "metro_code": 602,
+              "time_zone": "America/Chicago"
             },
             "postal": {
-              "code": "20149"
+              "code": "60602"
             },
             "registered_country": {
-              "geoname_id": 2963597,
-              "is_in_european_union": true,
-              "iso_code": "IE",
+              "geoname_id": 6252001,
+              "iso_code": "US",
               "names": {
-                "de": "Irland",
-                "en": "Ireland",
-                "es": "Irlanda",
-                "fr": "Irlande",
-                "ja": "アイルランド",
-                "pt-BR": "Irlanda",
-                "ru": "Ирландия",
-                "zh-CN": "爱尔兰"
+                "de": "USA",
+                "en": "United States",
+                "es": "Estados Unidos",
+                "fr": "États-Unis",
+                "ja": "アメリカ",
+                "pt-BR": "EUA",
+                "ru": "США",
+                "zh-CN": "美国"
               }
             },
             "subdivisions": [
               {
-                "geoname_id": 6254928,
-                "iso_code": "VA",
+                "geoname_id": 4896861,
+                "iso_code": "IL",
                 "names": {
-                  "de": "Virginia",
-                  "en": "Virginia",
-                  "es": "Virginia",
-                  "fr": "Virginie",
-                  "ja": "バージニア州",
-                  "pt-BR": "Virgínia",
-                  "ru": "Вирджиния",
-                  "zh-CN": "弗吉尼亚州"
+                  "de": "Illinois",
+                  "en": "Illinois",
+                  "es": "Illinois",
+                  "fr": "Illinois",
+                  "ja": "イリノイ州",
+                  "pt-BR": "Ilinóis",
+                  "ru": "Иллинойс",
+                  "zh-CN": "伊利诺伊州"
                 }
               }
             ]
@@ -6009,19 +5311,19 @@
         },
         {
           "hostname": "www.tiktok.com",
-          "ip": "23.213.158.83",
+          "ip": "23.33.22.78",
           "geoip": {
             "city": {
-              "geoname_id": 4744870,
+              "geoname_id": 4887398,
               "names": {
-                "de": "Ashburn",
-                "en": "Ashburn",
-                "es": "Ashburn",
-                "fr": "Ashburn",
-                "ja": "アッシュバーン",
-                "pt-BR": "Ashburn",
-                "ru": "Ашберн",
-                "zh-CN": "阿什本"
+                "de": "Chicago",
+                "en": "Chicago",
+                "es": "Chicago",
+                "fr": "Chicago",
+                "ja": "シカゴ",
+                "pt-BR": "Chicago",
+                "ru": "Чикаго",
+                "zh-CN": "芝加哥"
               }
             },
             "continent": {
@@ -6054,13 +5356,13 @@
             },
             "location": {
               "accuracy_radius": 20,
-              "latitude": 39.0469,
-              "longitude": -77.4903,
-              "metro_code": 511,
-              "time_zone": "America/New_York"
+              "latitude": 41.8483,
+              "longitude": -87.6517,
+              "metro_code": 602,
+              "time_zone": "America/Chicago"
             },
             "postal": {
-              "code": "20149"
+              "code": "60602"
             },
             "registered_country": {
               "geoname_id": 6252001,
@@ -6078,17 +5380,17 @@
             },
             "subdivisions": [
               {
-                "geoname_id": 6254928,
-                "iso_code": "VA",
+                "geoname_id": 4896861,
+                "iso_code": "IL",
                 "names": {
-                  "de": "Virginia",
-                  "en": "Virginia",
-                  "es": "Virginia",
-                  "fr": "Virginie",
-                  "ja": "バージニア州",
-                  "pt-BR": "Virgínia",
-                  "ru": "Вирджиния",
-                  "zh-CN": "弗吉尼亚州"
+                  "de": "Illinois",
+                  "en": "Illinois",
+                  "es": "Illinois",
+                  "fr": "Illinois",
+                  "ja": "イリノイ州",
+                  "pt-BR": "Ilinóis",
+                  "ru": "Иллинойс",
+                  "zh-CN": "伊利诺伊州"
                 }
               }
             ]
@@ -6096,7 +5398,7 @@
         },
         {
           "hostname": "syndication.twitter.com",
-          "ip": "162.159.140.229",
+          "ip": "172.66.0.227",
           "geoip": {
             "continent": {
               "code": "NA",
@@ -6206,7 +5508,7 @@
         },
         {
           "hostname": "genii-public.oos.cloudgouv-eu-west-1.outscale.com",
-          "ip": "185.21.195.135",
+          "ip": "80.247.8.7",
           "geoip": {
             "continent": {
               "code": "EU",
@@ -6262,7 +5564,7 @@
         },
         {
           "hostname": "s2.adform.net",
-          "ip": "185.167.164.44",
+          "ip": "185.167.164.45",
           "geoip": {
             "continent": {
               "code": "EU",
@@ -6372,223 +5674,7 @@
         },
         {
           "hostname": "www.googletagmanager.com",
-          "ip": "172.253.62.97",
-          "geoip": {
-            "continent": {
-              "code": "NA",
-              "geoname_id": 6255149,
-              "names": {
-                "de": "Nordamerika",
-                "en": "North America",
-                "es": "Norteamérica",
-                "fr": "Amérique du Nord",
-                "ja": "北アメリカ",
-                "pt-BR": "América do Norte",
-                "ru": "Северная Америка",
-                "zh-CN": "北美洲"
-              }
-            },
-            "country": {
-              "geoname_id": 6252001,
-              "iso_code": "US",
-              "names": {
-                "de": "USA",
-                "en": "United States",
-                "es": "Estados Unidos",
-                "fr": "États-Unis",
-                "ja": "アメリカ",
-                "pt-BR": "EUA",
-                "ru": "США",
-                "zh-CN": "美国"
-              }
-            },
-            "location": {
-              "accuracy_radius": 1000,
-              "latitude": 37.751,
-              "longitude": -97.822,
-              "time_zone": "America/Chicago"
-            },
-            "registered_country": {
-              "geoname_id": 6252001,
-              "iso_code": "US",
-              "names": {
-                "de": "USA",
-                "en": "United States",
-                "es": "Estados Unidos",
-                "fr": "États-Unis",
-                "ja": "アメリカ",
-                "pt-BR": "EUA",
-                "ru": "США",
-                "zh-CN": "美国"
-              }
-            }
-          }
-        },
-        {
-          "hostname": "ad.doubleclick.net",
-          "ip": "142.251.167.148",
-          "geoip": {
-            "continent": {
-              "code": "NA",
-              "geoname_id": 6255149,
-              "names": {
-                "de": "Nordamerika",
-                "en": "North America",
-                "es": "Norteamérica",
-                "fr": "Amérique du Nord",
-                "ja": "北アメリカ",
-                "pt-BR": "América do Norte",
-                "ru": "Северная Америка",
-                "zh-CN": "北美洲"
-              }
-            },
-            "country": {
-              "geoname_id": 6252001,
-              "iso_code": "US",
-              "names": {
-                "de": "USA",
-                "en": "United States",
-                "es": "Estados Unidos",
-                "fr": "États-Unis",
-                "ja": "アメリカ",
-                "pt-BR": "EUA",
-                "ru": "США",
-                "zh-CN": "美国"
-              }
-            },
-            "location": {
-              "accuracy_radius": 1000,
-              "latitude": 37.751,
-              "longitude": -97.822,
-              "time_zone": "America/Chicago"
-            },
-            "registered_country": {
-              "geoname_id": 6252001,
-              "iso_code": "US",
-              "names": {
-                "de": "USA",
-                "en": "United States",
-                "es": "Estados Unidos",
-                "fr": "États-Unis",
-                "ja": "アメリカ",
-                "pt-BR": "EUA",
-                "ru": "США",
-                "zh-CN": "美国"
-              }
-            }
-          }
-        },
-        {
-          "hostname": "9232743.fls.doubleclick.net",
-          "ip": "172.253.122.149",
-          "geoip": {
-            "continent": {
-              "code": "NA",
-              "geoname_id": 6255149,
-              "names": {
-                "de": "Nordamerika",
-                "en": "North America",
-                "es": "Norteamérica",
-                "fr": "Amérique du Nord",
-                "ja": "北アメリカ",
-                "pt-BR": "América do Norte",
-                "ru": "Северная Америка",
-                "zh-CN": "北美洲"
-              }
-            },
-            "country": {
-              "geoname_id": 6252001,
-              "iso_code": "US",
-              "names": {
-                "de": "USA",
-                "en": "United States",
-                "es": "Estados Unidos",
-                "fr": "États-Unis",
-                "ja": "アメリカ",
-                "pt-BR": "EUA",
-                "ru": "США",
-                "zh-CN": "美国"
-              }
-            },
-            "location": {
-              "accuracy_radius": 1000,
-              "latitude": 37.751,
-              "longitude": -97.822,
-              "time_zone": "America/Chicago"
-            },
-            "registered_country": {
-              "geoname_id": 6252001,
-              "iso_code": "US",
-              "names": {
-                "de": "USA",
-                "en": "United States",
-                "es": "Estados Unidos",
-                "fr": "États-Unis",
-                "ja": "アメリカ",
-                "pt-BR": "EUA",
-                "ru": "США",
-                "zh-CN": "美国"
-              }
-            }
-          }
-        },
-        {
-          "hostname": "www.google.com",
-          "ip": "142.251.151.119",
-          "geoip": {
-            "continent": {
-              "code": "NA",
-              "geoname_id": 6255149,
-              "names": {
-                "de": "Nordamerika",
-                "en": "North America",
-                "es": "Norteamérica",
-                "fr": "Amérique du Nord",
-                "ja": "北アメリカ",
-                "pt-BR": "América do Norte",
-                "ru": "Северная Америка",
-                "zh-CN": "北美洲"
-              }
-            },
-            "country": {
-              "geoname_id": 6252001,
-              "iso_code": "US",
-              "names": {
-                "de": "USA",
-                "en": "United States",
-                "es": "Estados Unidos",
-                "fr": "États-Unis",
-                "ja": "アメリカ",
-                "pt-BR": "EUA",
-                "ru": "США",
-                "zh-CN": "美国"
-              }
-            },
-            "location": {
-              "accuracy_radius": 1000,
-              "latitude": 37.751,
-              "longitude": -97.822,
-              "time_zone": "America/Chicago"
-            },
-            "registered_country": {
-              "geoname_id": 6252001,
-              "iso_code": "US",
-              "names": {
-                "de": "USA",
-                "en": "United States",
-                "es": "Estados Unidos",
-                "fr": "États-Unis",
-                "ja": "アメリカ",
-                "pt-BR": "EUA",
-                "ru": "США",
-                "zh-CN": "美国"
-              }
-            }
-          }
-        },
-        {
-          "hostname": "adservice.google.com",
-          "ip": "142.251.179.157",
+          "ip": "172.217.214.97",
           "geoip": {
             "continent": {
               "code": "NA",
@@ -6722,8 +5808,8 @@
           }
         },
         {
-          "hostname": "googleads.g.doubleclick.net",
-          "ip": "142.251.156.155",
+          "hostname": "ad.doubleclick.net",
+          "ip": "173.194.206.149",
           "geoip": {
             "continent": {
               "code": "NA",
@@ -6776,8 +5862,8 @@
           }
         },
         {
-          "hostname": "scripts.clarity.ms",
-          "ip": "150.171.109.113",
+          "hostname": "9232743.fls.doubleclick.net",
+          "ip": "74.125.132.148",
           "geoip": {
             "continent": {
               "code": "NA",
@@ -6830,62 +5916,8 @@
           }
         },
         {
-          "hostname": "c.clarity.ms",
-          "ip": "150.171.109.114",
-          "geoip": {
-            "continent": {
-              "code": "NA",
-              "geoname_id": 6255149,
-              "names": {
-                "de": "Nordamerika",
-                "en": "North America",
-                "es": "Norteamérica",
-                "fr": "Amérique du Nord",
-                "ja": "北アメリカ",
-                "pt-BR": "América do Norte",
-                "ru": "Северная Америка",
-                "zh-CN": "北美洲"
-              }
-            },
-            "country": {
-              "geoname_id": 6252001,
-              "iso_code": "US",
-              "names": {
-                "de": "USA",
-                "en": "United States",
-                "es": "Estados Unidos",
-                "fr": "États-Unis",
-                "ja": "アメリカ",
-                "pt-BR": "EUA",
-                "ru": "США",
-                "zh-CN": "美国"
-              }
-            },
-            "location": {
-              "accuracy_radius": 1000,
-              "latitude": 37.751,
-              "longitude": -97.822,
-              "time_zone": "America/Chicago"
-            },
-            "registered_country": {
-              "geoname_id": 6252001,
-              "iso_code": "US",
-              "names": {
-                "de": "USA",
-                "en": "United States",
-                "es": "Estados Unidos",
-                "fr": "États-Unis",
-                "ja": "アメリカ",
-                "pt-BR": "EUA",
-                "ru": "США",
-                "zh-CN": "美国"
-              }
-            }
-          }
-        },
-        {
-          "hostname": "c.bing.com",
-          "ip": "150.171.27.10",
+          "hostname": "www.google.com",
+          "ip": "142.251.155.119",
           "geoip": {
             "continent": {
               "code": "NA",
@@ -6939,7 +5971,7 @@
         },
         {
           "hostname": "server.adform.net",
-          "ip": "37.157.6.230",
+          "ip": "37.157.2.230",
           "geoip": {
             "continent": {
               "code": "EU",
@@ -6994,14 +6026,284 @@
           }
         },
         {
-          "hostname": "h.clarity.ms",
-          "ip": "51.8.64.151",
+          "hostname": "scripts.clarity.ms",
+          "ip": "150.171.110.194",
+          "geoip": {
+            "continent": {
+              "code": "NA",
+              "geoname_id": 6255149,
+              "names": {
+                "de": "Nordamerika",
+                "en": "North America",
+                "es": "Norteamérica",
+                "fr": "Amérique du Nord",
+                "ja": "北アメリカ",
+                "pt-BR": "América do Norte",
+                "ru": "Северная Америка",
+                "zh-CN": "北美洲"
+              }
+            },
+            "country": {
+              "geoname_id": 6252001,
+              "iso_code": "US",
+              "names": {
+                "de": "USA",
+                "en": "United States",
+                "es": "Estados Unidos",
+                "fr": "États-Unis",
+                "ja": "アメリカ",
+                "pt-BR": "EUA",
+                "ru": "США",
+                "zh-CN": "美国"
+              }
+            },
+            "location": {
+              "accuracy_radius": 1000,
+              "latitude": 37.751,
+              "longitude": -97.822,
+              "time_zone": "America/Chicago"
+            },
+            "registered_country": {
+              "geoname_id": 6252001,
+              "iso_code": "US",
+              "names": {
+                "de": "USA",
+                "en": "United States",
+                "es": "Estados Unidos",
+                "fr": "États-Unis",
+                "ja": "アメリカ",
+                "pt-BR": "EUA",
+                "ru": "США",
+                "zh-CN": "美国"
+              }
+            }
+          }
+        },
+        {
+          "hostname": "c.clarity.ms",
+          "ip": "150.171.110.195",
+          "geoip": {
+            "continent": {
+              "code": "NA",
+              "geoname_id": 6255149,
+              "names": {
+                "de": "Nordamerika",
+                "en": "North America",
+                "es": "Norteamérica",
+                "fr": "Amérique du Nord",
+                "ja": "北アメリカ",
+                "pt-BR": "América do Norte",
+                "ru": "Северная Америка",
+                "zh-CN": "北美洲"
+              }
+            },
+            "country": {
+              "geoname_id": 6252001,
+              "iso_code": "US",
+              "names": {
+                "de": "USA",
+                "en": "United States",
+                "es": "Estados Unidos",
+                "fr": "États-Unis",
+                "ja": "アメリカ",
+                "pt-BR": "EUA",
+                "ru": "США",
+                "zh-CN": "美国"
+              }
+            },
+            "location": {
+              "accuracy_radius": 1000,
+              "latitude": 37.751,
+              "longitude": -97.822,
+              "time_zone": "America/Chicago"
+            },
+            "registered_country": {
+              "geoname_id": 6252001,
+              "iso_code": "US",
+              "names": {
+                "de": "USA",
+                "en": "United States",
+                "es": "Estados Unidos",
+                "fr": "États-Unis",
+                "ja": "アメリカ",
+                "pt-BR": "EUA",
+                "ru": "США",
+                "zh-CN": "美国"
+              }
+            }
+          }
+        },
+        {
+          "hostname": "googleads.g.doubleclick.net",
+          "ip": "142.251.150.155",
+          "geoip": {
+            "continent": {
+              "code": "NA",
+              "geoname_id": 6255149,
+              "names": {
+                "de": "Nordamerika",
+                "en": "North America",
+                "es": "Norteamérica",
+                "fr": "Amérique du Nord",
+                "ja": "北アメリカ",
+                "pt-BR": "América do Norte",
+                "ru": "Северная Америка",
+                "zh-CN": "北美洲"
+              }
+            },
+            "country": {
+              "geoname_id": 6252001,
+              "iso_code": "US",
+              "names": {
+                "de": "USA",
+                "en": "United States",
+                "es": "Estados Unidos",
+                "fr": "États-Unis",
+                "ja": "アメリカ",
+                "pt-BR": "EUA",
+                "ru": "США",
+                "zh-CN": "美国"
+              }
+            },
+            "location": {
+              "accuracy_radius": 1000,
+              "latitude": 37.751,
+              "longitude": -97.822,
+              "time_zone": "America/Chicago"
+            },
+            "registered_country": {
+              "geoname_id": 6252001,
+              "iso_code": "US",
+              "names": {
+                "de": "USA",
+                "en": "United States",
+                "es": "Estados Unidos",
+                "fr": "États-Unis",
+                "ja": "アメリカ",
+                "pt-BR": "EUA",
+                "ru": "США",
+                "zh-CN": "美国"
+              }
+            }
+          }
+        },
+        {
+          "hostname": "c.bing.com",
+          "ip": "150.171.28.10",
+          "geoip": {
+            "continent": {
+              "code": "NA",
+              "geoname_id": 6255149,
+              "names": {
+                "de": "Nordamerika",
+                "en": "North America",
+                "es": "Norteamérica",
+                "fr": "Amérique du Nord",
+                "ja": "北アメリカ",
+                "pt-BR": "América do Norte",
+                "ru": "Северная Америка",
+                "zh-CN": "北美洲"
+              }
+            },
+            "country": {
+              "geoname_id": 6252001,
+              "iso_code": "US",
+              "names": {
+                "de": "USA",
+                "en": "United States",
+                "es": "Estados Unidos",
+                "fr": "États-Unis",
+                "ja": "アメリカ",
+                "pt-BR": "EUA",
+                "ru": "США",
+                "zh-CN": "美国"
+              }
+            },
+            "location": {
+              "accuracy_radius": 1000,
+              "latitude": 37.751,
+              "longitude": -97.822,
+              "time_zone": "America/Chicago"
+            },
+            "registered_country": {
+              "geoname_id": 6252001,
+              "iso_code": "US",
+              "names": {
+                "de": "USA",
+                "en": "United States",
+                "es": "Estados Unidos",
+                "fr": "États-Unis",
+                "ja": "アメリカ",
+                "pt-BR": "EUA",
+                "ru": "США",
+                "zh-CN": "美国"
+              }
+            }
+          }
+        },
+        {
+          "hostname": "adservice.google.com",
+          "ip": "108.177.121.155",
+          "geoip": {
+            "continent": {
+              "code": "NA",
+              "geoname_id": 6255149,
+              "names": {
+                "de": "Nordamerika",
+                "en": "North America",
+                "es": "Norteamérica",
+                "fr": "Amérique du Nord",
+                "ja": "北アメリカ",
+                "pt-BR": "América do Norte",
+                "ru": "Северная Америка",
+                "zh-CN": "北美洲"
+              }
+            },
+            "country": {
+              "geoname_id": 6252001,
+              "iso_code": "US",
+              "names": {
+                "de": "USA",
+                "en": "United States",
+                "es": "Estados Unidos",
+                "fr": "États-Unis",
+                "ja": "アメリカ",
+                "pt-BR": "EUA",
+                "ru": "США",
+                "zh-CN": "美国"
+              }
+            },
+            "location": {
+              "accuracy_radius": 1000,
+              "latitude": 37.751,
+              "longitude": -97.822,
+              "time_zone": "America/Chicago"
+            },
+            "registered_country": {
+              "geoname_id": 6252001,
+              "iso_code": "US",
+              "names": {
+                "de": "USA",
+                "en": "United States",
+                "es": "Estados Unidos",
+                "fr": "États-Unis",
+                "ja": "アメリカ",
+                "pt-BR": "EUA",
+                "ru": "США",
+                "zh-CN": "美国"
+              }
+            }
+          }
+        },
+        {
+          "hostname": "g.clarity.ms",
+          "ip": "20.85.17.170",
           "geoip": {
             "city": {
-              "geoname_id": 4756636,
+              "geoname_id": 4748634,
               "names": {
-                "en": "Dulles",
-                "ru": "Даллес Таун Центр"
+                "en": "Boydton",
+                "ru": "Бойдтон"
               }
             },
             "continent": {
@@ -7034,27 +6336,26 @@
             },
             "location": {
               "accuracy_radius": 20,
-              "latitude": 39.0367,
-              "longitude": -77.4209,
-              "metro_code": 511,
+              "latitude": 36.6694,
+              "longitude": -78.3877,
+              "metro_code": 560,
               "time_zone": "America/New_York"
             },
             "postal": {
-              "code": "20189"
+              "code": "23917"
             },
             "registered_country": {
-              "geoname_id": 2921044,
-              "is_in_european_union": true,
-              "iso_code": "DE",
+              "geoname_id": 6252001,
+              "iso_code": "US",
               "names": {
-                "de": "Deutschland",
-                "en": "Germany",
-                "es": "Alemania",
-                "fr": "Allemagne",
-                "ja": "ドイツ連邦共和国",
-                "pt-BR": "Alemanha",
-                "ru": "ФРГ",
-                "zh-CN": "德国"
+                "de": "USA",
+                "en": "United States",
+                "es": "Estados Unidos",
+                "fr": "États-Unis",
+                "ja": "アメリカ",
+                "pt-BR": "EUA",
+                "ru": "США",
+                "zh-CN": "美国"
               }
             },
             "subdivisions": [
@@ -7596,9 +6897,653 @@
         "extracted-results": [
           "63fd5c77-a88a-424e-84a1-6aa0687fec4b"
         ],
-        "ip": "20.190.190.193",
-        "timestamp": "2026-11-22T05:20:50.185651262Z",
+        "ip": "20.190.155.130",
+        "timestamp": "2026-11-29T05:50:15.732974405Z",
         "curl-command": "curl -X 'GET' -d '' -H 'Cookie: ***' -H 'Host: login.microsoftonline.com' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://login.microsoftonline.com:443/service-civique.gouv.fr/v2.0/.well-known/openid-configuration'",
+        "matcher-status": true
+      },
+      {
+        "template": "http/misconfiguration/http-missing-security-headers.yaml",
+        "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
+        "template-id": "http-missing-security-headers",
+        "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
+        "info": {
+          "name": "HTTP Missing Security Headers",
+          "author": [
+            "socketz",
+            "geeknik",
+            "g4l1t0",
+            "convisoappsec",
+            "kurohost",
+            "dawid-czarnecki",
+            "forgedhallpass",
+            "jub0bs",
+            "userdehghani",
+            "celbahraoui",
+            "safejulian"
+          ],
+          "tags": [
+            "misconfig",
+            "headers",
+            "generic",
+            "vuln"
+          ],
+          "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
+          "severity": "info",
+          "metadata": {
+            "max-request": 1
+          },
+          "classification": {
+            "cve-id": null,
+            "cwe-id": [
+              "cwe-693"
+            ]
+          }
+        },
+        "matcher-name": "x-content-type-options",
+        "type": "http",
+        "host": "www.service-civique.gouv.fr",
+        "port": "443",
+        "scheme": "https",
+        "url": "https://www.service-civique.gouv.fr",
+        "matched-at": "https://www.service-civique.gouv.fr",
+        "ip": "37.59.251.196",
+        "timestamp": "2026-11-29T05:50:28.693481537Z",
+        "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://www.service-civique.gouv.fr'",
+        "matcher-status": true
+      },
+      {
+        "template": "http/misconfiguration/http-missing-security-headers.yaml",
+        "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
+        "template-id": "http-missing-security-headers",
+        "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
+        "info": {
+          "name": "HTTP Missing Security Headers",
+          "author": [
+            "socketz",
+            "geeknik",
+            "g4l1t0",
+            "convisoappsec",
+            "kurohost",
+            "dawid-czarnecki",
+            "forgedhallpass",
+            "jub0bs",
+            "userdehghani",
+            "celbahraoui",
+            "safejulian"
+          ],
+          "tags": [
+            "misconfig",
+            "headers",
+            "generic",
+            "vuln"
+          ],
+          "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
+          "severity": "info",
+          "metadata": {
+            "max-request": 1
+          },
+          "classification": {
+            "cve-id": null,
+            "cwe-id": [
+              "cwe-693"
+            ]
+          }
+        },
+        "matcher-name": "x-permitted-cross-domain-policies",
+        "type": "http",
+        "host": "www.service-civique.gouv.fr",
+        "port": "443",
+        "scheme": "https",
+        "url": "https://www.service-civique.gouv.fr",
+        "matched-at": "https://www.service-civique.gouv.fr",
+        "ip": "37.59.251.196",
+        "timestamp": "2026-11-29T05:50:28.693678133Z",
+        "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://www.service-civique.gouv.fr'",
+        "matcher-status": true
+      },
+      {
+        "template": "http/misconfiguration/http-missing-security-headers.yaml",
+        "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
+        "template-id": "http-missing-security-headers",
+        "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
+        "info": {
+          "name": "HTTP Missing Security Headers",
+          "author": [
+            "socketz",
+            "geeknik",
+            "g4l1t0",
+            "convisoappsec",
+            "kurohost",
+            "dawid-czarnecki",
+            "forgedhallpass",
+            "jub0bs",
+            "userdehghani",
+            "celbahraoui",
+            "safejulian"
+          ],
+          "tags": [
+            "misconfig",
+            "headers",
+            "generic",
+            "vuln"
+          ],
+          "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
+          "severity": "info",
+          "metadata": {
+            "max-request": 1
+          },
+          "classification": {
+            "cve-id": null,
+            "cwe-id": [
+              "cwe-693"
+            ]
+          }
+        },
+        "matcher-name": "strict-transport-security",
+        "type": "http",
+        "host": "www.service-civique.gouv.fr",
+        "port": "443",
+        "scheme": "https",
+        "url": "https://www.service-civique.gouv.fr",
+        "matched-at": "https://www.service-civique.gouv.fr",
+        "ip": "37.59.251.196",
+        "timestamp": "2026-11-29T05:50:28.693794498Z",
+        "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://www.service-civique.gouv.fr'",
+        "matcher-status": true
+      },
+      {
+        "template": "http/misconfiguration/http-missing-security-headers.yaml",
+        "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
+        "template-id": "http-missing-security-headers",
+        "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
+        "info": {
+          "name": "HTTP Missing Security Headers",
+          "author": [
+            "socketz",
+            "geeknik",
+            "g4l1t0",
+            "convisoappsec",
+            "kurohost",
+            "dawid-czarnecki",
+            "forgedhallpass",
+            "jub0bs",
+            "userdehghani",
+            "celbahraoui",
+            "safejulian"
+          ],
+          "tags": [
+            "misconfig",
+            "headers",
+            "generic",
+            "vuln"
+          ],
+          "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
+          "severity": "info",
+          "metadata": {
+            "max-request": 1
+          },
+          "classification": {
+            "cve-id": null,
+            "cwe-id": [
+              "cwe-693"
+            ]
+          }
+        },
+        "matcher-name": "content-security-policy",
+        "type": "http",
+        "host": "www.service-civique.gouv.fr",
+        "port": "443",
+        "scheme": "https",
+        "url": "https://www.service-civique.gouv.fr",
+        "matched-at": "https://www.service-civique.gouv.fr",
+        "ip": "37.59.251.196",
+        "timestamp": "2026-11-29T05:50:28.693910292Z",
+        "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://www.service-civique.gouv.fr'",
+        "matcher-status": true
+      },
+      {
+        "template": "http/misconfiguration/http-missing-security-headers.yaml",
+        "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
+        "template-id": "http-missing-security-headers",
+        "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
+        "info": {
+          "name": "HTTP Missing Security Headers",
+          "author": [
+            "socketz",
+            "geeknik",
+            "g4l1t0",
+            "convisoappsec",
+            "kurohost",
+            "dawid-czarnecki",
+            "forgedhallpass",
+            "jub0bs",
+            "userdehghani",
+            "celbahraoui",
+            "safejulian"
+          ],
+          "tags": [
+            "misconfig",
+            "headers",
+            "generic",
+            "vuln"
+          ],
+          "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
+          "severity": "info",
+          "metadata": {
+            "max-request": 1
+          },
+          "classification": {
+            "cve-id": null,
+            "cwe-id": [
+              "cwe-693"
+            ]
+          }
+        },
+        "matcher-name": "referrer-policy",
+        "type": "http",
+        "host": "www.service-civique.gouv.fr",
+        "port": "443",
+        "scheme": "https",
+        "url": "https://www.service-civique.gouv.fr",
+        "matched-at": "https://www.service-civique.gouv.fr",
+        "ip": "37.59.251.196",
+        "timestamp": "2026-11-29T05:50:28.694019677Z",
+        "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://www.service-civique.gouv.fr'",
+        "matcher-status": true
+      },
+      {
+        "template": "http/misconfiguration/http-missing-security-headers.yaml",
+        "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
+        "template-id": "http-missing-security-headers",
+        "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
+        "info": {
+          "name": "HTTP Missing Security Headers",
+          "author": [
+            "socketz",
+            "geeknik",
+            "g4l1t0",
+            "convisoappsec",
+            "kurohost",
+            "dawid-czarnecki",
+            "forgedhallpass",
+            "jub0bs",
+            "userdehghani",
+            "celbahraoui",
+            "safejulian"
+          ],
+          "tags": [
+            "misconfig",
+            "headers",
+            "generic",
+            "vuln"
+          ],
+          "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
+          "severity": "info",
+          "metadata": {
+            "max-request": 1
+          },
+          "classification": {
+            "cve-id": null,
+            "cwe-id": [
+              "cwe-693"
+            ]
+          }
+        },
+        "matcher-name": "cross-origin-embedder-policy",
+        "type": "http",
+        "host": "www.service-civique.gouv.fr",
+        "port": "443",
+        "scheme": "https",
+        "url": "https://www.service-civique.gouv.fr",
+        "matched-at": "https://www.service-civique.gouv.fr",
+        "ip": "37.59.251.196",
+        "timestamp": "2026-11-29T05:50:28.694129873Z",
+        "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://www.service-civique.gouv.fr'",
+        "matcher-status": true
+      },
+      {
+        "template": "http/misconfiguration/http-missing-security-headers.yaml",
+        "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
+        "template-id": "http-missing-security-headers",
+        "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
+        "info": {
+          "name": "HTTP Missing Security Headers",
+          "author": [
+            "socketz",
+            "geeknik",
+            "g4l1t0",
+            "convisoappsec",
+            "kurohost",
+            "dawid-czarnecki",
+            "forgedhallpass",
+            "jub0bs",
+            "userdehghani",
+            "celbahraoui",
+            "safejulian"
+          ],
+          "tags": [
+            "misconfig",
+            "headers",
+            "generic",
+            "vuln"
+          ],
+          "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
+          "severity": "info",
+          "metadata": {
+            "max-request": 1
+          },
+          "classification": {
+            "cve-id": null,
+            "cwe-id": [
+              "cwe-693"
+            ]
+          }
+        },
+        "matcher-name": "cross-origin-opener-policy",
+        "type": "http",
+        "host": "www.service-civique.gouv.fr",
+        "port": "443",
+        "scheme": "https",
+        "url": "https://www.service-civique.gouv.fr",
+        "matched-at": "https://www.service-civique.gouv.fr",
+        "ip": "37.59.251.196",
+        "timestamp": "2026-11-29T05:50:28.694240019Z",
+        "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://www.service-civique.gouv.fr'",
+        "matcher-status": true
+      },
+      {
+        "template": "http/misconfiguration/http-missing-security-headers.yaml",
+        "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
+        "template-id": "http-missing-security-headers",
+        "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
+        "info": {
+          "name": "HTTP Missing Security Headers",
+          "author": [
+            "socketz",
+            "geeknik",
+            "g4l1t0",
+            "convisoappsec",
+            "kurohost",
+            "dawid-czarnecki",
+            "forgedhallpass",
+            "jub0bs",
+            "userdehghani",
+            "celbahraoui",
+            "safejulian"
+          ],
+          "tags": [
+            "misconfig",
+            "headers",
+            "generic",
+            "vuln"
+          ],
+          "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
+          "severity": "info",
+          "metadata": {
+            "max-request": 1
+          },
+          "classification": {
+            "cve-id": null,
+            "cwe-id": [
+              "cwe-693"
+            ]
+          }
+        },
+        "matcher-name": "cross-origin-resource-policy",
+        "type": "http",
+        "host": "www.service-civique.gouv.fr",
+        "port": "443",
+        "scheme": "https",
+        "url": "https://www.service-civique.gouv.fr",
+        "matched-at": "https://www.service-civique.gouv.fr",
+        "ip": "37.59.251.196",
+        "timestamp": "2026-11-29T05:50:28.694369324Z",
+        "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://www.service-civique.gouv.fr'",
+        "matcher-status": true
+      },
+      {
+        "template": "http/misconfiguration/http-missing-security-headers.yaml",
+        "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
+        "template-id": "http-missing-security-headers",
+        "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
+        "info": {
+          "name": "HTTP Missing Security Headers",
+          "author": [
+            "socketz",
+            "geeknik",
+            "g4l1t0",
+            "convisoappsec",
+            "kurohost",
+            "dawid-czarnecki",
+            "forgedhallpass",
+            "jub0bs",
+            "userdehghani",
+            "celbahraoui",
+            "safejulian"
+          ],
+          "tags": [
+            "misconfig",
+            "headers",
+            "generic",
+            "vuln"
+          ],
+          "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
+          "severity": "info",
+          "metadata": {
+            "max-request": 1
+          },
+          "classification": {
+            "cve-id": null,
+            "cwe-id": [
+              "cwe-693"
+            ]
+          }
+        },
+        "matcher-name": "permissions-policy",
+        "type": "http",
+        "host": "www.service-civique.gouv.fr",
+        "port": "443",
+        "scheme": "https",
+        "url": "https://www.service-civique.gouv.fr",
+        "matched-at": "https://www.service-civique.gouv.fr",
+        "ip": "37.59.251.196",
+        "timestamp": "2026-11-29T05:50:28.694487211Z",
+        "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://www.service-civique.gouv.fr'",
+        "matcher-status": true
+      },
+      {
+        "template": "http/misconfiguration/http-missing-security-headers.yaml",
+        "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
+        "template-id": "http-missing-security-headers",
+        "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
+        "info": {
+          "name": "HTTP Missing Security Headers",
+          "author": [
+            "socketz",
+            "geeknik",
+            "g4l1t0",
+            "convisoappsec",
+            "kurohost",
+            "dawid-czarnecki",
+            "forgedhallpass",
+            "jub0bs",
+            "userdehghani",
+            "celbahraoui",
+            "safejulian"
+          ],
+          "tags": [
+            "misconfig",
+            "headers",
+            "generic",
+            "vuln"
+          ],
+          "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
+          "severity": "info",
+          "metadata": {
+            "max-request": 1
+          },
+          "classification": {
+            "cve-id": null,
+            "cwe-id": [
+              "cwe-693"
+            ]
+          }
+        },
+        "matcher-name": "x-frame-options",
+        "type": "http",
+        "host": "www.service-civique.gouv.fr",
+        "port": "443",
+        "scheme": "https",
+        "url": "https://www.service-civique.gouv.fr",
+        "matched-at": "https://www.service-civique.gouv.fr",
+        "ip": "37.59.251.196",
+        "timestamp": "2026-11-29T05:50:28.694602976Z",
+        "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://www.service-civique.gouv.fr'",
+        "matcher-status": true
+      },
+      {
+        "template": "dns/aaaa-fingerprint.yaml",
+        "template-url": "https://cloud.projectdiscovery.io/public/aaaa-fingerprint",
+        "template-id": "aaaa-fingerprint",
+        "template-path": "/home/runner/nuclei-templates/dns/aaaa-fingerprint.yaml",
+        "info": {
+          "name": "AAAA Record - IPv6 Detection",
+          "author": [
+            "rxerium"
+          ],
+          "tags": [
+            "dns",
+            "aaaa",
+            "ipv6",
+            "discovery"
+          ],
+          "description": "An AAAA record was detected. AAAA records are used to map domain names to IPv6 addresses.\n",
+          "reference": [
+            "https://www.cloudflare.com/learning/dns/dns-records/dns-aaaa-record/",
+            "https://en.wikipedia.org/wiki/IPv6_address"
+          ],
+          "severity": "info",
+          "metadata": {
+            "max-request": 1
+          },
+          "classification": {
+            "cve-id": null,
+            "cwe-id": [
+              "cwe-200"
+            ]
+          }
+        },
+        "type": "dns",
+        "host": "www.service-civique.gouv.fr",
+        "matched-at": "www.service-civique.gouv.fr",
+        "extracted-results": [
+          "2001:41d0:203:9faf::1",
+          "2001:41d0:303:f29c::1",
+          "2001:41d0:b00:d500::252",
+          "2001:41d0:b00:d500::251"
+        ],
+        "timestamp": "2026-11-29T05:51:04.300233212Z",
+        "matcher-status": true
+      },
+      {
+        "template": "dns/dns-saas-service-detection.yaml",
+        "template-url": "https://cloud.projectdiscovery.io/public/dns-saas-service-detection",
+        "template-id": "dns-saas-service-detection",
+        "template-path": "/home/runner/nuclei-templates/dns/dns-saas-service-detection.yaml",
+        "info": {
+          "name": "DNS SaaS Service Detection",
+          "author": [
+            "noah @thesubtlety",
+            "pdteam"
+          ],
+          "tags": [
+            "dns",
+            "service",
+            "discovery"
+          ],
+          "description": "A CNAME DNS record was discovered",
+          "reference": [
+            "https://ns1.com/resources/cname",
+            "https://www.theregister.com/2021/02/24/dns_cname_tracking/",
+            "https://www.ionos.com/digitalguide/hosting/technical-matters/cname-record/"
+          ],
+          "severity": "info",
+          "metadata": {
+            "max-request": 1
+          }
+        },
+        "type": "dns",
+        "host": "www.service-civique.gouv.fr",
+        "matched-at": "www.service-civique.gouv.fr",
+        "extracted-results": [
+          "p1-ogo-6.ogosecurity.com"
+        ],
+        "timestamp": "2026-11-29T05:51:04.438976937Z",
+        "matcher-status": true
+      },
+      {
+        "template": "ssl/detect-ssl-issuer.yaml",
+        "template-url": "https://cloud.projectdiscovery.io/public/ssl-issuer",
+        "template-id": "ssl-issuer",
+        "template-path": "/home/runner/nuclei-templates/ssl/detect-ssl-issuer.yaml",
+        "info": {
+          "name": "Detect SSL Certificate Issuer",
+          "author": [
+            "lingtren"
+          ],
+          "tags": [
+            "ssl",
+            "tls",
+            "discovery"
+          ],
+          "description": "Extract the issuer's organization from the target's certificate. Issuers are entities which sign and distribute certificates.\n",
+          "severity": "info",
+          "metadata": {
+            "max-request": 1
+          }
+        },
+        "type": "ssl",
+        "host": "www.service-civique.gouv.fr",
+        "port": "443",
+        "matched-at": "www.service-civique.gouv.fr:443",
+        "extracted-results": [
+          "Let's Encrypt"
+        ],
+        "ip": "37.59.251.196",
+        "timestamp": "2026-11-29T05:51:04.575850729Z",
+        "matcher-status": true
+      },
+      {
+        "template": "ssl/ssl-dns-names.yaml",
+        "template-url": "https://cloud.projectdiscovery.io/public/ssl-dns-names",
+        "template-id": "ssl-dns-names",
+        "template-path": "/home/runner/nuclei-templates/ssl/ssl-dns-names.yaml",
+        "info": {
+          "name": "SSL DNS Names",
+          "author": [
+            "pdteam"
+          ],
+          "tags": [
+            "ssl",
+            "tls",
+            "vuln"
+          ],
+          "description": "Extract the Subject Alternative Name (SAN) from the target's certificate. SAN facilitates the usage of additional hostnames with the same certificate.\n",
+          "severity": "info",
+          "metadata": {
+            "max-request": 1
+          }
+        },
+        "type": "ssl",
+        "host": "www.service-civique.gouv.fr",
+        "port": "443",
+        "matched-at": "www.service-civique.gouv.fr:443",
+        "extracted-results": [
+          "www.service-civique.gouv.fr"
+        ],
+        "ip": "37.59.251.196",
+        "timestamp": "2026-11-29T05:51:04.576009008Z",
         "matcher-status": true
       }
     ],
@@ -7811,12 +7756,12 @@
           "cache-control": "public,max-age=0,must-revalidate",
           "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
           "content-type": "text/html; charset=UTF-8",
-          "date": "Sun, 22 Nov 2026 05:19:55 GMT",
+          "date": "Sun, 29 Nov 2026 05:53:09 GMT",
           "etag": "W/\"70b7a413445c55800ba31fe109f9cc0a-ssl\"",
           "server": "Netlify",
           "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
           "vary": "Accept-Encoding",
-          "x-nf-request-id": "01M80V4PHK1NA12VS4T0PKBW5Z",
+          "x-nf-request-id": "01M8JXTK4CWMPZ5ADWM6XK0BRM",
           "connection": "close",
           "transfer-encoding": "chunked"
         }
@@ -10169,12 +10114,12 @@
         "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
         "content-encoding": "br",
         "content-type": "text/html; charset=UTF-8",
-        "date": "Sun, 22 Nov 2026 05:20:05 GMT",
+        "date": "Sun, 29 Nov 2026 05:53:24 GMT",
         "etag": "W/\"70b7a413445c55800ba31fe109f9cc0a-ssl\"",
         "server": "Netlify",
         "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
         "vary": "Accept-Encoding",
-        "x-nf-request-id": "01M80V4ZX6ANNZ8DBB0VRKK4WF"
+        "x-nf-request-id": "01M8JXV1WYYVZGJ84Y3A46FCJ7"
       },
       "endpoints": [
         {
@@ -10266,7 +10211,7 @@
         },
         {
           "hostname": "unpkg.com",
-          "ip": "104.18.1.22",
+          "ip": "104.18.0.22",
           "geoip": {
             "registered_country": {
               "geoname_id": 6252001,
@@ -10496,12 +10441,12 @@
         },
         "type": "dns",
         "host": "firesplash.netlify.app",
-        "matched-at": "3M853QNhWFs7WSK7LGmIDrOcbXb-3M853QNhWFs7WSK7LGmIDrOcbXb.firesplash.netlify.app",
+        "matched-at": "3MlihuZIhJyoRB1kg4p1AKQkfRD-3MlihuZIhJyoRB1kg4p1AKQkfRD.firesplash.netlify.app",
         "extracted-results": [
-          "52.52.192.191",
-          "13.52.188.95"
+          "98.84.224.111",
+          "18.208.88.157"
         ],
-        "timestamp": "2026-11-15T05:06:01.180887825Z",
+        "timestamp": "2026-11-29T05:54:41.0783265Z",
         "matcher-status": true
       }
     ],
@@ -10711,15 +10656,16 @@
         "testsPassed": 5,
         "testsQuantity": 10,
         "responseHeaders": {
-          "date": "Sun, 22 Nov 2026 05:22:47 GMT",
+          "date": "Sun, 29 Nov 2026 05:54:15 GMT",
           "set-cookie": [
-            "bot_mitigation_cookie=NC5VPCSSG57BKKGHEZPADTLCXPB3VILLPT3A2FQHQEP2G7QKN6BDUS2Z73P5COK7N2US7CFBWVEL2T7QQYU5ED2E6BJKGZUF25SX52WK6FTSPYZPYTUA====; Path=/; SameSite=lax"
+            "bot_mitigation_cookie=S6ZJG37B25QWJBCMIBBADBDGDHQ6XQDLFWFWYAOXJ5CIWQXSS5WJCNOLGEHLCNHZ3DBQVKFC4P7TOVO2B5YMD5X5S7BRZUA442FHH2O6NQDTQYJTKT6Q====; Path=/; SameSite=lax"
           ],
           "content-type": "text/html",
           "cache-control": "no-store",
+          "x-robots-tag": "noindex",
           "vary": "Accept-Encoding",
-          "content-length": "205",
-          "x-cp-via": "C2-a480946f-41de1b6a",
+          "content-length": "206",
+          "x-cp-via": "C2-dab398cd-be0bbe69",
           "connection": "close"
         }
       },
@@ -13007,7 +12953,7 @@
       "cookies": [
         {
           "name": "bot_mitigation_cookie",
-          "value": "Z2B24BMQVCLUOUM24BAHJARWSMER4NPRLJLTEU2OIEPRLF6472VVRA4M4MYAR6AT2PIERKVVHE5LE7AZHK7ELYZCO5XEXBQAAUUFDZ3NAXMZM===",
+          "value": "WN53P5UXYB4CER54UDBYEN7AUZAARCSRWT3JNZKNZVSHPSWS7OA3FSS43TBVUNLBJZ46HOEXT2ZDPNUEHU7OYTM2ENRGYINHHGJMNPXCDUC76===",
           "domain": "mairie.ants.gouv.fr",
           "path": "/",
           "expires": -1,
@@ -13023,12 +12969,12 @@
       ],
       "headers": {
         "content-encoding": "br",
-        "content-security-policy": "default-src 'self';style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://storage.googleapis.com/genii-public/ https://cdn.jsdelivr.net/npm/@gouvfr/ https://www.cybermalveillance.gouv.fr/build-widget/ https://genii-script.tolk.ai https://genii-messages-01.tolk.ai https://genii-messages-02.tolk.ai https://genii-messages-03.tolk.ai https://genii-messages-04.tolk.ai https://genii-messages-05.tolk.ai https://genii-messages-06.tolk.ai;script-src 'self' https://*.ants.gouv.fr https://gva.et-gv.fr 'nonce-a2b5972c-6c41-41f4-b827-ee5cc58f8b1a' https://captcha.liveidentity.com https://cdn.woopic.com/ https://cake.cdn.s.woopic.com/ https://www.cybermalveillance.gouv.fr/build-widget/ https://genii-script.tolk.ai https://genii-messages-01.tolk.ai https://genii-messages-02.tolk.ai https://genii-messages-03.tolk.ai https://genii-messages-04.tolk.ai https://genii-messages-05.tolk.ai https://genii-messages-06.tolk.ai;frame-src 'self' https://www.youtube.com/ https://www.dailymotion.com/ https://player.vimeo.com/ https://www.cybermalveillance.gouv.fr/;connect-src 'self' https://geo.api.gouv.fr https://*.ants.gouv.fr https://genii-api.tolk.ai https://genii-messages.tolk.ai wss://genii-messages.tolk.ai wss://genii-messages-03.tolk.ai wss://genii-messages-04.tolk.ai https://api.ipify.org https://captcha.liveidentity.com;font-src 'self' https://fonts.gstatic.com https://cdn.jsdelivr.net/npm/@gouvfr/ https://www.cybermalveillance.gouv.fr/build-widget/ data:;img-src 'self' https: http: data:;media-src 'self' https://captcha.liveidentity.com;object-src 'none';base-uri 'self';form-action 'self';frame-ancestors 'self';script-src-attr 'none';upgrade-insecure-requests\nframe-ancestors 'self'",
+        "content-security-policy": "default-src 'self';style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://storage.googleapis.com/genii-public/ https://cdn.jsdelivr.net/npm/@gouvfr/ https://www.cybermalveillance.gouv.fr/build-widget/ https://genii-script.tolk.ai https://genii-messages-01.tolk.ai https://genii-messages-02.tolk.ai https://genii-messages-03.tolk.ai https://genii-messages-04.tolk.ai https://genii-messages-05.tolk.ai https://genii-messages-06.tolk.ai;script-src 'self' https://*.ants.gouv.fr https://gva.et-gv.fr 'nonce-48f5e399-8c85-4634-926f-35516d90a209' https://captcha.liveidentity.com https://cdn.woopic.com/ https://cake.cdn.s.woopic.com/ https://www.cybermalveillance.gouv.fr/build-widget/ https://genii-script.tolk.ai https://genii-messages-01.tolk.ai https://genii-messages-02.tolk.ai https://genii-messages-03.tolk.ai https://genii-messages-04.tolk.ai https://genii-messages-05.tolk.ai https://genii-messages-06.tolk.ai;frame-src 'self' https://www.youtube.com/ https://www.dailymotion.com/ https://player.vimeo.com/ https://www.cybermalveillance.gouv.fr/;connect-src 'self' https://geo.api.gouv.fr https://*.ants.gouv.fr https://genii-api.tolk.ai https://genii-messages.tolk.ai wss://genii-messages.tolk.ai wss://genii-messages-03.tolk.ai wss://genii-messages-04.tolk.ai https://api.ipify.org https://captcha.liveidentity.com;font-src 'self' https://fonts.gstatic.com https://cdn.jsdelivr.net/npm/@gouvfr/ https://www.cybermalveillance.gouv.fr/build-widget/ data:;img-src 'self' https: http: data:;media-src 'self' https://captcha.liveidentity.com;object-src 'none';base-uri 'self';form-action 'self';frame-ancestors 'self';script-src-attr 'none';upgrade-insecure-requests\nframe-ancestors 'self'",
         "content-type": "text/html; charset=utf-8",
         "cross-origin-opener-policy": "same-origin",
         "cross-origin-resource-policy": "same-origin",
-        "date": "Sun, 22 Nov 2026 05:23:01 GMT",
-        "etag": "W/\"e6ef2-Z6fxTckY/b8hmo/Q6IAV8wsuFvY\"",
+        "date": "Sun, 29 Nov 2026 05:54:33 GMT",
+        "etag": "W/\"eafbe-oG8L5FiDyZDToynqC9HpictVrMA\"",
         "origin-agent-cluster": "?1",
         "permissions-policy": "geolocation=(self), autoplay=(), camera=(), fullscreen=(), microphone=(), payment=()\ncamera=(), geolocation=(), microphone=()",
         "referrer-policy": "strict-origin-when-cross-origin\nstrict-origin-when-cross-origin",
@@ -13036,7 +12982,7 @@
         "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
         "vary": "Accept-Encoding",
         "x-content-type-options": "nosniff\nnosniff",
-        "x-cp-via": "C3-eaa9bf51-8c9ee832",
+        "x-cp-via": "C3-347e8076-0470fb17",
         "x-dns-prefetch-control": "off",
         "x-download-options": "noopen",
         "x-frame-options": "SAMEORIGIN\nSAMEORIGIN",
@@ -13046,7 +12992,7 @@
       "endpoints": [
         {
           "hostname": "mairie.ants.gouv.fr",
-          "ip": "87.98.187.73",
+          "ip": "46.105.60.75",
           "geoip": {
             "continent": {
               "code": "EU",
@@ -13182,7 +13128,104 @@
       ]
     },
     "zap": null,
-    "nuclei": [],
+    "nuclei": [
+      {
+        "template": "http/misconfiguration/cookies-without-httponly.yaml",
+        "template-url": "https://cloud.projectdiscovery.io/public/cookies-without-httponly",
+        "template-id": "cookies-without-httponly",
+        "template-path": "/home/runner/nuclei-templates/http/misconfiguration/cookies-without-httponly.yaml",
+        "info": {
+          "name": "Cookies without HttpOnly attribute - Detect",
+          "author": [
+            "rj coleman",
+            "mr.bobo hp"
+          ],
+          "tags": [
+            "misconfig",
+            "http",
+            "cookie",
+            "generic",
+            "vuln"
+          ],
+          "description": "Checks whether cookies in the HTTP response contain the HttpOnly attribute. If the HttpOnly flag is set, it means that the cookie is HTTP-only\n",
+          "impact": "Lack of HttpOnly flag on cookies increases the risk of client-side attacks, compromising user session security and data privacy.\n",
+          "reference": [
+            "https://owasp.org/www-community/HttpOnly"
+          ],
+          "severity": "info",
+          "metadata": {
+            "max-request": 1,
+            "verified": true
+          },
+          "classification": {
+            "cve-id": null,
+            "cwe-id": [
+              "cwe-1004"
+            ],
+            "cvss-metrics": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:N"
+          },
+          "remediation": "Ensure that all cookies are set with the HttpOnly attribute to prevent client-side access.\n"
+        },
+        "type": "javascript",
+        "host": "mairie.ants.gouv.fr",
+        "port": "443",
+        "url": "https://mairie.ants.gouv.fr/?lang=fr",
+        "matched-at": "mairie.ants.gouv.fr",
+        "extracted-results": [
+          "bot_mitigation_cookie"
+        ],
+        "timestamp": "2026-11-29T05:57:48.925244071Z",
+        "matcher-status": true
+      },
+      {
+        "template": "http/misconfiguration/cookies-without-secure.yaml",
+        "template-url": "https://cloud.projectdiscovery.io/public/cookies-without-secure",
+        "template-id": "cookies-without-secure",
+        "template-path": "/home/runner/nuclei-templates/http/misconfiguration/cookies-without-secure.yaml",
+        "info": {
+          "name": "Cookies without Secure attribute - Detect",
+          "author": [
+            "vthiery",
+            "rj coleman"
+          ],
+          "tags": [
+            "misconfig",
+            "http",
+            "cookie",
+            "generic",
+            "vuln"
+          ],
+          "description": "Checks whether cookies in the HTTP response contain the Secure attribute. If the Secure flag is set, it means that the cookie can only be transmitted over HTTPS\n",
+          "impact": "Lack of Secure flag on cookies allows the cookie to be sent over unsecure HTTP, making it vulnerable to man-in-the-middle (MITM) attacks.\n",
+          "reference": [
+            "https://owasp.org/www-community/controls/SecureCookieAttribute"
+          ],
+          "severity": "info",
+          "metadata": {
+            "max-request": 1,
+            "verified": true
+          },
+          "classification": {
+            "cve-id": null,
+            "cwe-id": [
+              "cwe-614"
+            ],
+            "cvss-metrics": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:N"
+          },
+          "remediation": "Ensure that all cookies are set with the Secure attribute to prevent MITM attacks.\n"
+        },
+        "type": "javascript",
+        "host": "mairie.ants.gouv.fr",
+        "port": "443",
+        "url": "https://mairie.ants.gouv.fr/?lang=fr",
+        "matched-at": "mairie.ants.gouv.fr",
+        "extracted-results": [
+          "bot_mitigation_cookie"
+        ],
+        "timestamp": "2026-11-29T05:57:49.310134091Z",
+        "matcher-status": true
+      }
+    ],
     "lhr": [
       {
         "requestedUrl": "https://mairie.ants.gouv.fr/?lang=fr",
@@ -13396,21 +13439,21 @@
           "last-modified": "Tue, 27 Oct 2026 17:21:12 GMT",
           "access-control-allow-origin": "*",
           "etag": "W/\"6ae0dd88-8522\"",
-          "expires": "Sun, 22 Nov 2026 05:16:45 GMT",
+          "expires": "Sun, 29 Nov 2026 06:05:36 GMT",
           "cache-control": "max-age=600",
-          "x-proxy-cache": "REVALIDATED",
-          "x-github-request-id": "E778:34251E:1F6C59:23F919:6B027C5F",
-          "x-github-edge-region": "westus3",
+          "x-proxy-cache": "EXPIRED",
+          "x-github-request-id": "E960:3FD52E:40D4817:46B9A5D:6B0BBE58",
+          "x-github-edge-region": "iad",
           "accept-ranges": "bytes",
-          "date": "Sun, 22 Nov 2026 05:25:07 GMT",
+          "date": "Sun, 29 Nov 2026 05:58:18 GMT",
           "via": "1.1 varnish",
-          "age": "50",
-          "x-served-by": "cache-pao-kpao1770035-PAO",
+          "age": "117",
+          "x-served-by": "cache-chi-kmdw8640054-CHI",
           "x-cache": "HIT",
-          "x-cache-hits": "2",
-          "x-timer": "S1795325107.272391,VS0,VE1",
+          "x-cache-hits": "1",
+          "x-timer": "S1795931898.208399,VS0,VE1",
           "vary": "Accept-Encoding",
-          "x-fastly-request-id": "0a44ecaf0eae2c2c59ad2797f7fad2cbea78a34b"
+          "x-fastly-request-id": "55881ce8c55b2d3fb26c6117ef7c6721244f696a"
         }
       },
       "tests": {
@@ -16947,10 +16990,10 @@
       "cookies": [
         {
           "name": "_pk_id.281.b6ea",
-          "value": "39eb06d2a2c1d868.1795325123.",
+          "value": "362636ef59424ca6.1795931914.",
           "domain": "ecoresponsable.numerique.gouv.fr",
           "path": "/",
-          "expires": 1829280323,
+          "expires": 1829887114,
           "size": 43,
           "httpOnly": false,
           "secure": false,
@@ -16965,7 +17008,7 @@
           "value": "1",
           "domain": "ecoresponsable.numerique.gouv.fr",
           "path": "/",
-          "expires": 1795326923,
+          "expires": 1795933714,
           "size": 17,
           "httpOnly": false,
           "secure": false,
@@ -16979,31 +17022,31 @@
       "headers": {
         "accept-ranges": "bytes",
         "access-control-allow-origin": "*",
-        "age": "65",
+        "age": "132",
         "cache-control": "max-age=600",
         "content-encoding": "gzip",
         "content-length": "7609",
         "content-type": "text/html; charset=utf-8",
-        "date": "Sun, 22 Nov 2026 05:25:22 GMT",
+        "date": "Sun, 29 Nov 2026 05:58:33 GMT",
         "etag": "W/\"6ae0dd88-8522\"",
-        "expires": "Sun, 22 Nov 2026 05:16:45 GMT",
+        "expires": "Sun, 29 Nov 2026 06:05:36 GMT",
         "last-modified": "Tue, 27 Oct 2026 17:21:12 GMT",
         "server": "GitHub.com",
         "vary": "Accept-Encoding",
         "via": "1.1 varnish",
         "x-cache": "HIT",
-        "x-cache-hits": "3",
-        "x-fastly-request-id": "8ace3fd9d30da6343ed4584de5462c4852df136f",
-        "x-github-edge-region": "westus3",
-        "x-github-request-id": "E778:34251E:1F6C59:23F919:6B027C5F",
-        "x-proxy-cache": "REVALIDATED",
-        "x-served-by": "cache-pao-kpao1770035-PAO",
-        "x-timer": "S1795325122.302813,VS0,VE1"
+        "x-cache-hits": "2",
+        "x-fastly-request-id": "3185d3d5f69c63736cacfc50e427b6ffd1b96c5d",
+        "x-github-edge-region": "iad",
+        "x-github-request-id": "E960:3FD52E:40D4817:46B9A5D:6B0BBE58",
+        "x-proxy-cache": "EXPIRED",
+        "x-served-by": "cache-chi-kmdw8640070-CHI",
+        "x-timer": "S1795931913.463426,VS0,VE0"
       },
       "endpoints": [
         {
           "hostname": "ecoresponsable.numerique.gouv.fr",
-          "ip": "185.199.111.153",
+          "ip": "185.199.109.153",
           "geoip": {
             "continent": {
               "code": "NA",
@@ -17235,7 +17278,7 @@
         "url": "https://ecoresponsable.numerique.gouv.fr",
         "matched-at": "https://ecoresponsable.numerique.gouv.fr",
         "ip": "185.199.111.153",
-        "timestamp": "2026-11-22T05:30:00.026936831Z",
+        "timestamp": "2026-11-29T06:00:18.269681824Z",
         "curl-command": "curl -X 'POST' -d '_=<script>alert(1)</script>' -H 'Content-Type: application/x-www-form-urlencoded' -H 'Host: ecoresponsable.numerique.gouv.fr' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
         "matcher-status": true
       },
@@ -17269,7 +17312,7 @@
           "tls12"
         ],
         "ip": "185.199.111.153",
-        "timestamp": "2026-11-22T05:31:04.10998963Z",
+        "timestamp": "2026-11-29T06:01:22.518685004Z",
         "matcher-status": true
       },
       {
@@ -17302,7 +17345,7 @@
           "tls13"
         ],
         "ip": "185.199.111.153",
-        "timestamp": "2026-11-22T05:31:04.119671942Z",
+        "timestamp": "2026-11-29T06:01:22.538448573Z",
         "matcher-status": true
       },
       {
@@ -17341,7 +17384,7 @@
         "url": "https://ecoresponsable.numerique.gouv.fr",
         "matched-at": "https://ecoresponsable.numerique.gouv.fr",
         "ip": "185.199.111.153",
-        "timestamp": "2026-11-22T05:31:07.005755617Z",
+        "timestamp": "2026-11-29T06:01:33.233041844Z",
         "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'Fastly-Debug: 1' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
         "matcher-status": true
       },
@@ -17381,7 +17424,7 @@
         "url": "https://ecoresponsable.numerique.gouv.fr",
         "matched-at": "https://ecoresponsable.numerique.gouv.fr",
         "ip": "185.199.111.153",
-        "timestamp": "2026-11-22T05:31:07.006655603Z",
+        "timestamp": "2026-11-29T06:01:33.233833696Z",
         "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'Fastly-Debug: 1' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
         "matcher-status": true
       },
@@ -17421,7 +17464,7 @@
         "url": "https://ecoresponsable.numerique.gouv.fr",
         "matched-at": "https://ecoresponsable.numerique.gouv.fr",
         "ip": "185.199.111.153",
-        "timestamp": "2026-11-22T05:31:07.007659073Z",
+        "timestamp": "2026-11-29T06:01:33.234575654Z",
         "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'Fastly-Debug: 1' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
         "matcher-status": true
       },
@@ -17471,7 +17514,7 @@
           "https://github.github.com/pages-staticassets/primer-tiny.css"
         ],
         "ip": "185.199.111.153",
-        "timestamp": "2026-11-22T05:31:27.980951256Z",
+        "timestamp": "2026-11-29T06:01:45.269863603Z",
         "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr/'",
         "matcher-status": true
       },
@@ -17521,257 +17564,7 @@
         "url": "https://ecoresponsable.numerique.gouv.fr",
         "matched-at": "https://ecoresponsable.numerique.gouv.fr",
         "ip": "185.199.111.153",
-        "timestamp": "2026-11-22T05:31:28.981497517Z",
-        "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
-        "matcher-status": true
-      },
-      {
-        "template": "http/misconfiguration/http-missing-security-headers.yaml",
-        "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
-        "template-id": "http-missing-security-headers",
-        "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
-        "info": {
-          "name": "HTTP Missing Security Headers",
-          "author": [
-            "socketz",
-            "geeknik",
-            "g4l1t0",
-            "convisoappsec",
-            "kurohost",
-            "dawid-czarnecki",
-            "forgedhallpass",
-            "jub0bs",
-            "userdehghani",
-            "celbahraoui",
-            "safejulian"
-          ],
-          "tags": [
-            "misconfig",
-            "headers",
-            "generic",
-            "vuln"
-          ],
-          "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
-          "severity": "info",
-          "metadata": {
-            "max-request": 1
-          },
-          "classification": {
-            "cve-id": null,
-            "cwe-id": [
-              "cwe-693"
-            ]
-          }
-        },
-        "matcher-name": "content-security-policy",
-        "type": "http",
-        "host": "ecoresponsable.numerique.gouv.fr",
-        "port": "443",
-        "scheme": "https",
-        "url": "https://ecoresponsable.numerique.gouv.fr",
-        "matched-at": "https://ecoresponsable.numerique.gouv.fr",
-        "ip": "185.199.111.153",
-        "timestamp": "2026-11-22T05:31:28.982471231Z",
-        "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
-        "matcher-status": true
-      },
-      {
-        "template": "http/misconfiguration/http-missing-security-headers.yaml",
-        "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
-        "template-id": "http-missing-security-headers",
-        "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
-        "info": {
-          "name": "HTTP Missing Security Headers",
-          "author": [
-            "socketz",
-            "geeknik",
-            "g4l1t0",
-            "convisoappsec",
-            "kurohost",
-            "dawid-czarnecki",
-            "forgedhallpass",
-            "jub0bs",
-            "userdehghani",
-            "celbahraoui",
-            "safejulian"
-          ],
-          "tags": [
-            "misconfig",
-            "headers",
-            "generic",
-            "vuln"
-          ],
-          "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
-          "severity": "info",
-          "metadata": {
-            "max-request": 1
-          },
-          "classification": {
-            "cve-id": null,
-            "cwe-id": [
-              "cwe-693"
-            ]
-          }
-        },
-        "matcher-name": "permissions-policy",
-        "type": "http",
-        "host": "ecoresponsable.numerique.gouv.fr",
-        "port": "443",
-        "scheme": "https",
-        "url": "https://ecoresponsable.numerique.gouv.fr",
-        "matched-at": "https://ecoresponsable.numerique.gouv.fr",
-        "ip": "185.199.111.153",
-        "timestamp": "2026-11-22T05:31:28.98322357Z",
-        "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
-        "matcher-status": true
-      },
-      {
-        "template": "http/misconfiguration/http-missing-security-headers.yaml",
-        "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
-        "template-id": "http-missing-security-headers",
-        "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
-        "info": {
-          "name": "HTTP Missing Security Headers",
-          "author": [
-            "socketz",
-            "geeknik",
-            "g4l1t0",
-            "convisoappsec",
-            "kurohost",
-            "dawid-czarnecki",
-            "forgedhallpass",
-            "jub0bs",
-            "userdehghani",
-            "celbahraoui",
-            "safejulian"
-          ],
-          "tags": [
-            "misconfig",
-            "headers",
-            "generic",
-            "vuln"
-          ],
-          "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
-          "severity": "info",
-          "metadata": {
-            "max-request": 1
-          },
-          "classification": {
-            "cve-id": null,
-            "cwe-id": [
-              "cwe-693"
-            ]
-          }
-        },
-        "matcher-name": "x-frame-options",
-        "type": "http",
-        "host": "ecoresponsable.numerique.gouv.fr",
-        "port": "443",
-        "scheme": "https",
-        "url": "https://ecoresponsable.numerique.gouv.fr",
-        "matched-at": "https://ecoresponsable.numerique.gouv.fr",
-        "ip": "185.199.111.153",
-        "timestamp": "2026-11-22T05:31:28.983975369Z",
-        "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
-        "matcher-status": true
-      },
-      {
-        "template": "http/misconfiguration/http-missing-security-headers.yaml",
-        "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
-        "template-id": "http-missing-security-headers",
-        "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
-        "info": {
-          "name": "HTTP Missing Security Headers",
-          "author": [
-            "socketz",
-            "geeknik",
-            "g4l1t0",
-            "convisoappsec",
-            "kurohost",
-            "dawid-czarnecki",
-            "forgedhallpass",
-            "jub0bs",
-            "userdehghani",
-            "celbahraoui",
-            "safejulian"
-          ],
-          "tags": [
-            "misconfig",
-            "headers",
-            "generic",
-            "vuln"
-          ],
-          "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
-          "severity": "info",
-          "metadata": {
-            "max-request": 1
-          },
-          "classification": {
-            "cve-id": null,
-            "cwe-id": [
-              "cwe-693"
-            ]
-          }
-        },
-        "matcher-name": "cross-origin-embedder-policy",
-        "type": "http",
-        "host": "ecoresponsable.numerique.gouv.fr",
-        "port": "443",
-        "scheme": "https",
-        "url": "https://ecoresponsable.numerique.gouv.fr",
-        "matched-at": "https://ecoresponsable.numerique.gouv.fr",
-        "ip": "185.199.111.153",
-        "timestamp": "2026-11-22T05:31:28.984871818Z",
-        "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
-        "matcher-status": true
-      },
-      {
-        "template": "http/misconfiguration/http-missing-security-headers.yaml",
-        "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
-        "template-id": "http-missing-security-headers",
-        "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
-        "info": {
-          "name": "HTTP Missing Security Headers",
-          "author": [
-            "socketz",
-            "geeknik",
-            "g4l1t0",
-            "convisoappsec",
-            "kurohost",
-            "dawid-czarnecki",
-            "forgedhallpass",
-            "jub0bs",
-            "userdehghani",
-            "celbahraoui",
-            "safejulian"
-          ],
-          "tags": [
-            "misconfig",
-            "headers",
-            "generic",
-            "vuln"
-          ],
-          "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
-          "severity": "info",
-          "metadata": {
-            "max-request": 1
-          },
-          "classification": {
-            "cve-id": null,
-            "cwe-id": [
-              "cwe-693"
-            ]
-          }
-        },
-        "matcher-name": "x-content-type-options",
-        "type": "http",
-        "host": "ecoresponsable.numerique.gouv.fr",
-        "port": "443",
-        "scheme": "https",
-        "url": "https://ecoresponsable.numerique.gouv.fr",
-        "matched-at": "https://ecoresponsable.numerique.gouv.fr",
-        "ip": "185.199.111.153",
-        "timestamp": "2026-11-22T05:31:28.985662659Z",
+        "timestamp": "2026-11-29T06:01:54.257305833Z",
         "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
         "matcher-status": true
       },
@@ -17821,7 +17614,7 @@
         "url": "https://ecoresponsable.numerique.gouv.fr",
         "matched-at": "https://ecoresponsable.numerique.gouv.fr",
         "ip": "185.199.111.153",
-        "timestamp": "2026-11-22T05:31:28.98653834Z",
+        "timestamp": "2026-11-29T06:01:54.258056954Z",
         "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
         "matcher-status": true
       },
@@ -17871,7 +17664,7 @@
         "url": "https://ecoresponsable.numerique.gouv.fr",
         "matched-at": "https://ecoresponsable.numerique.gouv.fr",
         "ip": "185.199.111.153",
-        "timestamp": "2026-11-22T05:31:28.987397389Z",
+        "timestamp": "2026-11-29T06:01:54.258734568Z",
         "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
         "matcher-status": true
       },
@@ -17913,7 +17706,7 @@
             ]
           }
         },
-        "matcher-name": "cross-origin-opener-policy",
+        "matcher-name": "cross-origin-embedder-policy",
         "type": "http",
         "host": "ecoresponsable.numerique.gouv.fr",
         "port": "443",
@@ -17921,7 +17714,7 @@
         "url": "https://ecoresponsable.numerique.gouv.fr",
         "matched-at": "https://ecoresponsable.numerique.gouv.fr",
         "ip": "185.199.111.153",
-        "timestamp": "2026-11-22T05:31:28.988251479Z",
+        "timestamp": "2026-11-29T06:01:54.259475995Z",
         "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
         "matcher-status": true
       },
@@ -17971,7 +17764,257 @@
         "url": "https://ecoresponsable.numerique.gouv.fr",
         "matched-at": "https://ecoresponsable.numerique.gouv.fr",
         "ip": "185.199.111.153",
-        "timestamp": "2026-11-22T05:31:28.989030027Z",
+        "timestamp": "2026-11-29T06:01:54.260246336Z",
+        "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
+        "matcher-status": true
+      },
+      {
+        "template": "http/misconfiguration/http-missing-security-headers.yaml",
+        "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
+        "template-id": "http-missing-security-headers",
+        "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
+        "info": {
+          "name": "HTTP Missing Security Headers",
+          "author": [
+            "socketz",
+            "geeknik",
+            "g4l1t0",
+            "convisoappsec",
+            "kurohost",
+            "dawid-czarnecki",
+            "forgedhallpass",
+            "jub0bs",
+            "userdehghani",
+            "celbahraoui",
+            "safejulian"
+          ],
+          "tags": [
+            "misconfig",
+            "headers",
+            "generic",
+            "vuln"
+          ],
+          "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
+          "severity": "info",
+          "metadata": {
+            "max-request": 1
+          },
+          "classification": {
+            "cve-id": null,
+            "cwe-id": [
+              "cwe-693"
+            ]
+          }
+        },
+        "matcher-name": "content-security-policy",
+        "type": "http",
+        "host": "ecoresponsable.numerique.gouv.fr",
+        "port": "443",
+        "scheme": "https",
+        "url": "https://ecoresponsable.numerique.gouv.fr",
+        "matched-at": "https://ecoresponsable.numerique.gouv.fr",
+        "ip": "185.199.111.153",
+        "timestamp": "2026-11-29T06:01:54.260939251Z",
+        "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
+        "matcher-status": true
+      },
+      {
+        "template": "http/misconfiguration/http-missing-security-headers.yaml",
+        "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
+        "template-id": "http-missing-security-headers",
+        "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
+        "info": {
+          "name": "HTTP Missing Security Headers",
+          "author": [
+            "socketz",
+            "geeknik",
+            "g4l1t0",
+            "convisoappsec",
+            "kurohost",
+            "dawid-czarnecki",
+            "forgedhallpass",
+            "jub0bs",
+            "userdehghani",
+            "celbahraoui",
+            "safejulian"
+          ],
+          "tags": [
+            "misconfig",
+            "headers",
+            "generic",
+            "vuln"
+          ],
+          "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
+          "severity": "info",
+          "metadata": {
+            "max-request": 1
+          },
+          "classification": {
+            "cve-id": null,
+            "cwe-id": [
+              "cwe-693"
+            ]
+          }
+        },
+        "matcher-name": "permissions-policy",
+        "type": "http",
+        "host": "ecoresponsable.numerique.gouv.fr",
+        "port": "443",
+        "scheme": "https",
+        "url": "https://ecoresponsable.numerique.gouv.fr",
+        "matched-at": "https://ecoresponsable.numerique.gouv.fr",
+        "ip": "185.199.111.153",
+        "timestamp": "2026-11-29T06:01:54.261673078Z",
+        "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
+        "matcher-status": true
+      },
+      {
+        "template": "http/misconfiguration/http-missing-security-headers.yaml",
+        "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
+        "template-id": "http-missing-security-headers",
+        "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
+        "info": {
+          "name": "HTTP Missing Security Headers",
+          "author": [
+            "socketz",
+            "geeknik",
+            "g4l1t0",
+            "convisoappsec",
+            "kurohost",
+            "dawid-czarnecki",
+            "forgedhallpass",
+            "jub0bs",
+            "userdehghani",
+            "celbahraoui",
+            "safejulian"
+          ],
+          "tags": [
+            "misconfig",
+            "headers",
+            "generic",
+            "vuln"
+          ],
+          "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
+          "severity": "info",
+          "metadata": {
+            "max-request": 1
+          },
+          "classification": {
+            "cve-id": null,
+            "cwe-id": [
+              "cwe-693"
+            ]
+          }
+        },
+        "matcher-name": "x-frame-options",
+        "type": "http",
+        "host": "ecoresponsable.numerique.gouv.fr",
+        "port": "443",
+        "scheme": "https",
+        "url": "https://ecoresponsable.numerique.gouv.fr",
+        "matched-at": "https://ecoresponsable.numerique.gouv.fr",
+        "ip": "185.199.111.153",
+        "timestamp": "2026-11-29T06:01:54.262469136Z",
+        "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
+        "matcher-status": true
+      },
+      {
+        "template": "http/misconfiguration/http-missing-security-headers.yaml",
+        "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
+        "template-id": "http-missing-security-headers",
+        "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
+        "info": {
+          "name": "HTTP Missing Security Headers",
+          "author": [
+            "socketz",
+            "geeknik",
+            "g4l1t0",
+            "convisoappsec",
+            "kurohost",
+            "dawid-czarnecki",
+            "forgedhallpass",
+            "jub0bs",
+            "userdehghani",
+            "celbahraoui",
+            "safejulian"
+          ],
+          "tags": [
+            "misconfig",
+            "headers",
+            "generic",
+            "vuln"
+          ],
+          "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
+          "severity": "info",
+          "metadata": {
+            "max-request": 1
+          },
+          "classification": {
+            "cve-id": null,
+            "cwe-id": [
+              "cwe-693"
+            ]
+          }
+        },
+        "matcher-name": "x-content-type-options",
+        "type": "http",
+        "host": "ecoresponsable.numerique.gouv.fr",
+        "port": "443",
+        "scheme": "https",
+        "url": "https://ecoresponsable.numerique.gouv.fr",
+        "matched-at": "https://ecoresponsable.numerique.gouv.fr",
+        "ip": "185.199.111.153",
+        "timestamp": "2026-11-29T06:01:54.263236231Z",
+        "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
+        "matcher-status": true
+      },
+      {
+        "template": "http/misconfiguration/http-missing-security-headers.yaml",
+        "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
+        "template-id": "http-missing-security-headers",
+        "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
+        "info": {
+          "name": "HTTP Missing Security Headers",
+          "author": [
+            "socketz",
+            "geeknik",
+            "g4l1t0",
+            "convisoappsec",
+            "kurohost",
+            "dawid-czarnecki",
+            "forgedhallpass",
+            "jub0bs",
+            "userdehghani",
+            "celbahraoui",
+            "safejulian"
+          ],
+          "tags": [
+            "misconfig",
+            "headers",
+            "generic",
+            "vuln"
+          ],
+          "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
+          "severity": "info",
+          "metadata": {
+            "max-request": 1
+          },
+          "classification": {
+            "cve-id": null,
+            "cwe-id": [
+              "cwe-693"
+            ]
+          }
+        },
+        "matcher-name": "cross-origin-opener-policy",
+        "type": "http",
+        "host": "ecoresponsable.numerique.gouv.fr",
+        "port": "443",
+        "scheme": "https",
+        "url": "https://ecoresponsable.numerique.gouv.fr",
+        "matched-at": "https://ecoresponsable.numerique.gouv.fr",
+        "ip": "185.199.111.153",
+        "timestamp": "2026-11-29T06:01:54.263969467Z",
         "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
         "matcher-status": true
       },
@@ -18004,7 +18047,7 @@
           "Let's Encrypt"
         ],
         "ip": "185.199.111.153",
-        "timestamp": "2026-11-22T05:31:43.000215439Z",
+        "timestamp": "2026-11-29T06:02:01.250765972Z",
         "matcher-status": true
       },
       {
@@ -18036,7 +18079,7 @@
           "ecoresponsable.numerique.gouv.fr"
         ],
         "ip": "185.199.111.153",
-        "timestamp": "2026-11-22T05:31:43.00043481Z",
+        "timestamp": "2026-11-29T06:02:01.25102792Z",
         "matcher-status": true
       }
     ],
@@ -18251,13 +18294,14 @@
         "testsQuantity": 10,
         "responseHeaders": {
           "accept-ranges": "bytes",
-          "age": "0",
+          "age": "46",
           "cache-control": "public,max-age=0,must-revalidate",
-          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535954",
+          "content-length": "446",
           "content-security-policy": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://*.supabase.in wss://*.supabase.in; media-src 'self' data: blob: https:; manifest-src 'self'",
           "content-type": "text/html; charset=UTF-8",
           "cross-origin-opener-policy": "same-origin",
-          "date": "Sun, 22 Nov 2026 05:25:37 GMT",
+          "date": "Sun, 29 Nov 2026 05:58:32 GMT",
           "etag": "W/\"f63f1761288ff3c96e3ce43b799a8156-ssl\"",
           "permissions-policy": "accelerometer=(), autoplay=(), camera=(), display-capture=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()",
           "referrer-policy": "strict-origin-when-cross-origin",
@@ -18266,9 +18310,8 @@
           "vary": "Accept-Encoding",
           "x-content-type-options": "nosniff",
           "x-frame-options": "DENY",
-          "x-nf-request-id": "01M80VF4B015Q4J4MZQCQWZFE8",
-          "connection": "close",
-          "transfer-encoding": "chunked"
+          "x-nf-request-id": "01M8JY4ENXQGHQFE7DNQ1CAJ77",
+          "connection": "close"
         }
       },
       "tests": {
@@ -20756,15 +20799,14 @@
       "cookies": [],
       "headers": {
         "accept-ranges": "bytes",
-        "age": "147",
+        "age": "0",
         "cache-control": "public,max-age=0,must-revalidate",
-        "cache-status": "\"Netlify Edge\"; hit; ttl=31535853",
+        "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
         "content-encoding": "br",
-        "content-length": "446",
         "content-security-policy": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://*.supabase.in wss://*.supabase.in; media-src 'self' data: blob: https:; manifest-src 'self'",
         "content-type": "text/html; charset=UTF-8",
         "cross-origin-opener-policy": "same-origin",
-        "date": "Sun, 22 Nov 2026 05:25:49 GMT",
+        "date": "Sun, 29 Nov 2026 05:58:43 GMT",
         "etag": "W/\"f63f1761288ff3c96e3ce43b799a8156-ssl\"",
         "permissions-policy": "accelerometer=(), autoplay=(), camera=(), display-capture=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()",
         "referrer-policy": "strict-origin-when-cross-origin",
@@ -20773,12 +20815,12 @@
         "vary": "Accept-Encoding",
         "x-content-type-options": "nosniff",
         "x-frame-options": "DENY",
-        "x-nf-request-id": "01M80VFGP3DSMXBFP42X6PHDFD"
+        "x-nf-request-id": "01M8JY4RR06KBD32EVBHD7FW5J"
       },
       "endpoints": [
         {
           "hostname": "playlifeconnect.netlify.app",
-          "ip": "52.52.192.191",
+          "ip": "13.52.188.95",
           "geoip": {
             "city": {
               "geoname_id": 5392171,
@@ -20865,7 +20907,7 @@
         },
         {
           "hostname": "rqrkorimpcobmbbsdcgz.supabase.co",
-          "ip": "172.64.149.246",
+          "ip": "104.18.38.10",
           "geoip": {
             "registered_country": {
               "geoname_id": 6252001,
@@ -21023,12 +21065,54 @@
         },
         "type": "dns",
         "host": "playlifeconnect.netlify.app",
-        "matched-at": "3MRtdIvWLygPhaAyLyXGDR7oYfj-3MRtdIvWLygPhaAyLyXGDR7oYfj.playlifeconnect.netlify.app",
+        "matched-at": "3MljKOentS9HcYXzkSIRRxXZlQ2-3MljKOentS9HcYXzkSIRRxXZlQ2.playlifeconnect.netlify.app",
         "extracted-results": [
-          "52.52.192.191",
-          "13.52.188.95"
+          "13.52.188.95",
+          "52.52.192.191"
         ],
-        "timestamp": "2026-11-22T05:28:18.210820253Z",
+        "timestamp": "2026-11-29T05:59:47.037211201Z",
+        "matcher-status": true
+      },
+      {
+        "template": "dns/aaaa-fingerprint.yaml",
+        "template-url": "https://cloud.projectdiscovery.io/public/aaaa-fingerprint",
+        "template-id": "aaaa-fingerprint",
+        "template-path": "/home/runner/nuclei-templates/dns/aaaa-fingerprint.yaml",
+        "info": {
+          "name": "AAAA Record - IPv6 Detection",
+          "author": [
+            "rxerium"
+          ],
+          "tags": [
+            "dns",
+            "aaaa",
+            "ipv6",
+            "discovery"
+          ],
+          "description": "An AAAA record was detected. AAAA records are used to map domain names to IPv6 addresses.\n",
+          "reference": [
+            "https://www.cloudflare.com/learning/dns/dns-records/dns-aaaa-record/",
+            "https://en.wikipedia.org/wiki/IPv6_address"
+          ],
+          "severity": "info",
+          "metadata": {
+            "max-request": 1
+          },
+          "classification": {
+            "cve-id": null,
+            "cwe-id": [
+              "cwe-200"
+            ]
+          }
+        },
+        "type": "dns",
+        "host": "playlifeconnect.netlify.app",
+        "matched-at": "playlifeconnect.netlify.app",
+        "extracted-results": [
+          "2600:1f1c:446:4900::259",
+          "2600:1f1c:446:4900::258"
+        ],
+        "timestamp": "2026-11-29T06:06:05.470191626Z",
         "matcher-status": true
       }
     ],
