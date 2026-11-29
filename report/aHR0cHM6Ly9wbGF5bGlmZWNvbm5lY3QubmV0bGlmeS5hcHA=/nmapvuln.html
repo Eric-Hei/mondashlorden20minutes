@@ -54,7 +54,7 @@
 <h1>Scan Report<br><small>Nmap 7.95</small>
 </h1>
 <pre style="white-space:pre-wrap; word-wrap:break-word;">nmap -sV --script vulners --script-args mincvss=5.0 -oA /data/nmapvuln playlifeconnect.netlify.app</pre>
-<p class="lead">Sun Nov 22 05:27:22 2026 – Sun Nov 22 05:28:02 2026<br>1 hosts scanned.
+<p class="lead">Sun Nov 29 05:58:53 2026 – Sun Nov 29 05:59:35 2026<br>1 hosts scanned.
               1 hosts up.
               0 hosts down.
             </p>
@@ -120,33 +120,38 @@
 <td title="Extra Info"></td>
 </tr>
 <tr><td colspan="7">
-<a href="https://nvd.nist.gov/vuln/search/results?form_type=Advanced&amp;cves=on&amp;cpe_version=cpe:/a:golang:go">cpe:/a:golang:go</a><h5>http-server-header</h5>
-<pre style="white-space:pre-wrap; word-wrap:break-word;">Netlify</pre>
-<h5>fingerprint-strings</h5>
+<a href="https://nvd.nist.gov/vuln/search/results?form_type=Advanced&amp;cves=on&amp;cpe_version=cpe:/a:golang:go">cpe:/a:golang:go</a><h5>fingerprint-strings</h5>
 <pre style="white-space:pre-wrap; word-wrap:break-word;">
-  DNSVersionBindReqTCP, GenericLines, Help, LPDString, RTSPRequest, SIPOptions, SMBProgNeg, SSLSessionReq, oracle-tns: 
+  FourOhFourRequest: 
+    HTTP/1.1 400 Bad Request
+    Date: Sun, 29 Nov 2026 05:59:03 GMT
+    Server: Netlify
+    X-Nf-Request-Id: 01M8JY5CN2QKZ2RQY9WTAEP3R8
+    Connection: close
+  GenericLines, Help, LPDString, RTSPRequest, SIPOptions, SSLSessionReq, Socks5: 
     HTTP/1.1 400 Bad Request
     Content-Type: text/plain; charset=utf-8
     Connection: close
     Request
-  FourOhFourRequest: 
-    HTTP/1.1 400 Bad Request
-    Date: Sun, 22 Nov 2026 05:27:31 GMT
-    Server: Netlify
-    X-Nf-Request-Id: 01M80VJMBB1G58FWKF0Z4H52VB
-    Connection: close
   GetRequest: 
     HTTP/1.1 400 Bad Request
-    Date: Sun, 22 Nov 2026 05:27:31 GMT
+    Date: Sun, 29 Nov 2026 05:59:03 GMT
     Server: Netlify
-    X-Nf-Request-Id: 01M80VJMA4C443APVZ1FR941DP
+    X-Nf-Request-Id: 01M8JY5CGTK1AMJMZGA0HDK8CV
     Connection: close
   HTTPOptions: 
     HTTP/1.1 400 Bad Request
-    Date: Sun, 22 Nov 2026 05:27:31 GMT
+    Date: Sun, 29 Nov 2026 05:59:03 GMT
     Server: Netlify
-    X-Nf-Request-Id: 01M80VJMB09MVBKN31HFN5MMGQ
-    Connection: close</pre>
+    X-Nf-Request-Id: 01M8JY5CJJ54HS1XPQ6NKK4FVH
+    Connection: close
+  OfficeScan: 
+    HTTP/1.1 400 Bad Request: missing required Host header
+    Content-Type: text/plain; charset=utf-8
+    Connection: close
+    Request: missing required Host header</pre>
+<h5>http-server-header</h5>
+<pre style="white-space:pre-wrap; word-wrap:break-word;">Netlify</pre>
 </td></tr>
 <tr class="success">
 <td title="Port">443</td>
@@ -158,38 +163,38 @@
 <td title="Extra Info"></td>
 </tr>
 <tr><td colspan="7">
-<a href="https://nvd.nist.gov/vuln/search/results?form_type=Advanced&amp;cves=on&amp;cpe_version=cpe:/a:golang:go">cpe:/a:golang:go</a><h5>http-server-header</h5>
-<pre style="white-space:pre-wrap; word-wrap:break-word;">Netlify</pre>
-<h5>fingerprint-strings</h5>
+<a href="https://nvd.nist.gov/vuln/search/results?form_type=Advanced&amp;cves=on&amp;cpe_version=cpe:/a:golang:go">cpe:/a:golang:go</a><h5>fingerprint-strings</h5>
 <pre style="white-space:pre-wrap; word-wrap:break-word;">
   FourOhFourRequest: 
     HTTP/1.1 400 Bad Request
-    Date: Sun, 22 Nov 2026 05:27:37 GMT
+    Date: Sun, 29 Nov 2026 05:59:08 GMT
     Server: Netlify
-    X-Nf-Request-Id: 01M80VJSBZF6BWVZ8N67BAT204
+    X-Nf-Request-Id: 01M8JY5HTM3X3F3M980YPSYC6X
     Connection: close
-  GenericLines, Help, LPDString, RTSPRequest, SIPOptions, SSLSessionReq, Socks5, oracle-tns: 
+  GenericLines, Help, LPDString, RTSPRequest, SIPOptions, SSLSessionReq, Socks5: 
     HTTP/1.1 400 Bad Request
     Content-Type: text/plain; charset=utf-8
     Connection: close
     Request
   GetRequest: 
     HTTP/1.1 400 Bad Request
-    Date: Sun, 22 Nov 2026 05:27:36 GMT
+    Date: Sun, 29 Nov 2026 05:59:08 GMT
     Server: Netlify
-    X-Nf-Request-Id: 01M80VJS8RDRXN7Z5FM0ZETKGS
+    X-Nf-Request-Id: 01M8JY5HK272Y1MB7MARZSWZPV
     Connection: close
   HTTPOptions: 
     HTTP/1.1 400 Bad Request
-    Date: Sun, 22 Nov 2026 05:27:37 GMT
+    Date: Sun, 29 Nov 2026 05:59:08 GMT
     Server: Netlify
-    X-Nf-Request-Id: 01M80VJSAAZDY4JGSF7SV9PCJX
+    X-Nf-Request-Id: 01M8JY5HPTTENMSEPV7REZZCNW
     Connection: close
   OfficeScan: 
     HTTP/1.1 400 Bad Request: missing required Host header
     Content-Type: text/plain; charset=utf-8
     Connection: close
     Request: missing required Host header</pre>
+<h5>http-server-header</h5>
+<pre style="white-space:pre-wrap; word-wrap:break-word;">Netlify</pre>
 </td></tr>
 </tbody>
 </table></div>
