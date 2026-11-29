@@ -33,14 +33,58 @@
       },
       "type": "dns",
       "host": "playlifeconnect.netlify.app",
-      "matched-at": "3MRtdIvWLygPhaAyLyXGDR7oYfj-3MRtdIvWLygPhaAyLyXGDR7oYfj.playlifeconnect.netlify.app",
+      "matched-at": "3MljKOentS9HcYXzkSIRRxXZlQ2-3MljKOentS9HcYXzkSIRRxXZlQ2.playlifeconnect.netlify.app",
       "extracted-results": [
-        "52.52.192.191",
-        "13.52.188.95"
+        "13.52.188.95",
+        "52.52.192.191"
       ],
-      "request": ";; opcode: QUERY, status: NOERROR, id: 35725\n;; flags: rd; QUERY: 1, ANSWER: 0, AUTHORITY: 0, ADDITIONAL: 1\n\n;; OPT PSEUDOSECTION:\n; EDNS: version 0; flags:; udp: 4096\n\n;; QUESTION SECTION:\n;3MRtdIvWLygPhaAyLyXGDR7oYfj-3MRtdIvWLygPhaAyLyXGDR7oYfj.playlifeconnect.netlify.app.\tIN\t A\n",
-      "response": ";; opcode: QUERY, status: NOERROR, id: 35725\n;; flags: qr rd ra; QUERY: 1, ANSWER: 2, AUTHORITY: 0, ADDITIONAL: 1\n\n;; OPT PSEUDOSECTION:\n; EDNS: version 0; flags:; udp: 1232\n\n;; QUESTION SECTION:\n;3MRtdIvWLygPhaAyLyXGDR7oYfj-3MRtdIvWLygPhaAyLyXGDR7oYfj.playlifeconnect.netlify.app.\tIN\t A\n\n;; ANSWER SECTION:\n3MRtdIvWLygPhaAyLyXGDR7oYfj-3MRtdIvWLygPhaAyLyXGDR7oYfj.playlifeconnect.netlify.app.\t120\tIN\tA\t13.52.188.95\n3MRtdIvWLygPhaAyLyXGDR7oYfj-3MRtdIvWLygPhaAyLyXGDR7oYfj.playlifeconnect.netlify.app.\t120\tIN\tA\t52.52.192.191\n",
-      "timestamp": "2026-11-22T05:28:18.210820253Z",
+      "request": ";; opcode: QUERY, status: NOERROR, id: 22352\n;; flags: rd; QUERY: 1, ANSWER: 0, AUTHORITY: 0, ADDITIONAL: 1\n\n;; OPT PSEUDOSECTION:\n; EDNS: version 0; flags:; udp: 4096\n\n;; QUESTION SECTION:\n;3MljKOentS9HcYXzkSIRRxXZlQ2-3MljKOentS9HcYXzkSIRRxXZlQ2.playlifeconnect.netlify.app.\tIN\t A\n",
+      "response": ";; opcode: QUERY, status: NOERROR, id: 22352\n;; flags: qr rd ra; QUERY: 1, ANSWER: 2, AUTHORITY: 0, ADDITIONAL: 1\n\n;; OPT PSEUDOSECTION:\n; EDNS: version 0; flags:; udp: 1232\n\n;; QUESTION SECTION:\n;3MljKOentS9HcYXzkSIRRxXZlQ2-3MljKOentS9HcYXzkSIRRxXZlQ2.playlifeconnect.netlify.app.\tIN\t A\n\n;; ANSWER SECTION:\n3MljKOentS9HcYXzkSIRRxXZlQ2-3MljKOentS9HcYXzkSIRRxXZlQ2.playlifeconnect.netlify.app.\t120\tIN\tA\t13.52.188.95\n3MljKOentS9HcYXzkSIRRxXZlQ2-3MljKOentS9HcYXzkSIRRxXZlQ2.playlifeconnect.netlify.app.\t120\tIN\tA\t52.52.192.191\n",
+      "timestamp": "2026-11-29T05:59:47.037211201Z",
+      "matcher-status": true
+    },
+    {
+      "template": "dns/aaaa-fingerprint.yaml",
+      "template-url": "https://cloud.projectdiscovery.io/public/aaaa-fingerprint",
+      "template-id": "aaaa-fingerprint",
+      "template-path": "/home/runner/nuclei-templates/dns/aaaa-fingerprint.yaml",
+      "info": {
+        "name": "AAAA Record - IPv6 Detection",
+        "author": [
+          "rxerium"
+        ],
+        "tags": [
+          "dns",
+          "aaaa",
+          "ipv6",
+          "discovery"
+        ],
+        "description": "An AAAA record was detected. AAAA records are used to map domain names to IPv6 addresses.\n",
+        "reference": [
+          "https://www.cloudflare.com/learning/dns/dns-records/dns-aaaa-record/",
+          "https://en.wikipedia.org/wiki/IPv6_address"
+        ],
+        "severity": "info",
+        "metadata": {
+          "max-request": 1
+        },
+        "classification": {
+          "cve-id": null,
+          "cwe-id": [
+            "cwe-200"
+          ]
+        }
+      },
+      "type": "dns",
+      "host": "playlifeconnect.netlify.app",
+      "matched-at": "playlifeconnect.netlify.app",
+      "extracted-results": [
+        "2600:1f1c:446:4900::259",
+        "2600:1f1c:446:4900::258"
+      ],
+      "request": ";; opcode: QUERY, status: NOERROR, id: 35993\n;; flags: rd; QUERY: 1, ANSWER: 0, AUTHORITY: 0, ADDITIONAL: 1\n\n;; OPT PSEUDOSECTION:\n; EDNS: version 0; flags:; udp: 4096\n\n;; QUESTION SECTION:\n;playlifeconnect.netlify.app.\tIN\t AAAA\n",
+      "response": ";; opcode: QUERY, status: NOERROR, id: 35993\n;; flags: qr rd ra; QUERY: 1, ANSWER: 2, AUTHORITY: 0, ADDITIONAL: 1\n\n;; OPT PSEUDOSECTION:\n; EDNS: version 0; flags:; udp: 512\n\n;; QUESTION SECTION:\n;playlifeconnect.netlify.app.\tIN\t AAAA\n\n;; ANSWER SECTION:\nplaylifeconnect.netlify.app.\t311\tIN\tAAAA\t2600:1f1c:446:4900::259\nplaylifeconnect.netlify.app.\t311\tIN\tAAAA\t2600:1f1c:446:4900::258\n",
+      "timestamp": "2026-11-29T06:06:05.470191626Z",
       "matcher-status": true
     }
   ]
