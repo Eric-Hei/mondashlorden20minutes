@@ -3,11 +3,11 @@
   "cookies": [
     {
       "name": "civiq",
-      "value": "2937200300.55839.0000",
+      "value": "186128300.48160.0000",
       "domain": "elisa.service-civique.gouv.fr",
       "path": "/",
       "expires": -1,
-      "size": 26,
+      "size": 25,
       "httpOnly": true,
       "secure": true,
       "session": true,
@@ -16,8 +16,22 @@
       "sameParty": false
     },
     {
+      "name": "api-gateway-8380",
+      "value": "186128300.48160.0000",
+      "domain": "elisa.service-civique.gouv.fr",
+      "path": "/",
+      "expires": -1,
+      "size": 36,
+      "httpOnly": true,
+      "secure": false,
+      "session": true,
+      "priority": "Medium",
+      "sourceScheme": "Secure",
+      "sameParty": false
+    },
+    {
       "name": "TS01c3b0f5",
-      "value": "01b74c0fdd5672970685bd24ee97c0840bf515174a3bde0481dc3c9780802496b6dca46566a4f5be2f889915c1702c04751e211aa7",
+      "value": "01b74c0fddf3d175c874a12ad46f3ce290c42919d9d0627ae7b65f16703ac9c8cb077e5c668b08beeecfbbf78ecdfd9a5f21661ae6",
       "domain": ".elisa.service-civique.gouv.fr",
       "path": "/",
       "expires": -1,
@@ -28,25 +42,36 @@
       "priority": "Medium",
       "sourceScheme": "Secure",
       "sameParty": false
+    },
+    {
+      "name": "TS01c3b0f5026",
+      "value": "01c5582115e067fa2c7e0e02f05818eb96655472bbcc7a152d5457a39d391f970b734b8fd1257db2eb99494bd1b89a77a4a58e54504937657d292a7889fec2d9195eca630d",
+      "domain": ".elisa.service-civique.gouv.fr",
+      "path": "/",
+      "expires": -1,
+      "size": 151,
+      "httpOnly": true,
+      "secure": true,
+      "session": true,
+      "priority": "Medium",
+      "sourceScheme": "Secure",
+      "sameParty": false
     }
   ],
   "headers": {
-    "accept-ranges": "bytes",
-    "connection": "Keep-Alive",
-    "content-language": "fr",
-    "content-length": "4382",
-    "content-security-policy": "default-src 'self' blob:; connect-src 'self' *.asp-public.fr/; frame-ancestors 'self' blob: *.asp-public.fr/; frame-src 'self' blob: *.asp-public.fr/; worker-src 'self' blob: *.asp-public.fr/; object-src 'self' *.asp-public.fr/; style-src 'self' 'unsafe-inline'; font-src 'self' data: 'unsafe-inline'; img-src 'self' data: *.asp-public.fr/; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.asp-public.fr/; media-src 'self' data: *.asp-public.fr/;",
+    "cache-control": "no-cache",
+    "connection": "close",
+    "content-encoding": "gzip",
     "content-type": "text/html",
-    "date": "Sun, 22 Nov 2026 05:15:53 GMT",
-    "etag": "\"111e-65f87fd5ee4ba\"",
-    "keep-alive": "timeout=60, max=1000",
-    "last-modified": "Thu, 05 Nov 2026 14:05:36 GMT",
-    "set-cookie": "civiq=2937200300.55839.0000; path=/; Httponly; Secure\nTS01c3b0f5=01b74c0fdd5672970685bd24ee97c0840bf515174a3bde0481dc3c9780802496b6dca46566a4f5be2f889915c1702c04751e211aa7; Path=/; Domain=.elisa.service-civique.gouv.fr; Secure; HttpOnly",
+    "date": "Sun, 29 Nov 2026 05:47:05 GMT",
+    "last-modified": "Wed, 31 May 2023 08:41:50 GMT",
+    "max-forwards": "20",
+    "pragma": "no-cache",
+    "set-cookie": "api-gateway-8380=186128300.48160.0000; path=/; Httponly\nciviq=186128300.48160.0000; path=/; Httponly; Secure\nTS01c3b0f5=01b74c0fddf3d175c874a12ad46f3ce290c42919d9d0627ae7b65f16703ac9c8cb077e5c668b08beeecfbbf78ecdfd9a5f21661ae6; Path=/; Domain=.elisa.service-civique.gouv.fr; Secure; HttpOnly\nTS01c3b0f5026=01c5582115e067fa2c7e0e02f05818eb96655472bbcc7a152d5457a39d391f970b734b8fd1257db2eb99494bd1b89a77a4a58e54504937657d292a7889fec2d9195eca630d; Path=/; Domain=.elisa.service-civique.gouv.fr; Secure; HttpOnly",
     "strict-transport-security": "max-age=31536000; includeSubDomains",
-    "x-content-security-policy": "allow 'self' *.asp-public.fr; options eval-script inline-script; connect-src 'self' *.asp-public.fr; frame-ancestors 'self' blob: *.asp-public.fr; frame-src 'self' blob: *.asp-public.fr; object-src 'self' *.asp-public.fr; style-src 'self' 'unsafe-inline'; font-src 'self' data: 'unsafe-inline'; img-src 'self' data: *.asp-public.fr; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.asp-public.fr; media-src 'self' data: *.asp-public.fr;",
-    "x-content-type-options": "nosniff",
-    "x-frame-options": "SAMEORIGIN",
-    "x-xss-protection": "1; mode=block"
+    "transfer-encoding": "chunked",
+    "via": "1.1 leto-p ()",
+    "x-correlationid": "Id-59bc0b6b99d198d93f2de9c1 0; Id-59bc0b6b9ad13d1cba7665da 0"
   },
   "endpoints": [
     {
