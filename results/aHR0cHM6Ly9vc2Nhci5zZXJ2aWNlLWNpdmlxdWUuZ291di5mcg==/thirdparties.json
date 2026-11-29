@@ -2,15 +2,10 @@
   "trackers": [],
   "cookies": [],
   "headers": {
-    "accept-ranges": "bytes",
-    "content-length": "1618",
-    "content-type": "text/html",
-    "date": "Sun, 22 Nov 2026 05:14:28 GMT",
-    "etag": "\"d59df6db416cdd1:0\"",
-    "last-modified": "Wed, 04 Nov 2026 09:50:01 GMT",
-    "server": "Microsoft-IIS/8.5",
-    "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
-    "x-powered-by": "ASP.NET"
+    "content-length": "24",
+    "content-type": "text/plain; charset=UTF-8",
+    "date": "Sun, 29 Nov 2026 05:48:09 GMT",
+    "x-ogo-error": "dial tcp IP:443: i/o timeout"
   },
   "endpoints": [
     {
