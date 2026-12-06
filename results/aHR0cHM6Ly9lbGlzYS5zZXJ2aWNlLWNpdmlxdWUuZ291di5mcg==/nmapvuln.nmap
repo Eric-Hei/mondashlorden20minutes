@@ -1,4 +1,4 @@
-# Nmap 7.95 scan initiated Sun Nov 29 05:47:20 2026 as: nmap -sV --script vulners --script-args mincvss=5.0 -oA /data/nmapvuln elisa.service-civique.gouv.fr
+# Nmap 7.95 scan initiated Sun Dec  6 05:58:31 2026 as: nmap -sV --script vulners --script-args mincvss=5.0 -oA /data/nmapvuln elisa.service-civique.gouv.fr
 Nmap scan report for elisa.service-civique.gouv.fr (217.109.233.83)
 Host is up (0.15s latency).
 rDNS record for 217.109.233.83: d96de953.fsp.oleane.fr
@@ -8,4 +8,4 @@ PORT    STATE SERVICE    VERSION
 443/tcp open  ssl/https?
 
 Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
-# Nmap done at Sun Nov 29 05:51:07 2026 -- 1 IP address (1 host up) scanned in 226.96 seconds
+# Nmap done at Sun Dec  6 06:02:18 2026 -- 1 IP address (1 host up) scanned in 227.13 seconds

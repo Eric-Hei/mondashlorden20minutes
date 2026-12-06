@@ -12,16 +12,16 @@
       "max-forwards": "20",
       "via": "1.1 leto-p ()",
       "connection": "close",
-      "x-correlationid": "Id-40bc0b6b06d15bc7b63bb70d 0; Id-40bc0b6b8eb81f08f4928988 0",
+      "x-correlationid": "Id-5ff9146bb39cd17b72e26e63 0; Id-5ff9146bb49c7ef2ff92e66f 0",
       "cache-control": "no-cache",
-      "date": "Sun, 29 Nov 2026 05:46:40 GMT",
+      "date": "Sun, 06 Dec 2026 05:57:51 GMT",
       "last-modified": "Wed, 31 May 2023 08:41:50 GMT",
       "pragma": "no-cache",
       "set-cookie": [
-        "api-gateway-8380=169351084.48160.0000; path=/; Httponly",
+        "api-gateway-8380=186128300.48160.0000; path=/; Httponly",
         "civiq=186128300.48160.0000; path=/; Httponly; Secure",
-        "TS01c3b0f5=01b74c0fddb4355bca16ddd3415d841c4bdc569c9958cce1e8f9cc80bc2965e168c34ed2adf0443076bb96f322fb30259169edb848; Path=/; Domain=.elisa.service-civique.gouv.fr; Secure; HttpOnly",
-        "TS01c3b0f5026=01c5582115bfb8139e2c33d44d7d555d09b4ccff3f46ccb6c8712cdb51e896ec378214319341ed9b88584917a837122a64a948a229ab36d48fab5d59d49c75c7dacff19db8; Path=/; Domain=.elisa.service-civique.gouv.fr; Secure; HttpOnly"
+        "TS01c3b0f5=01b74c0fdd604b0b89876cc978d9f196c6389b3160ee317f00fde484c232a01d03f726b9ce76f0730c6a1574d508660f970cc1a643; Path=/; Domain=.elisa.service-civique.gouv.fr; Secure; HttpOnly",
+        "TS01c3b0f5026=01c55821156550d032acfd052ced2cebc778e8a28c9e0711d447d6b8e1d96bb076f8b2f2640ca9471723adc9434f0b2d71f349321ebc189aa8c509b0dbc9cf375e65f232ed; Path=/; Domain=.elisa.service-civique.gouv.fr; Secure; HttpOnly"
       ],
       "content-type": "text/html",
       "strict-transport-security": "max-age=31536000; includeSubDomains",
