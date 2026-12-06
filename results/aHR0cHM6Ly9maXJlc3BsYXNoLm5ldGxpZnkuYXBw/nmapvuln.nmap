@@ -1,7 +1,7 @@
-# Nmap 7.95 scan initiated Sun Nov 29 05:53:42 2026 as: nmap -sV --script vulners --script-args mincvss=5.0 -oA /data/nmapvuln firesplash.netlify.app
+# Nmap 7.95 scan initiated Sun Dec  6 06:06:14 2026 as: nmap -sV --script vulners --script-args mincvss=5.0 -oA /data/nmapvuln firesplash.netlify.app
 Nmap scan report for firesplash.netlify.app (18.208.88.157)
-Host is up (0.028s latency).
-Other addresses for firesplash.netlify.app (not scanned): 98.84.224.111 2600:1f18:16e:df01::259 2600:1f18:16e:df01::258
+Host is up (0.0084s latency).
+Other addresses for firesplash.netlify.app (not scanned): 98.84.224.111 2600:1f18:16e:df01::258 2600:1f18:16e:df01::259
 rDNS record for 18.208.88.157: ec2-18-208-88-157.compute-1.amazonaws.com
 Not shown: 998 filtered tcp ports (no-response)
 PORT    STATE SERVICE  VERSION
@@ -9,9 +9,9 @@ PORT    STATE SERVICE  VERSION
 | fingerprint-strings: 
 |   FourOhFourRequest: 
 |     HTTP/1.1 400 Bad Request
-|     Date: Sun, 29 Nov 2026 05:53:53 GMT
+|     Date: Sun, 06 Dec 2026 06:06:24 GMT
 |     Server: Netlify
-|     X-Nf-Request-Id: 01M8JXVXF2GQHCG8QW84FXJFTA
+|     X-Nf-Request-Id: 01M94ZBW9MG23S96VX4MJ340SS
 |     Connection: close
 |   GenericLines, Help, LPDString, RTSPRequest, SIPOptions, SSLSessionReq, Socks5: 
 |     HTTP/1.1 400 Bad Request
@@ -20,15 +20,15 @@ PORT    STATE SERVICE  VERSION
 |     Request
 |   GetRequest: 
 |     HTTP/1.1 400 Bad Request
-|     Date: Sun, 29 Nov 2026 05:53:52 GMT
+|     Date: Sun, 06 Dec 2026 06:06:24 GMT
 |     Server: Netlify
-|     X-Nf-Request-Id: 01M8JXVX8KNMJP5P7S8NV2FRF8
+|     X-Nf-Request-Id: 01M94ZBW7CF2684SB8EQE6FH34
 |     Connection: close
 |   HTTPOptions: 
 |     HTTP/1.1 400 Bad Request
-|     Date: Sun, 29 Nov 2026 05:53:52 GMT
+|     Date: Sun, 06 Dec 2026 06:06:24 GMT
 |     Server: Netlify
-|     X-Nf-Request-Id: 01M8JXVXB51Z993BWA506QVTV1
+|     X-Nf-Request-Id: 01M94ZBW8MNKSBNTDE4YB5RBHZ
 |     Connection: close
 |   OfficeScan: 
 |     HTTP/1.1 400 Bad Request: missing required Host header
@@ -40,9 +40,9 @@ PORT    STATE SERVICE  VERSION
 | fingerprint-strings: 
 |   FourOhFourRequest: 
 |     HTTP/1.1 400 Bad Request
-|     Date: Sun, 29 Nov 2026 05:53:58 GMT
+|     Date: Sun, 06 Dec 2026 06:06:29 GMT
 |     Server: Netlify
-|     X-Nf-Request-Id: 01M8JXW2RCQ8QS1A9SM1NME0WK
+|     X-Nf-Request-Id: 01M94ZC1BVR5XT4N20MV779QY0
 |     Connection: close
 |   GenericLines, Help, LPDString, RTSPRequest, SIPOptions, SSLSessionReq, Socks5: 
 |     HTTP/1.1 400 Bad Request
@@ -51,15 +51,15 @@ PORT    STATE SERVICE  VERSION
 |     Request
 |   GetRequest: 
 |     HTTP/1.1 400 Bad Request
-|     Date: Sun, 29 Nov 2026 05:53:58 GMT
+|     Date: Sun, 06 Dec 2026 06:06:29 GMT
 |     Server: Netlify
-|     X-Nf-Request-Id: 01M8JXW2DN88RH50Y05MEJYRCM
+|     X-Nf-Request-Id: 01M94ZC17A5020EVR2H9CBYBZY
 |     Connection: close
 |   HTTPOptions: 
 |     HTTP/1.1 400 Bad Request
-|     Date: Sun, 29 Nov 2026 05:53:58 GMT
+|     Date: Sun, 06 Dec 2026 06:06:29 GMT
 |     Server: Netlify
-|     X-Nf-Request-Id: 01M8JXW2JRKNQHF2PHB6MMNF82
+|     X-Nf-Request-Id: 01M94ZC19J8P7HGV7EVA3EB7AT
 |     Connection: close
 |   OfficeScan: 
 |     HTTP/1.1 400 Bad Request: missing required Host header
@@ -69,65 +69,65 @@ PORT    STATE SERVICE  VERSION
 |_http-server-header: Netlify
 2 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
 ==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
-SF-Port80-TCP:V=7.95%I=7%D=11/29%Time=6B0BBDF0%P=x86_64-alpine-linux-musl%
-SF:r(GetRequest,92,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nDate:\x20Sun,\x2
-SF:029\x20Nov\x202026\x2005:53:52\x20GMT\r\nServer:\x20Netlify\r\nX-Nf-Req
-SF:uest-Id:\x2001M8JXVX8KNMJP5P7S8NV2FRF8\r\nConnection:\x20close\r\n\r\n"
-SF:)%r(HTTPOptions,92,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nDate:\x20Sun,
-SF:\x2029\x20Nov\x202026\x2005:53:52\x20GMT\r\nServer:\x20Netlify\r\nX-Nf-
-SF:Request-Id:\x2001M8JXVXB51Z993BWA506QVTV1\r\nConnection:\x20close\r\n\r
-SF:\n")%r(RTSPRequest,67,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nContent-Ty
-SF:pe:\x20text/plain;\x20charset=utf-8\r\nConnection:\x20close\r\n\r\n400\
-SF:x20Bad\x20Request")%r(FourOhFourRequest,92,"HTTP/1\.1\x20400\x20Bad\x20
-SF:Request\r\nDate:\x20Sun,\x2029\x20Nov\x202026\x2005:53:53\x20GMT\r\nSer
-SF:ver:\x20Netlify\r\nX-Nf-Request-Id:\x2001M8JXVXF2GQHCG8QW84FXJFTA\r\nCo
-SF:nnection:\x20close\r\n\r\n")%r(GenericLines,67,"HTTP/1\.1\x20400\x20Bad
-SF:\x20Request\r\nContent-Type:\x20text/plain;\x20charset=utf-8\r\nConnect
-SF:ion:\x20close\r\n\r\n400\x20Bad\x20Request")%r(Help,67,"HTTP/1\.1\x2040
-SF:0\x20Bad\x20Request\r\nContent-Type:\x20text/plain;\x20charset=utf-8\r\
-SF:nConnection:\x20close\r\n\r\n400\x20Bad\x20Request")%r(SSLSessionReq,67
-SF:,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nContent-Type:\x20text/plain;\x2
-SF:0charset=utf-8\r\nConnection:\x20close\r\n\r\n400\x20Bad\x20Request")%r
-SF:(LPDString,67,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nContent-Type:\x20t
-SF:ext/plain;\x20charset=utf-8\r\nConnection:\x20close\r\n\r\n400\x20Bad\x
-SF:20Request")%r(SIPOptions,67,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nCont
-SF:ent-Type:\x20text/plain;\x20charset=utf-8\r\nConnection:\x20close\r\n\r
-SF:\n400\x20Bad\x20Request")%r(Socks5,67,"HTTP/1\.1\x20400\x20Bad\x20Reque
-SF:st\r\nContent-Type:\x20text/plain;\x20charset=utf-8\r\nConnection:\x20c
-SF:lose\r\n\r\n400\x20Bad\x20Request")%r(OfficeScan,A3,"HTTP/1\.1\x20400\x
-SF:20Bad\x20Request:\x20missing\x20required\x20Host\x20header\r\nContent-T
-SF:ype:\x20text/plain;\x20charset=utf-8\r\nConnection:\x20close\r\n\r\n400
-SF:\x20Bad\x20Request:\x20missing\x20required\x20Host\x20header");
-==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
-SF-Port443-TCP:V=7.95%T=SSL%I=7%D=11/29%Time=6B0BBDF6%P=x86_64-alpine-linu
-SF:x-musl%r(GetRequest,92,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nDate:\x20
-SF:Sun,\x2029\x20Nov\x202026\x2005:53:58\x20GMT\r\nServer:\x20Netlify\r\nX
-SF:-Nf-Request-Id:\x2001M8JXW2DN88RH50Y05MEJYRCM\r\nConnection:\x20close\r
-SF:\n\r\n")%r(HTTPOptions,92,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nDate:\
-SF:x20Sun,\x2029\x20Nov\x202026\x2005:53:58\x20GMT\r\nServer:\x20Netlify\r
-SF:\nX-Nf-Request-Id:\x2001M8JXW2JRKNQHF2PHB6MMNF82\r\nConnection:\x20clos
-SF:e\r\n\r\n")%r(FourOhFourRequest,92,"HTTP/1\.1\x20400\x20Bad\x20Request\
-SF:r\nDate:\x20Sun,\x2029\x20Nov\x202026\x2005:53:58\x20GMT\r\nServer:\x20
-SF:Netlify\r\nX-Nf-Request-Id:\x2001M8JXW2RCQ8QS1A9SM1NME0WK\r\nConnection
-SF::\x20close\r\n\r\n")%r(GenericLines,67,"HTTP/1\.1\x20400\x20Bad\x20Requ
-SF:est\r\nContent-Type:\x20text/plain;\x20charset=utf-8\r\nConnection:\x20
-SF:close\r\n\r\n400\x20Bad\x20Request")%r(RTSPRequest,67,"HTTP/1\.1\x20400
-SF:\x20Bad\x20Request\r\nContent-Type:\x20text/plain;\x20charset=utf-8\r\n
-SF:Connection:\x20close\r\n\r\n400\x20Bad\x20Request")%r(Help,67,"HTTP/1\.
-SF:1\x20400\x20Bad\x20Request\r\nContent-Type:\x20text/plain;\x20charset=u
-SF:tf-8\r\nConnection:\x20close\r\n\r\n400\x20Bad\x20Request")%r(SSLSessio
-SF:nReq,67,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nContent-Type:\x20text/pl
-SF:ain;\x20charset=utf-8\r\nConnection:\x20close\r\n\r\n400\x20Bad\x20Requ
-SF:est")%r(LPDString,67,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nContent-Typ
+SF-Port80-TCP:V=7.95%I=7%D=12/6%Time=6B14FB60%P=x86_64-alpine-linux-musl%r
+SF:(GetRequest,92,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nDate:\x20Sun,\x20
+SF:06\x20Dec\x202026\x2006:06:24\x20GMT\r\nServer:\x20Netlify\r\nX-Nf-Requ
+SF:est-Id:\x2001M94ZBW7CF2684SB8EQE6FH34\r\nConnection:\x20close\r\n\r\n")
+SF:%r(HTTPOptions,92,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nDate:\x20Sun,\
+SF:x2006\x20Dec\x202026\x2006:06:24\x20GMT\r\nServer:\x20Netlify\r\nX-Nf-R
+SF:equest-Id:\x2001M94ZBW8MNKSBNTDE4YB5RBHZ\r\nConnection:\x20close\r\n\r\
+SF:n")%r(RTSPRequest,67,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nContent-Typ
 SF:e:\x20text/plain;\x20charset=utf-8\r\nConnection:\x20close\r\n\r\n400\x
-SF:20Bad\x20Request")%r(SIPOptions,67,"HTTP/1\.1\x20400\x20Bad\x20Request\
-SF:r\nContent-Type:\x20text/plain;\x20charset=utf-8\r\nConnection:\x20clos
-SF:e\r\n\r\n400\x20Bad\x20Request")%r(Socks5,67,"HTTP/1\.1\x20400\x20Bad\x
-SF:20Request\r\nContent-Type:\x20text/plain;\x20charset=utf-8\r\nConnectio
-SF:n:\x20close\r\n\r\n400\x20Bad\x20Request")%r(OfficeScan,A3,"HTTP/1\.1\x
-SF:20400\x20Bad\x20Request:\x20missing\x20required\x20Host\x20header\r\nCo
-SF:ntent-Type:\x20text/plain;\x20charset=utf-8\r\nConnection:\x20close\r\n
-SF:\r\n400\x20Bad\x20Request:\x20missing\x20required\x20Host\x20header");
+SF:20Bad\x20Request")%r(FourOhFourRequest,92,"HTTP/1\.1\x20400\x20Bad\x20R
+SF:equest\r\nDate:\x20Sun,\x2006\x20Dec\x202026\x2006:06:24\x20GMT\r\nServ
+SF:er:\x20Netlify\r\nX-Nf-Request-Id:\x2001M94ZBW9MG23S96VX4MJ340SS\r\nCon
+SF:nection:\x20close\r\n\r\n")%r(GenericLines,67,"HTTP/1\.1\x20400\x20Bad\
+SF:x20Request\r\nContent-Type:\x20text/plain;\x20charset=utf-8\r\nConnecti
+SF:on:\x20close\r\n\r\n400\x20Bad\x20Request")%r(Help,67,"HTTP/1\.1\x20400
+SF:\x20Bad\x20Request\r\nContent-Type:\x20text/plain;\x20charset=utf-8\r\n
+SF:Connection:\x20close\r\n\r\n400\x20Bad\x20Request")%r(SSLSessionReq,67,
+SF:"HTTP/1\.1\x20400\x20Bad\x20Request\r\nContent-Type:\x20text/plain;\x20
+SF:charset=utf-8\r\nConnection:\x20close\r\n\r\n400\x20Bad\x20Request")%r(
+SF:LPDString,67,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nContent-Type:\x20te
+SF:xt/plain;\x20charset=utf-8\r\nConnection:\x20close\r\n\r\n400\x20Bad\x2
+SF:0Request")%r(SIPOptions,67,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nConte
+SF:nt-Type:\x20text/plain;\x20charset=utf-8\r\nConnection:\x20close\r\n\r\
+SF:n400\x20Bad\x20Request")%r(Socks5,67,"HTTP/1\.1\x20400\x20Bad\x20Reques
+SF:t\r\nContent-Type:\x20text/plain;\x20charset=utf-8\r\nConnection:\x20cl
+SF:ose\r\n\r\n400\x20Bad\x20Request")%r(OfficeScan,A3,"HTTP/1\.1\x20400\x2
+SF:0Bad\x20Request:\x20missing\x20required\x20Host\x20header\r\nContent-Ty
+SF:pe:\x20text/plain;\x20charset=utf-8\r\nConnection:\x20close\r\n\r\n400\
+SF:x20Bad\x20Request:\x20missing\x20required\x20Host\x20header");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port443-TCP:V=7.95%T=SSL%I=7%D=12/6%Time=6B14FB65%P=x86_64-alpine-linux
+SF:-musl%r(GetRequest,92,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nDate:\x20S
+SF:un,\x2006\x20Dec\x202026\x2006:06:29\x20GMT\r\nServer:\x20Netlify\r\nX-
+SF:Nf-Request-Id:\x2001M94ZC17A5020EVR2H9CBYBZY\r\nConnection:\x20close\r\
+SF:n\r\n")%r(HTTPOptions,92,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nDate:\x
+SF:20Sun,\x2006\x20Dec\x202026\x2006:06:29\x20GMT\r\nServer:\x20Netlify\r\
+SF:nX-Nf-Request-Id:\x2001M94ZC19J8P7HGV7EVA3EB7AT\r\nConnection:\x20close
+SF:\r\n\r\n")%r(FourOhFourRequest,92,"HTTP/1\.1\x20400\x20Bad\x20Request\r
+SF:\nDate:\x20Sun,\x2006\x20Dec\x202026\x2006:06:29\x20GMT\r\nServer:\x20N
+SF:etlify\r\nX-Nf-Request-Id:\x2001M94ZC1BVR5XT4N20MV779QY0\r\nConnection:
+SF:\x20close\r\n\r\n")%r(GenericLines,67,"HTTP/1\.1\x20400\x20Bad\x20Reque
+SF:st\r\nContent-Type:\x20text/plain;\x20charset=utf-8\r\nConnection:\x20c
+SF:lose\r\n\r\n400\x20Bad\x20Request")%r(RTSPRequest,67,"HTTP/1\.1\x20400\
+SF:x20Bad\x20Request\r\nContent-Type:\x20text/plain;\x20charset=utf-8\r\nC
+SF:onnection:\x20close\r\n\r\n400\x20Bad\x20Request")%r(Help,67,"HTTP/1\.1
+SF:\x20400\x20Bad\x20Request\r\nContent-Type:\x20text/plain;\x20charset=ut
+SF:f-8\r\nConnection:\x20close\r\n\r\n400\x20Bad\x20Request")%r(SSLSession
+SF:Req,67,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nContent-Type:\x20text/pla
+SF:in;\x20charset=utf-8\r\nConnection:\x20close\r\n\r\n400\x20Bad\x20Reque
+SF:st")%r(LPDString,67,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nContent-Type
+SF::\x20text/plain;\x20charset=utf-8\r\nConnection:\x20close\r\n\r\n400\x2
+SF:0Bad\x20Request")%r(SIPOptions,67,"HTTP/1\.1\x20400\x20Bad\x20Request\r
+SF:\nContent-Type:\x20text/plain;\x20charset=utf-8\r\nConnection:\x20close
+SF:\r\n\r\n400\x20Bad\x20Request")%r(Socks5,67,"HTTP/1\.1\x20400\x20Bad\x2
+SF:0Request\r\nContent-Type:\x20text/plain;\x20charset=utf-8\r\nConnection
+SF::\x20close\r\n\r\n400\x20Bad\x20Request")%r(OfficeScan,A3,"HTTP/1\.1\x2
+SF:0400\x20Bad\x20Request:\x20missing\x20required\x20Host\x20header\r\nCon
+SF:tent-Type:\x20text/plain;\x20charset=utf-8\r\nConnection:\x20close\r\n\
+SF:r\n400\x20Bad\x20Request:\x20missing\x20required\x20Host\x20header");
 
 Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
-# Nmap done at Sun Nov 29 05:54:26 2026 -- 1 IP address (1 host up) scanned in 43.60 seconds
+# Nmap done at Sun Dec  6 06:06:55 2026 -- 1 IP address (1 host up) scanned in 41.43 seconds
