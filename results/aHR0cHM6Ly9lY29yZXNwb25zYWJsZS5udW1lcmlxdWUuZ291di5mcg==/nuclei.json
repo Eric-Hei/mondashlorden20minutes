@@ -41,9 +41,9 @@
       "url": "https://ecoresponsable.numerique.gouv.fr",
       "matched-at": "https://ecoresponsable.numerique.gouv.fr",
       "request": "POST / HTTP/1.1\r\nHost: ecoresponsable.numerique.gouv.fr\r\nUser-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)\r\nContent-Length: 27\r\nContent-Type: application/x-www-form-urlencoded\r\nAccept-Encoding: gzip\r\n\r\n_=<script>alert(1)</script>",
-      "response": "HTTP/1.1 429 Unknown Error\r\nConnection: close\r\nContent-Length: 1524\r\nAccept-Ranges: bytes\r\nContent-Type: text/html; charset=utf-8\r\nDate: Sun, 29 Nov 2026 06:00:18 GMT\r\nRetry-After: 0\r\nServer: Varnish\r\nVia: 1.1 varnish\r\nX-Cache: MISS\r\nX-Cache-Hits: 0\r\nX-Served-By: cache-chi-kmdw8640064-CHI\r\n\r\n<!doctype html><html data-color-mode=auto data-light-theme=light data-dark-theme=dark_dimmed><head><title>Rate limit exceeded</title><link href=https://github.github.com/pages-staticassets/primer-tiny.css rel=stylesheet><style>@media (prefers-color-scheme:dark){.gh{filter:brightness(0) saturate(100%) invert(78%) sepia(12%) saturate(315%) hue-rotate(169deg) brightness(95%) contrast(86%)}}</style><meta name=viewport content=\"width=device-width,initial-scale=1,maximum-scale=1\"></head><body><div><div class=\"color-bg-primary width-full d-flex flex-column flex-items-center p-6 text-center\" style=min-height:100vh><img src=https://github.github.com/pages-staticassets/gh.svg width=48 height=48 class=\"color-icon-primary octicon gh\"><h1 class=\"f2-light mt-4\">Rate limit exceeded</h1><p class=mt-2>Please wait a few minutes before retrying your request.</p><dl class=\"width-full border color-border-muted color-bg-subtle rounded-2 d-flex flex-column flex-items-center p-3 mt-4\" style=max-width:480px><dt class=text-semibold>URL:<dd class=wb-break-all>ecoresponsable.numerique.gouv.fr<dt class=\"text-semibold mt-2\">IP address:<dd class=wb-break-all>135.232.177.178</dl><footer class=\"mt-4 d-flex flex-justify-center flex-items-center flex-wrap text-small color-fg-muted\"><img src=https://github.github.com/pages-staticassets/lock.svg width=16 height=16 class=flex-shrink-0> <span class=ml-2>Protected by&nbsp;<a href=https://pages.github.com/ class=Link target=_blank>GitHub Pages</a></span></footer></div></div></body></html>\n",
-      "ip": "185.199.111.153",
-      "timestamp": "2026-11-29T06:00:18.269681824Z",
+      "response": "HTTP/1.1 429 Unknown Error\r\nConnection: close\r\nContent-Length: 1521\r\nAccept-Ranges: bytes\r\nContent-Type: text/html; charset=utf-8\r\nDate: Sun, 06 Dec 2026 06:12:58 GMT\r\nRetry-After: 0\r\nServer: Varnish\r\nVia: 1.1 varnish\r\nX-Cache: MISS\r\nX-Cache-Hits: 0\r\nX-Served-By: cache-bur-kbur8200120-BUR\r\n\r\n<!doctype html><html data-color-mode=auto data-light-theme=light data-dark-theme=dark_dimmed><head><title>Rate limit exceeded</title><link href=https://github.github.com/pages-staticassets/primer-tiny.css rel=stylesheet><style>@media (prefers-color-scheme:dark){.gh{filter:brightness(0) saturate(100%) invert(78%) sepia(12%) saturate(315%) hue-rotate(169deg) brightness(95%) contrast(86%)}}</style><meta name=viewport content=\"width=device-width,initial-scale=1,maximum-scale=1\"></head><body><div><div class=\"color-bg-primary width-full d-flex flex-column flex-items-center p-6 text-center\" style=min-height:100vh><img src=https://github.github.com/pages-staticassets/gh.svg width=48 height=48 class=\"color-icon-primary octicon gh\"><h1 class=\"f2-light mt-4\">Rate limit exceeded</h1><p class=mt-2>Please wait a few minutes before retrying your request.</p><dl class=\"width-full border color-border-muted color-bg-subtle rounded-2 d-flex flex-column flex-items-center p-3 mt-4\" style=max-width:480px><dt class=text-semibold>URL:<dd class=wb-break-all>ecoresponsable.numerique.gouv.fr<dt class=\"text-semibold mt-2\">IP address:<dd class=wb-break-all>4.236.94.119</dl><footer class=\"mt-4 d-flex flex-justify-center flex-items-center flex-wrap text-small color-fg-muted\"><img src=https://github.github.com/pages-staticassets/lock.svg width=16 height=16 class=flex-shrink-0> <span class=ml-2>Protected by&nbsp;<a href=https://pages.github.com/ class=Link target=_blank>GitHub Pages</a></span></footer></div></div></body></html>\n",
+      "ip": "185.199.109.153",
+      "timestamp": "2026-12-06T06:12:58.078026312Z",
       "curl-command": "curl -X 'POST' -d '_=<script>alert(1)</script>' -H 'Content-Type: application/x-www-form-urlencoded' -H 'Host: ecoresponsable.numerique.gouv.fr' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
       "matcher-status": true
     },
@@ -76,8 +76,8 @@
       "extracted-results": [
         "tls12"
       ],
-      "ip": "185.199.111.153",
-      "timestamp": "2026-11-29T06:01:22.518685004Z",
+      "ip": "185.199.109.153",
+      "timestamp": "2026-12-06T06:13:56.718587852Z",
       "matcher-status": true
     },
     {
@@ -109,134 +109,8 @@
       "extracted-results": [
         "tls13"
       ],
-      "ip": "185.199.111.153",
-      "timestamp": "2026-11-29T06:01:22.538448573Z",
-      "matcher-status": true
-    },
-    {
-      "template": "http/misconfiguration/fastly-debug-headers.yaml",
-      "template-url": "https://cloud.projectdiscovery.io/public/fastly-debug-headers",
-      "template-id": "fastly-debug-headers",
-      "template-path": "/home/runner/nuclei-templates/http/misconfiguration/fastly-debug-headers.yaml",
-      "info": {
-        "name": "Fastly CDN Debug Headers Exposure",
-        "author": [
-          "pussycat0x"
-        ],
-        "tags": [
-          "fastly",
-          "cdn",
-          "exposure",
-          "misconfig",
-          "vuln"
-        ],
-        "description": "Detected Fastly CDN debug headers being exposed when the Fastly-Debug header was sent in a request.This exposure disclosed sensitive debugging information such as cache paths, TTL values, content digests, surrogate keys, and cache server identities, which could help attackers understand CDN configuration and cache behavior.\n",
-        "reference": [
-          "https://www.fastly.com/documentation/reference/http/http-headers/Fastly-Debug/"
-        ],
-        "severity": "info",
-        "metadata": {
-          "max-request": 1,
-          "shodan-query": "X-Served-By: cache",
-          "verified": true
-        }
-      },
-      "matcher-name": "fastly-debug-path",
-      "type": "http",
-      "host": "ecoresponsable.numerique.gouv.fr",
-      "port": "443",
-      "scheme": "https",
-      "url": "https://ecoresponsable.numerique.gouv.fr",
-      "matched-at": "https://ecoresponsable.numerique.gouv.fr",
-      "request": "GET / HTTP/1.1\r\nHost: ecoresponsable.numerique.gouv.fr\r\nUser-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)\r\nAccept: */*\r\nAccept-Language: en\r\nFastly-Debug: 1\r\nAccept-Encoding: gzip\r\n\r\n",
-      "response": "HTTP/1.1 429 Unknown Error\r\nConnection: close\r\nContent-Length: 1524\r\nAccept-Ranges: bytes\r\nContent-Type: text/html; charset=utf-8\r\nDate: Sun, 29 Nov 2026 06:01:33 GMT\r\nFastly-Debug-Digest: ec46b543a2a6061cf78abad58bf7edf49683b68b11836a397d77f2554c24ac68\r\nFastly-Debug-Path: (D cache-chi-kmdw8640032-CHI 1795932093)\r\nFastly-Debug-States: DELIVER\r\nFastly-Debug-Ttl: (M cache-chi-kmdw8640032-CHI - - -)\r\nRetry-After: 0\r\nServer: Varnish\r\nVia: 1.1 varnish\r\nX-Cache: MISS\r\nX-Cache-Hits: 0\r\nX-Pages-Rate-Limiting-10s: 1653\r\nX-Pages-Rate-Limiting-60s: 1653\r\nX-Served-By: cache-chi-kmdw8640032-CHI\r\n\r\n<!doctype html><html data-color-mode=auto data-light-theme=light data-dark-theme=dark_dimmed><head><title>Rate limit exceeded</title><link href=https://github.github.com/pages-staticassets/primer-tiny.css rel=stylesheet><style>@media (prefers-color-scheme:dark){.gh{filter:brightness(0) saturate(100%) invert(78%) sepia(12%) saturate(315%) hue-rotate(169deg) brightness(95%) contrast(86%)}}</style><meta name=viewport content=\"width=device-width,initial-scale=1,maximum-scale=1\"></head><body><div><div class=\"color-bg-primary width-full d-flex flex-column flex-items-center p-6 text-center\" style=min-height:100vh><img src=https://github.github.com/pages-staticassets/gh.svg width=48 height=48 class=\"color-icon-primary octicon gh\"><h1 class=\"f2-light mt-4\">Rate limit exceeded</h1><p class=mt-2>Please wait a few minutes before retrying your request.</p><dl class=\"width-full border color-border-muted color-bg-subtle rounded-2 d-flex flex-column flex-items-center p-3 mt-4\" style=max-width:480px><dt class=text-semibold>URL:<dd class=wb-break-all>ecoresponsable.numerique.gouv.fr<dt class=\"text-semibold mt-2\">IP address:<dd class=wb-break-all>135.232.177.178</dl><footer class=\"mt-4 d-flex flex-justify-center flex-items-center flex-wrap text-small color-fg-muted\"><img src=https://github.github.com/pages-staticassets/lock.svg width=16 height=16 class=flex-shrink-0> <span class=ml-2>Protected by&nbsp;<a href=https://pages.github.com/ class=Link target=_blank>GitHub Pages</a></span></footer></div></div></body></html>\n",
-      "ip": "185.199.111.153",
-      "timestamp": "2026-11-29T06:01:33.233041844Z",
-      "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'Fastly-Debug: 1' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
-      "matcher-status": true
-    },
-    {
-      "template": "http/misconfiguration/fastly-debug-headers.yaml",
-      "template-url": "https://cloud.projectdiscovery.io/public/fastly-debug-headers",
-      "template-id": "fastly-debug-headers",
-      "template-path": "/home/runner/nuclei-templates/http/misconfiguration/fastly-debug-headers.yaml",
-      "info": {
-        "name": "Fastly CDN Debug Headers Exposure",
-        "author": [
-          "pussycat0x"
-        ],
-        "tags": [
-          "fastly",
-          "cdn",
-          "exposure",
-          "misconfig",
-          "vuln"
-        ],
-        "description": "Detected Fastly CDN debug headers being exposed when the Fastly-Debug header was sent in a request.This exposure disclosed sensitive debugging information such as cache paths, TTL values, content digests, surrogate keys, and cache server identities, which could help attackers understand CDN configuration and cache behavior.\n",
-        "reference": [
-          "https://www.fastly.com/documentation/reference/http/http-headers/Fastly-Debug/"
-        ],
-        "severity": "info",
-        "metadata": {
-          "max-request": 1,
-          "shodan-query": "X-Served-By: cache",
-          "verified": true
-        }
-      },
-      "matcher-name": "fastly-debug-ttl",
-      "type": "http",
-      "host": "ecoresponsable.numerique.gouv.fr",
-      "port": "443",
-      "scheme": "https",
-      "url": "https://ecoresponsable.numerique.gouv.fr",
-      "matched-at": "https://ecoresponsable.numerique.gouv.fr",
-      "request": "GET / HTTP/1.1\r\nHost: ecoresponsable.numerique.gouv.fr\r\nUser-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)\r\nAccept: */*\r\nAccept-Language: en\r\nFastly-Debug: 1\r\nAccept-Encoding: gzip\r\n\r\n",
-      "response": "HTTP/1.1 429 Unknown Error\r\nConnection: close\r\nContent-Length: 1524\r\nAccept-Ranges: bytes\r\nContent-Type: text/html; charset=utf-8\r\nDate: Sun, 29 Nov 2026 06:01:33 GMT\r\nFastly-Debug-Digest: ec46b543a2a6061cf78abad58bf7edf49683b68b11836a397d77f2554c24ac68\r\nFastly-Debug-Path: (D cache-chi-kmdw8640032-CHI 1795932093)\r\nFastly-Debug-States: DELIVER\r\nFastly-Debug-Ttl: (M cache-chi-kmdw8640032-CHI - - -)\r\nRetry-After: 0\r\nServer: Varnish\r\nVia: 1.1 varnish\r\nX-Cache: MISS\r\nX-Cache-Hits: 0\r\nX-Pages-Rate-Limiting-10s: 1653\r\nX-Pages-Rate-Limiting-60s: 1653\r\nX-Served-By: cache-chi-kmdw8640032-CHI\r\n\r\n<!doctype html><html data-color-mode=auto data-light-theme=light data-dark-theme=dark_dimmed><head><title>Rate limit exceeded</title><link href=https://github.github.com/pages-staticassets/primer-tiny.css rel=stylesheet><style>@media (prefers-color-scheme:dark){.gh{filter:brightness(0) saturate(100%) invert(78%) sepia(12%) saturate(315%) hue-rotate(169deg) brightness(95%) contrast(86%)}}</style><meta name=viewport content=\"width=device-width,initial-scale=1,maximum-scale=1\"></head><body><div><div class=\"color-bg-primary width-full d-flex flex-column flex-items-center p-6 text-center\" style=min-height:100vh><img src=https://github.github.com/pages-staticassets/gh.svg width=48 height=48 class=\"color-icon-primary octicon gh\"><h1 class=\"f2-light mt-4\">Rate limit exceeded</h1><p class=mt-2>Please wait a few minutes before retrying your request.</p><dl class=\"width-full border color-border-muted color-bg-subtle rounded-2 d-flex flex-column flex-items-center p-3 mt-4\" style=max-width:480px><dt class=text-semibold>URL:<dd class=wb-break-all>ecoresponsable.numerique.gouv.fr<dt class=\"text-semibold mt-2\">IP address:<dd class=wb-break-all>135.232.177.178</dl><footer class=\"mt-4 d-flex flex-justify-center flex-items-center flex-wrap text-small color-fg-muted\"><img src=https://github.github.com/pages-staticassets/lock.svg width=16 height=16 class=flex-shrink-0> <span class=ml-2>Protected by&nbsp;<a href=https://pages.github.com/ class=Link target=_blank>GitHub Pages</a></span></footer></div></div></body></html>\n",
-      "ip": "185.199.111.153",
-      "timestamp": "2026-11-29T06:01:33.233833696Z",
-      "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'Fastly-Debug: 1' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
-      "matcher-status": true
-    },
-    {
-      "template": "http/misconfiguration/fastly-debug-headers.yaml",
-      "template-url": "https://cloud.projectdiscovery.io/public/fastly-debug-headers",
-      "template-id": "fastly-debug-headers",
-      "template-path": "/home/runner/nuclei-templates/http/misconfiguration/fastly-debug-headers.yaml",
-      "info": {
-        "name": "Fastly CDN Debug Headers Exposure",
-        "author": [
-          "pussycat0x"
-        ],
-        "tags": [
-          "fastly",
-          "cdn",
-          "exposure",
-          "misconfig",
-          "vuln"
-        ],
-        "description": "Detected Fastly CDN debug headers being exposed when the Fastly-Debug header was sent in a request.This exposure disclosed sensitive debugging information such as cache paths, TTL values, content digests, surrogate keys, and cache server identities, which could help attackers understand CDN configuration and cache behavior.\n",
-        "reference": [
-          "https://www.fastly.com/documentation/reference/http/http-headers/Fastly-Debug/"
-        ],
-        "severity": "info",
-        "metadata": {
-          "max-request": 1,
-          "shodan-query": "X-Served-By: cache",
-          "verified": true
-        }
-      },
-      "matcher-name": "fastly-debug-digest",
-      "type": "http",
-      "host": "ecoresponsable.numerique.gouv.fr",
-      "port": "443",
-      "scheme": "https",
-      "url": "https://ecoresponsable.numerique.gouv.fr",
-      "matched-at": "https://ecoresponsable.numerique.gouv.fr",
-      "request": "GET / HTTP/1.1\r\nHost: ecoresponsable.numerique.gouv.fr\r\nUser-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)\r\nAccept: */*\r\nAccept-Language: en\r\nFastly-Debug: 1\r\nAccept-Encoding: gzip\r\n\r\n",
-      "response": "HTTP/1.1 429 Unknown Error\r\nConnection: close\r\nContent-Length: 1524\r\nAccept-Ranges: bytes\r\nContent-Type: text/html; charset=utf-8\r\nDate: Sun, 29 Nov 2026 06:01:33 GMT\r\nFastly-Debug-Digest: ec46b543a2a6061cf78abad58bf7edf49683b68b11836a397d77f2554c24ac68\r\nFastly-Debug-Path: (D cache-chi-kmdw8640032-CHI 1795932093)\r\nFastly-Debug-States: DELIVER\r\nFastly-Debug-Ttl: (M cache-chi-kmdw8640032-CHI - - -)\r\nRetry-After: 0\r\nServer: Varnish\r\nVia: 1.1 varnish\r\nX-Cache: MISS\r\nX-Cache-Hits: 0\r\nX-Pages-Rate-Limiting-10s: 1653\r\nX-Pages-Rate-Limiting-60s: 1653\r\nX-Served-By: cache-chi-kmdw8640032-CHI\r\n\r\n<!doctype html><html data-color-mode=auto data-light-theme=light data-dark-theme=dark_dimmed><head><title>Rate limit exceeded</title><link href=https://github.github.com/pages-staticassets/primer-tiny.css rel=stylesheet><style>@media (prefers-color-scheme:dark){.gh{filter:brightness(0) saturate(100%) invert(78%) sepia(12%) saturate(315%) hue-rotate(169deg) brightness(95%) contrast(86%)}}</style><meta name=viewport content=\"width=device-width,initial-scale=1,maximum-scale=1\"></head><body><div><div class=\"color-bg-primary width-full d-flex flex-column flex-items-center p-6 text-center\" style=min-height:100vh><img src=https://github.github.com/pages-staticassets/gh.svg width=48 height=48 class=\"color-icon-primary octicon gh\"><h1 class=\"f2-light mt-4\">Rate limit exceeded</h1><p class=mt-2>Please wait a few minutes before retrying your request.</p><dl class=\"width-full border color-border-muted color-bg-subtle rounded-2 d-flex flex-column flex-items-center p-3 mt-4\" style=max-width:480px><dt class=text-semibold>URL:<dd class=wb-break-all>ecoresponsable.numerique.gouv.fr<dt class=\"text-semibold mt-2\">IP address:<dd class=wb-break-all>135.232.177.178</dl><footer class=\"mt-4 d-flex flex-justify-center flex-items-center flex-wrap text-small color-fg-muted\"><img src=https://github.github.com/pages-staticassets/lock.svg width=16 height=16 class=flex-shrink-0> <span class=ml-2>Protected by&nbsp;<a href=https://pages.github.com/ class=Link target=_blank>GitHub Pages</a></span></footer></div></div></body></html>\n",
-      "ip": "185.199.111.153",
-      "timestamp": "2026-11-29T06:01:33.234575654Z",
-      "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'Fastly-Debug: 1' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
+      "ip": "185.199.109.153",
+      "timestamp": "2026-12-06T06:13:56.742917624Z",
       "matcher-status": true
     },
     {
@@ -285,10 +159,136 @@
         "https://github.github.com/pages-staticassets/primer-tiny.css"
       ],
       "request": "GET / HTTP/1.1\r\nHost: ecoresponsable.numerique.gouv.fr\r\nUser-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)\r\nAccept: */*\r\nAccept-Language: en\r\nAccept-Encoding: gzip\r\n\r\n",
-      "response": "HTTP/1.1 429 Unknown Error\r\nConnection: close\r\nContent-Length: 1524\r\nAccept-Ranges: bytes\r\nContent-Type: text/html; charset=utf-8\r\nDate: Sun, 29 Nov 2026 06:01:45 GMT\r\nRetry-After: 0\r\nServer: Varnish\r\nVia: 1.1 varnish\r\nX-Cache: MISS\r\nX-Cache-Hits: 0\r\nX-Served-By: cache-chi-kmdw8640061-CHI\r\n\r\n<!doctype html><html data-color-mode=auto data-light-theme=light data-dark-theme=dark_dimmed><head><title>Rate limit exceeded</title><link href=https://github.github.com/pages-staticassets/primer-tiny.css rel=stylesheet><style>@media (prefers-color-scheme:dark){.gh{filter:brightness(0) saturate(100%) invert(78%) sepia(12%) saturate(315%) hue-rotate(169deg) brightness(95%) contrast(86%)}}</style><meta name=viewport content=\"width=device-width,initial-scale=1,maximum-scale=1\"></head><body><div><div class=\"color-bg-primary width-full d-flex flex-column flex-items-center p-6 text-center\" style=min-height:100vh><img src=https://github.github.com/pages-staticassets/gh.svg width=48 height=48 class=\"color-icon-primary octicon gh\"><h1 class=\"f2-light mt-4\">Rate limit exceeded</h1><p class=mt-2>Please wait a few minutes before retrying your request.</p><dl class=\"width-full border color-border-muted color-bg-subtle rounded-2 d-flex flex-column flex-items-center p-3 mt-4\" style=max-width:480px><dt class=text-semibold>URL:<dd class=wb-break-all>ecoresponsable.numerique.gouv.fr<dt class=\"text-semibold mt-2\">IP address:<dd class=wb-break-all>135.232.177.178</dl><footer class=\"mt-4 d-flex flex-justify-center flex-items-center flex-wrap text-small color-fg-muted\"><img src=https://github.github.com/pages-staticassets/lock.svg width=16 height=16 class=flex-shrink-0> <span class=ml-2>Protected by&nbsp;<a href=https://pages.github.com/ class=Link target=_blank>GitHub Pages</a></span></footer></div></div></body></html>\n",
-      "ip": "185.199.111.153",
-      "timestamp": "2026-11-29T06:01:45.269863603Z",
+      "response": "HTTP/1.1 429 Unknown Error\r\nConnection: close\r\nContent-Length: 1521\r\nAccept-Ranges: bytes\r\nContent-Type: text/html; charset=utf-8\r\nDate: Sun, 06 Dec 2026 06:14:12 GMT\r\nRetry-After: 0\r\nServer: Varnish\r\nVia: 1.1 varnish\r\nX-Cache: MISS\r\nX-Cache-Hits: 0\r\nX-Served-By: cache-bur-kbur8200145-BUR\r\n\r\n<!doctype html><html data-color-mode=auto data-light-theme=light data-dark-theme=dark_dimmed><head><title>Rate limit exceeded</title><link href=https://github.github.com/pages-staticassets/primer-tiny.css rel=stylesheet><style>@media (prefers-color-scheme:dark){.gh{filter:brightness(0) saturate(100%) invert(78%) sepia(12%) saturate(315%) hue-rotate(169deg) brightness(95%) contrast(86%)}}</style><meta name=viewport content=\"width=device-width,initial-scale=1,maximum-scale=1\"></head><body><div><div class=\"color-bg-primary width-full d-flex flex-column flex-items-center p-6 text-center\" style=min-height:100vh><img src=https://github.github.com/pages-staticassets/gh.svg width=48 height=48 class=\"color-icon-primary octicon gh\"><h1 class=\"f2-light mt-4\">Rate limit exceeded</h1><p class=mt-2>Please wait a few minutes before retrying your request.</p><dl class=\"width-full border color-border-muted color-bg-subtle rounded-2 d-flex flex-column flex-items-center p-3 mt-4\" style=max-width:480px><dt class=text-semibold>URL:<dd class=wb-break-all>ecoresponsable.numerique.gouv.fr<dt class=\"text-semibold mt-2\">IP address:<dd class=wb-break-all>4.236.94.119</dl><footer class=\"mt-4 d-flex flex-justify-center flex-items-center flex-wrap text-small color-fg-muted\"><img src=https://github.github.com/pages-staticassets/lock.svg width=16 height=16 class=flex-shrink-0> <span class=ml-2>Protected by&nbsp;<a href=https://pages.github.com/ class=Link target=_blank>GitHub Pages</a></span></footer></div></div></body></html>\n",
+      "ip": "185.199.109.153",
+      "timestamp": "2026-12-06T06:14:12.03545141Z",
       "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr/'",
+      "matcher-status": true
+    },
+    {
+      "template": "http/misconfiguration/fastly-debug-headers.yaml",
+      "template-url": "https://cloud.projectdiscovery.io/public/fastly-debug-headers",
+      "template-id": "fastly-debug-headers",
+      "template-path": "/home/runner/nuclei-templates/http/misconfiguration/fastly-debug-headers.yaml",
+      "info": {
+        "name": "Fastly CDN Debug Headers Exposure",
+        "author": [
+          "pussycat0x"
+        ],
+        "tags": [
+          "fastly",
+          "cdn",
+          "exposure",
+          "misconfig",
+          "vuln"
+        ],
+        "description": "Detected Fastly CDN debug headers being exposed when the Fastly-Debug header was sent in a request.This exposure disclosed sensitive debugging information such as cache paths, TTL values, content digests, surrogate keys, and cache server identities, which could help attackers understand CDN configuration and cache behavior.\n",
+        "reference": [
+          "https://www.fastly.com/documentation/reference/http/http-headers/Fastly-Debug/"
+        ],
+        "severity": "info",
+        "metadata": {
+          "max-request": 1,
+          "shodan-query": "X-Served-By: cache",
+          "verified": true
+        }
+      },
+      "matcher-name": "fastly-debug-path",
+      "type": "http",
+      "host": "ecoresponsable.numerique.gouv.fr",
+      "port": "443",
+      "scheme": "https",
+      "url": "https://ecoresponsable.numerique.gouv.fr",
+      "matched-at": "https://ecoresponsable.numerique.gouv.fr",
+      "request": "GET / HTTP/1.1\r\nHost: ecoresponsable.numerique.gouv.fr\r\nUser-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)\r\nAccept: */*\r\nAccept-Language: en\r\nFastly-Debug: 1\r\nAccept-Encoding: gzip\r\n\r\n",
+      "response": "HTTP/1.1 429 Unknown Error\r\nConnection: close\r\nContent-Length: 1521\r\nAccept-Ranges: bytes\r\nContent-Type: text/html; charset=utf-8\r\nDate: Sun, 06 Dec 2026 06:14:14 GMT\r\nFastly-Debug-Digest: ec46b543a2a6061cf78abad58bf7edf49683b68b11836a397d77f2554c24ac68\r\nFastly-Debug-Path: (D cache-bur-kbur8200078-BUR 1796537654)\r\nFastly-Debug-States: DELIVER\r\nFastly-Debug-Ttl: (M cache-bur-kbur8200078-BUR - - -)\r\nRetry-After: 0\r\nServer: Varnish\r\nVia: 1.1 varnish\r\nX-Cache: MISS\r\nX-Cache-Hits: 0\r\nX-Pages-Rate-Limiting-10s: 2716\r\nX-Pages-Rate-Limiting-60s: 2716\r\nX-Served-By: cache-bur-kbur8200078-BUR\r\n\r\n<!doctype html><html data-color-mode=auto data-light-theme=light data-dark-theme=dark_dimmed><head><title>Rate limit exceeded</title><link href=https://github.github.com/pages-staticassets/primer-tiny.css rel=stylesheet><style>@media (prefers-color-scheme:dark){.gh{filter:brightness(0) saturate(100%) invert(78%) sepia(12%) saturate(315%) hue-rotate(169deg) brightness(95%) contrast(86%)}}</style><meta name=viewport content=\"width=device-width,initial-scale=1,maximum-scale=1\"></head><body><div><div class=\"color-bg-primary width-full d-flex flex-column flex-items-center p-6 text-center\" style=min-height:100vh><img src=https://github.github.com/pages-staticassets/gh.svg width=48 height=48 class=\"color-icon-primary octicon gh\"><h1 class=\"f2-light mt-4\">Rate limit exceeded</h1><p class=mt-2>Please wait a few minutes before retrying your request.</p><dl class=\"width-full border color-border-muted color-bg-subtle rounded-2 d-flex flex-column flex-items-center p-3 mt-4\" style=max-width:480px><dt class=text-semibold>URL:<dd class=wb-break-all>ecoresponsable.numerique.gouv.fr<dt class=\"text-semibold mt-2\">IP address:<dd class=wb-break-all>4.236.94.119</dl><footer class=\"mt-4 d-flex flex-justify-center flex-items-center flex-wrap text-small color-fg-muted\"><img src=https://github.github.com/pages-staticassets/lock.svg width=16 height=16 class=flex-shrink-0> <span class=ml-2>Protected by&nbsp;<a href=https://pages.github.com/ class=Link target=_blank>GitHub Pages</a></span></footer></div></div></body></html>\n",
+      "ip": "185.199.109.153",
+      "timestamp": "2026-12-06T06:14:14.223664988Z",
+      "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'Fastly-Debug: 1' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
+      "matcher-status": true
+    },
+    {
+      "template": "http/misconfiguration/fastly-debug-headers.yaml",
+      "template-url": "https://cloud.projectdiscovery.io/public/fastly-debug-headers",
+      "template-id": "fastly-debug-headers",
+      "template-path": "/home/runner/nuclei-templates/http/misconfiguration/fastly-debug-headers.yaml",
+      "info": {
+        "name": "Fastly CDN Debug Headers Exposure",
+        "author": [
+          "pussycat0x"
+        ],
+        "tags": [
+          "fastly",
+          "cdn",
+          "exposure",
+          "misconfig",
+          "vuln"
+        ],
+        "description": "Detected Fastly CDN debug headers being exposed when the Fastly-Debug header was sent in a request.This exposure disclosed sensitive debugging information such as cache paths, TTL values, content digests, surrogate keys, and cache server identities, which could help attackers understand CDN configuration and cache behavior.\n",
+        "reference": [
+          "https://www.fastly.com/documentation/reference/http/http-headers/Fastly-Debug/"
+        ],
+        "severity": "info",
+        "metadata": {
+          "max-request": 1,
+          "shodan-query": "X-Served-By: cache",
+          "verified": true
+        }
+      },
+      "matcher-name": "fastly-debug-ttl",
+      "type": "http",
+      "host": "ecoresponsable.numerique.gouv.fr",
+      "port": "443",
+      "scheme": "https",
+      "url": "https://ecoresponsable.numerique.gouv.fr",
+      "matched-at": "https://ecoresponsable.numerique.gouv.fr",
+      "request": "GET / HTTP/1.1\r\nHost: ecoresponsable.numerique.gouv.fr\r\nUser-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)\r\nAccept: */*\r\nAccept-Language: en\r\nFastly-Debug: 1\r\nAccept-Encoding: gzip\r\n\r\n",
+      "response": "HTTP/1.1 429 Unknown Error\r\nConnection: close\r\nContent-Length: 1521\r\nAccept-Ranges: bytes\r\nContent-Type: text/html; charset=utf-8\r\nDate: Sun, 06 Dec 2026 06:14:14 GMT\r\nFastly-Debug-Digest: ec46b543a2a6061cf78abad58bf7edf49683b68b11836a397d77f2554c24ac68\r\nFastly-Debug-Path: (D cache-bur-kbur8200078-BUR 1796537654)\r\nFastly-Debug-States: DELIVER\r\nFastly-Debug-Ttl: (M cache-bur-kbur8200078-BUR - - -)\r\nRetry-After: 0\r\nServer: Varnish\r\nVia: 1.1 varnish\r\nX-Cache: MISS\r\nX-Cache-Hits: 0\r\nX-Pages-Rate-Limiting-10s: 2716\r\nX-Pages-Rate-Limiting-60s: 2716\r\nX-Served-By: cache-bur-kbur8200078-BUR\r\n\r\n<!doctype html><html data-color-mode=auto data-light-theme=light data-dark-theme=dark_dimmed><head><title>Rate limit exceeded</title><link href=https://github.github.com/pages-staticassets/primer-tiny.css rel=stylesheet><style>@media (prefers-color-scheme:dark){.gh{filter:brightness(0) saturate(100%) invert(78%) sepia(12%) saturate(315%) hue-rotate(169deg) brightness(95%) contrast(86%)}}</style><meta name=viewport content=\"width=device-width,initial-scale=1,maximum-scale=1\"></head><body><div><div class=\"color-bg-primary width-full d-flex flex-column flex-items-center p-6 text-center\" style=min-height:100vh><img src=https://github.github.com/pages-staticassets/gh.svg width=48 height=48 class=\"color-icon-primary octicon gh\"><h1 class=\"f2-light mt-4\">Rate limit exceeded</h1><p class=mt-2>Please wait a few minutes before retrying your request.</p><dl class=\"width-full border color-border-muted color-bg-subtle rounded-2 d-flex flex-column flex-items-center p-3 mt-4\" style=max-width:480px><dt class=text-semibold>URL:<dd class=wb-break-all>ecoresponsable.numerique.gouv.fr<dt class=\"text-semibold mt-2\">IP address:<dd class=wb-break-all>4.236.94.119</dl><footer class=\"mt-4 d-flex flex-justify-center flex-items-center flex-wrap text-small color-fg-muted\"><img src=https://github.github.com/pages-staticassets/lock.svg width=16 height=16 class=flex-shrink-0> <span class=ml-2>Protected by&nbsp;<a href=https://pages.github.com/ class=Link target=_blank>GitHub Pages</a></span></footer></div></div></body></html>\n",
+      "ip": "185.199.109.153",
+      "timestamp": "2026-12-06T06:14:14.224066945Z",
+      "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'Fastly-Debug: 1' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
+      "matcher-status": true
+    },
+    {
+      "template": "http/misconfiguration/fastly-debug-headers.yaml",
+      "template-url": "https://cloud.projectdiscovery.io/public/fastly-debug-headers",
+      "template-id": "fastly-debug-headers",
+      "template-path": "/home/runner/nuclei-templates/http/misconfiguration/fastly-debug-headers.yaml",
+      "info": {
+        "name": "Fastly CDN Debug Headers Exposure",
+        "author": [
+          "pussycat0x"
+        ],
+        "tags": [
+          "fastly",
+          "cdn",
+          "exposure",
+          "misconfig",
+          "vuln"
+        ],
+        "description": "Detected Fastly CDN debug headers being exposed when the Fastly-Debug header was sent in a request.This exposure disclosed sensitive debugging information such as cache paths, TTL values, content digests, surrogate keys, and cache server identities, which could help attackers understand CDN configuration and cache behavior.\n",
+        "reference": [
+          "https://www.fastly.com/documentation/reference/http/http-headers/Fastly-Debug/"
+        ],
+        "severity": "info",
+        "metadata": {
+          "max-request": 1,
+          "shodan-query": "X-Served-By: cache",
+          "verified": true
+        }
+      },
+      "matcher-name": "fastly-debug-digest",
+      "type": "http",
+      "host": "ecoresponsable.numerique.gouv.fr",
+      "port": "443",
+      "scheme": "https",
+      "url": "https://ecoresponsable.numerique.gouv.fr",
+      "matched-at": "https://ecoresponsable.numerique.gouv.fr",
+      "request": "GET / HTTP/1.1\r\nHost: ecoresponsable.numerique.gouv.fr\r\nUser-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)\r\nAccept: */*\r\nAccept-Language: en\r\nFastly-Debug: 1\r\nAccept-Encoding: gzip\r\n\r\n",
+      "response": "HTTP/1.1 429 Unknown Error\r\nConnection: close\r\nContent-Length: 1521\r\nAccept-Ranges: bytes\r\nContent-Type: text/html; charset=utf-8\r\nDate: Sun, 06 Dec 2026 06:14:14 GMT\r\nFastly-Debug-Digest: ec46b543a2a6061cf78abad58bf7edf49683b68b11836a397d77f2554c24ac68\r\nFastly-Debug-Path: (D cache-bur-kbur8200078-BUR 1796537654)\r\nFastly-Debug-States: DELIVER\r\nFastly-Debug-Ttl: (M cache-bur-kbur8200078-BUR - - -)\r\nRetry-After: 0\r\nServer: Varnish\r\nVia: 1.1 varnish\r\nX-Cache: MISS\r\nX-Cache-Hits: 0\r\nX-Pages-Rate-Limiting-10s: 2716\r\nX-Pages-Rate-Limiting-60s: 2716\r\nX-Served-By: cache-bur-kbur8200078-BUR\r\n\r\n<!doctype html><html data-color-mode=auto data-light-theme=light data-dark-theme=dark_dimmed><head><title>Rate limit exceeded</title><link href=https://github.github.com/pages-staticassets/primer-tiny.css rel=stylesheet><style>@media (prefers-color-scheme:dark){.gh{filter:brightness(0) saturate(100%) invert(78%) sepia(12%) saturate(315%) hue-rotate(169deg) brightness(95%) contrast(86%)}}</style><meta name=viewport content=\"width=device-width,initial-scale=1,maximum-scale=1\"></head><body><div><div class=\"color-bg-primary width-full d-flex flex-column flex-items-center p-6 text-center\" style=min-height:100vh><img src=https://github.github.com/pages-staticassets/gh.svg width=48 height=48 class=\"color-icon-primary octicon gh\"><h1 class=\"f2-light mt-4\">Rate limit exceeded</h1><p class=mt-2>Please wait a few minutes before retrying your request.</p><dl class=\"width-full border color-border-muted color-bg-subtle rounded-2 d-flex flex-column flex-items-center p-3 mt-4\" style=max-width:480px><dt class=text-semibold>URL:<dd class=wb-break-all>ecoresponsable.numerique.gouv.fr<dt class=\"text-semibold mt-2\">IP address:<dd class=wb-break-all>4.236.94.119</dl><footer class=\"mt-4 d-flex flex-justify-center flex-items-center flex-wrap text-small color-fg-muted\"><img src=https://github.github.com/pages-staticassets/lock.svg width=16 height=16 class=flex-shrink-0> <span class=ml-2>Protected by&nbsp;<a href=https://pages.github.com/ class=Link target=_blank>GitHub Pages</a></span></footer></div></div></body></html>\n",
+      "ip": "185.199.109.153",
+      "timestamp": "2026-12-06T06:14:14.224487169Z",
+      "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'Fastly-Debug: 1' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
       "matcher-status": true
     },
     {
@@ -337,321 +337,9 @@
       "url": "https://ecoresponsable.numerique.gouv.fr",
       "matched-at": "https://ecoresponsable.numerique.gouv.fr",
       "request": "GET / HTTP/1.1\r\nHost: ecoresponsable.numerique.gouv.fr\r\nUser-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)\r\nAccept: */*\r\nAccept-Language: en\r\nAccept-Encoding: gzip\r\n\r\n",
-      "response": "HTTP/1.1 429 Unknown Error\r\nConnection: close\r\nContent-Length: 1524\r\nAccept-Ranges: bytes\r\nContent-Type: text/html; charset=utf-8\r\nDate: Sun, 29 Nov 2026 06:01:54 GMT\r\nRetry-After: 0\r\nServer: Varnish\r\nVia: 1.1 varnish\r\nX-Cache: MISS\r\nX-Cache-Hits: 0\r\nX-Served-By: cache-chi-kmdw8640021-CHI\r\n\r\n<!doctype html><html data-color-mode=auto data-light-theme=light data-dark-theme=dark_dimmed><head><title>Rate limit exceeded</title><link href=https://github.github.com/pages-staticassets/primer-tiny.css rel=stylesheet><style>@media (prefers-color-scheme:dark){.gh{filter:brightness(0) saturate(100%) invert(78%) sepia(12%) saturate(315%) hue-rotate(169deg) brightness(95%) contrast(86%)}}</style><meta name=viewport content=\"width=device-width,initial-scale=1,maximum-scale=1\"></head><body><div><div class=\"color-bg-primary width-full d-flex flex-column flex-items-center p-6 text-center\" style=min-height:100vh><img src=https://github.github.com/pages-staticassets/gh.svg width=48 height=48 class=\"color-icon-primary octicon gh\"><h1 class=\"f2-light mt-4\">Rate limit exceeded</h1><p class=mt-2>Please wait a few minutes before retrying your request.</p><dl class=\"width-full border color-border-muted color-bg-subtle rounded-2 d-flex flex-column flex-items-center p-3 mt-4\" style=max-width:480px><dt class=text-semibold>URL:<dd class=wb-break-all>ecoresponsable.numerique.gouv.fr<dt class=\"text-semibold mt-2\">IP address:<dd class=wb-break-all>135.232.177.178</dl><footer class=\"mt-4 d-flex flex-justify-center flex-items-center flex-wrap text-small color-fg-muted\"><img src=https://github.github.com/pages-staticassets/lock.svg width=16 height=16 class=flex-shrink-0> <span class=ml-2>Protected by&nbsp;<a href=https://pages.github.com/ class=Link target=_blank>GitHub Pages</a></span></footer></div></div></body></html>\n",
-      "ip": "185.199.111.153",
-      "timestamp": "2026-11-29T06:01:54.257305833Z",
-      "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
-      "matcher-status": true
-    },
-    {
-      "template": "http/misconfiguration/http-missing-security-headers.yaml",
-      "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
-      "template-id": "http-missing-security-headers",
-      "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
-      "info": {
-        "name": "HTTP Missing Security Headers",
-        "author": [
-          "socketz",
-          "geeknik",
-          "g4l1t0",
-          "convisoappsec",
-          "kurohost",
-          "dawid-czarnecki",
-          "forgedhallpass",
-          "jub0bs",
-          "userdehghani",
-          "celbahraoui",
-          "safejulian"
-        ],
-        "tags": [
-          "misconfig",
-          "headers",
-          "generic",
-          "vuln"
-        ],
-        "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
-        "severity": "info",
-        "metadata": {
-          "max-request": 1
-        },
-        "classification": {
-          "cve-id": null,
-          "cwe-id": [
-            "cwe-693"
-          ]
-        }
-      },
-      "matcher-name": "x-permitted-cross-domain-policies",
-      "type": "http",
-      "host": "ecoresponsable.numerique.gouv.fr",
-      "port": "443",
-      "scheme": "https",
-      "url": "https://ecoresponsable.numerique.gouv.fr",
-      "matched-at": "https://ecoresponsable.numerique.gouv.fr",
-      "request": "GET / HTTP/1.1\r\nHost: ecoresponsable.numerique.gouv.fr\r\nUser-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)\r\nAccept: */*\r\nAccept-Language: en\r\nAccept-Encoding: gzip\r\n\r\n",
-      "response": "HTTP/1.1 429 Unknown Error\r\nConnection: close\r\nContent-Length: 1524\r\nAccept-Ranges: bytes\r\nContent-Type: text/html; charset=utf-8\r\nDate: Sun, 29 Nov 2026 06:01:54 GMT\r\nRetry-After: 0\r\nServer: Varnish\r\nVia: 1.1 varnish\r\nX-Cache: MISS\r\nX-Cache-Hits: 0\r\nX-Served-By: cache-chi-kmdw8640021-CHI\r\n\r\n<!doctype html><html data-color-mode=auto data-light-theme=light data-dark-theme=dark_dimmed><head><title>Rate limit exceeded</title><link href=https://github.github.com/pages-staticassets/primer-tiny.css rel=stylesheet><style>@media (prefers-color-scheme:dark){.gh{filter:brightness(0) saturate(100%) invert(78%) sepia(12%) saturate(315%) hue-rotate(169deg) brightness(95%) contrast(86%)}}</style><meta name=viewport content=\"width=device-width,initial-scale=1,maximum-scale=1\"></head><body><div><div class=\"color-bg-primary width-full d-flex flex-column flex-items-center p-6 text-center\" style=min-height:100vh><img src=https://github.github.com/pages-staticassets/gh.svg width=48 height=48 class=\"color-icon-primary octicon gh\"><h1 class=\"f2-light mt-4\">Rate limit exceeded</h1><p class=mt-2>Please wait a few minutes before retrying your request.</p><dl class=\"width-full border color-border-muted color-bg-subtle rounded-2 d-flex flex-column flex-items-center p-3 mt-4\" style=max-width:480px><dt class=text-semibold>URL:<dd class=wb-break-all>ecoresponsable.numerique.gouv.fr<dt class=\"text-semibold mt-2\">IP address:<dd class=wb-break-all>135.232.177.178</dl><footer class=\"mt-4 d-flex flex-justify-center flex-items-center flex-wrap text-small color-fg-muted\"><img src=https://github.github.com/pages-staticassets/lock.svg width=16 height=16 class=flex-shrink-0> <span class=ml-2>Protected by&nbsp;<a href=https://pages.github.com/ class=Link target=_blank>GitHub Pages</a></span></footer></div></div></body></html>\n",
-      "ip": "185.199.111.153",
-      "timestamp": "2026-11-29T06:01:54.258056954Z",
-      "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
-      "matcher-status": true
-    },
-    {
-      "template": "http/misconfiguration/http-missing-security-headers.yaml",
-      "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
-      "template-id": "http-missing-security-headers",
-      "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
-      "info": {
-        "name": "HTTP Missing Security Headers",
-        "author": [
-          "socketz",
-          "geeknik",
-          "g4l1t0",
-          "convisoappsec",
-          "kurohost",
-          "dawid-czarnecki",
-          "forgedhallpass",
-          "jub0bs",
-          "userdehghani",
-          "celbahraoui",
-          "safejulian"
-        ],
-        "tags": [
-          "misconfig",
-          "headers",
-          "generic",
-          "vuln"
-        ],
-        "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
-        "severity": "info",
-        "metadata": {
-          "max-request": 1
-        },
-        "classification": {
-          "cve-id": null,
-          "cwe-id": [
-            "cwe-693"
-          ]
-        }
-      },
-      "matcher-name": "referrer-policy",
-      "type": "http",
-      "host": "ecoresponsable.numerique.gouv.fr",
-      "port": "443",
-      "scheme": "https",
-      "url": "https://ecoresponsable.numerique.gouv.fr",
-      "matched-at": "https://ecoresponsable.numerique.gouv.fr",
-      "request": "GET / HTTP/1.1\r\nHost: ecoresponsable.numerique.gouv.fr\r\nUser-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)\r\nAccept: */*\r\nAccept-Language: en\r\nAccept-Encoding: gzip\r\n\r\n",
-      "response": "HTTP/1.1 429 Unknown Error\r\nConnection: close\r\nContent-Length: 1524\r\nAccept-Ranges: bytes\r\nContent-Type: text/html; charset=utf-8\r\nDate: Sun, 29 Nov 2026 06:01:54 GMT\r\nRetry-After: 0\r\nServer: Varnish\r\nVia: 1.1 varnish\r\nX-Cache: MISS\r\nX-Cache-Hits: 0\r\nX-Served-By: cache-chi-kmdw8640021-CHI\r\n\r\n<!doctype html><html data-color-mode=auto data-light-theme=light data-dark-theme=dark_dimmed><head><title>Rate limit exceeded</title><link href=https://github.github.com/pages-staticassets/primer-tiny.css rel=stylesheet><style>@media (prefers-color-scheme:dark){.gh{filter:brightness(0) saturate(100%) invert(78%) sepia(12%) saturate(315%) hue-rotate(169deg) brightness(95%) contrast(86%)}}</style><meta name=viewport content=\"width=device-width,initial-scale=1,maximum-scale=1\"></head><body><div><div class=\"color-bg-primary width-full d-flex flex-column flex-items-center p-6 text-center\" style=min-height:100vh><img src=https://github.github.com/pages-staticassets/gh.svg width=48 height=48 class=\"color-icon-primary octicon gh\"><h1 class=\"f2-light mt-4\">Rate limit exceeded</h1><p class=mt-2>Please wait a few minutes before retrying your request.</p><dl class=\"width-full border color-border-muted color-bg-subtle rounded-2 d-flex flex-column flex-items-center p-3 mt-4\" style=max-width:480px><dt class=text-semibold>URL:<dd class=wb-break-all>ecoresponsable.numerique.gouv.fr<dt class=\"text-semibold mt-2\">IP address:<dd class=wb-break-all>135.232.177.178</dl><footer class=\"mt-4 d-flex flex-justify-center flex-items-center flex-wrap text-small color-fg-muted\"><img src=https://github.github.com/pages-staticassets/lock.svg width=16 height=16 class=flex-shrink-0> <span class=ml-2>Protected by&nbsp;<a href=https://pages.github.com/ class=Link target=_blank>GitHub Pages</a></span></footer></div></div></body></html>\n",
-      "ip": "185.199.111.153",
-      "timestamp": "2026-11-29T06:01:54.258734568Z",
-      "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
-      "matcher-status": true
-    },
-    {
-      "template": "http/misconfiguration/http-missing-security-headers.yaml",
-      "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
-      "template-id": "http-missing-security-headers",
-      "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
-      "info": {
-        "name": "HTTP Missing Security Headers",
-        "author": [
-          "socketz",
-          "geeknik",
-          "g4l1t0",
-          "convisoappsec",
-          "kurohost",
-          "dawid-czarnecki",
-          "forgedhallpass",
-          "jub0bs",
-          "userdehghani",
-          "celbahraoui",
-          "safejulian"
-        ],
-        "tags": [
-          "misconfig",
-          "headers",
-          "generic",
-          "vuln"
-        ],
-        "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
-        "severity": "info",
-        "metadata": {
-          "max-request": 1
-        },
-        "classification": {
-          "cve-id": null,
-          "cwe-id": [
-            "cwe-693"
-          ]
-        }
-      },
-      "matcher-name": "cross-origin-embedder-policy",
-      "type": "http",
-      "host": "ecoresponsable.numerique.gouv.fr",
-      "port": "443",
-      "scheme": "https",
-      "url": "https://ecoresponsable.numerique.gouv.fr",
-      "matched-at": "https://ecoresponsable.numerique.gouv.fr",
-      "request": "GET / HTTP/1.1\r\nHost: ecoresponsable.numerique.gouv.fr\r\nUser-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)\r\nAccept: */*\r\nAccept-Language: en\r\nAccept-Encoding: gzip\r\n\r\n",
-      "response": "HTTP/1.1 429 Unknown Error\r\nConnection: close\r\nContent-Length: 1524\r\nAccept-Ranges: bytes\r\nContent-Type: text/html; charset=utf-8\r\nDate: Sun, 29 Nov 2026 06:01:54 GMT\r\nRetry-After: 0\r\nServer: Varnish\r\nVia: 1.1 varnish\r\nX-Cache: MISS\r\nX-Cache-Hits: 0\r\nX-Served-By: cache-chi-kmdw8640021-CHI\r\n\r\n<!doctype html><html data-color-mode=auto data-light-theme=light data-dark-theme=dark_dimmed><head><title>Rate limit exceeded</title><link href=https://github.github.com/pages-staticassets/primer-tiny.css rel=stylesheet><style>@media (prefers-color-scheme:dark){.gh{filter:brightness(0) saturate(100%) invert(78%) sepia(12%) saturate(315%) hue-rotate(169deg) brightness(95%) contrast(86%)}}</style><meta name=viewport content=\"width=device-width,initial-scale=1,maximum-scale=1\"></head><body><div><div class=\"color-bg-primary width-full d-flex flex-column flex-items-center p-6 text-center\" style=min-height:100vh><img src=https://github.github.com/pages-staticassets/gh.svg width=48 height=48 class=\"color-icon-primary octicon gh\"><h1 class=\"f2-light mt-4\">Rate limit exceeded</h1><p class=mt-2>Please wait a few minutes before retrying your request.</p><dl class=\"width-full border color-border-muted color-bg-subtle rounded-2 d-flex flex-column flex-items-center p-3 mt-4\" style=max-width:480px><dt class=text-semibold>URL:<dd class=wb-break-all>ecoresponsable.numerique.gouv.fr<dt class=\"text-semibold mt-2\">IP address:<dd class=wb-break-all>135.232.177.178</dl><footer class=\"mt-4 d-flex flex-justify-center flex-items-center flex-wrap text-small color-fg-muted\"><img src=https://github.github.com/pages-staticassets/lock.svg width=16 height=16 class=flex-shrink-0> <span class=ml-2>Protected by&nbsp;<a href=https://pages.github.com/ class=Link target=_blank>GitHub Pages</a></span></footer></div></div></body></html>\n",
-      "ip": "185.199.111.153",
-      "timestamp": "2026-11-29T06:01:54.259475995Z",
-      "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
-      "matcher-status": true
-    },
-    {
-      "template": "http/misconfiguration/http-missing-security-headers.yaml",
-      "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
-      "template-id": "http-missing-security-headers",
-      "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
-      "info": {
-        "name": "HTTP Missing Security Headers",
-        "author": [
-          "socketz",
-          "geeknik",
-          "g4l1t0",
-          "convisoappsec",
-          "kurohost",
-          "dawid-czarnecki",
-          "forgedhallpass",
-          "jub0bs",
-          "userdehghani",
-          "celbahraoui",
-          "safejulian"
-        ],
-        "tags": [
-          "misconfig",
-          "headers",
-          "generic",
-          "vuln"
-        ],
-        "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
-        "severity": "info",
-        "metadata": {
-          "max-request": 1
-        },
-        "classification": {
-          "cve-id": null,
-          "cwe-id": [
-            "cwe-693"
-          ]
-        }
-      },
-      "matcher-name": "cross-origin-resource-policy",
-      "type": "http",
-      "host": "ecoresponsable.numerique.gouv.fr",
-      "port": "443",
-      "scheme": "https",
-      "url": "https://ecoresponsable.numerique.gouv.fr",
-      "matched-at": "https://ecoresponsable.numerique.gouv.fr",
-      "request": "GET / HTTP/1.1\r\nHost: ecoresponsable.numerique.gouv.fr\r\nUser-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)\r\nAccept: */*\r\nAccept-Language: en\r\nAccept-Encoding: gzip\r\n\r\n",
-      "response": "HTTP/1.1 429 Unknown Error\r\nConnection: close\r\nContent-Length: 1524\r\nAccept-Ranges: bytes\r\nContent-Type: text/html; charset=utf-8\r\nDate: Sun, 29 Nov 2026 06:01:54 GMT\r\nRetry-After: 0\r\nServer: Varnish\r\nVia: 1.1 varnish\r\nX-Cache: MISS\r\nX-Cache-Hits: 0\r\nX-Served-By: cache-chi-kmdw8640021-CHI\r\n\r\n<!doctype html><html data-color-mode=auto data-light-theme=light data-dark-theme=dark_dimmed><head><title>Rate limit exceeded</title><link href=https://github.github.com/pages-staticassets/primer-tiny.css rel=stylesheet><style>@media (prefers-color-scheme:dark){.gh{filter:brightness(0) saturate(100%) invert(78%) sepia(12%) saturate(315%) hue-rotate(169deg) brightness(95%) contrast(86%)}}</style><meta name=viewport content=\"width=device-width,initial-scale=1,maximum-scale=1\"></head><body><div><div class=\"color-bg-primary width-full d-flex flex-column flex-items-center p-6 text-center\" style=min-height:100vh><img src=https://github.github.com/pages-staticassets/gh.svg width=48 height=48 class=\"color-icon-primary octicon gh\"><h1 class=\"f2-light mt-4\">Rate limit exceeded</h1><p class=mt-2>Please wait a few minutes before retrying your request.</p><dl class=\"width-full border color-border-muted color-bg-subtle rounded-2 d-flex flex-column flex-items-center p-3 mt-4\" style=max-width:480px><dt class=text-semibold>URL:<dd class=wb-break-all>ecoresponsable.numerique.gouv.fr<dt class=\"text-semibold mt-2\">IP address:<dd class=wb-break-all>135.232.177.178</dl><footer class=\"mt-4 d-flex flex-justify-center flex-items-center flex-wrap text-small color-fg-muted\"><img src=https://github.github.com/pages-staticassets/lock.svg width=16 height=16 class=flex-shrink-0> <span class=ml-2>Protected by&nbsp;<a href=https://pages.github.com/ class=Link target=_blank>GitHub Pages</a></span></footer></div></div></body></html>\n",
-      "ip": "185.199.111.153",
-      "timestamp": "2026-11-29T06:01:54.260246336Z",
-      "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
-      "matcher-status": true
-    },
-    {
-      "template": "http/misconfiguration/http-missing-security-headers.yaml",
-      "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
-      "template-id": "http-missing-security-headers",
-      "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
-      "info": {
-        "name": "HTTP Missing Security Headers",
-        "author": [
-          "socketz",
-          "geeknik",
-          "g4l1t0",
-          "convisoappsec",
-          "kurohost",
-          "dawid-czarnecki",
-          "forgedhallpass",
-          "jub0bs",
-          "userdehghani",
-          "celbahraoui",
-          "safejulian"
-        ],
-        "tags": [
-          "misconfig",
-          "headers",
-          "generic",
-          "vuln"
-        ],
-        "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
-        "severity": "info",
-        "metadata": {
-          "max-request": 1
-        },
-        "classification": {
-          "cve-id": null,
-          "cwe-id": [
-            "cwe-693"
-          ]
-        }
-      },
-      "matcher-name": "content-security-policy",
-      "type": "http",
-      "host": "ecoresponsable.numerique.gouv.fr",
-      "port": "443",
-      "scheme": "https",
-      "url": "https://ecoresponsable.numerique.gouv.fr",
-      "matched-at": "https://ecoresponsable.numerique.gouv.fr",
-      "request": "GET / HTTP/1.1\r\nHost: ecoresponsable.numerique.gouv.fr\r\nUser-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)\r\nAccept: */*\r\nAccept-Language: en\r\nAccept-Encoding: gzip\r\n\r\n",
-      "response": "HTTP/1.1 429 Unknown Error\r\nConnection: close\r\nContent-Length: 1524\r\nAccept-Ranges: bytes\r\nContent-Type: text/html; charset=utf-8\r\nDate: Sun, 29 Nov 2026 06:01:54 GMT\r\nRetry-After: 0\r\nServer: Varnish\r\nVia: 1.1 varnish\r\nX-Cache: MISS\r\nX-Cache-Hits: 0\r\nX-Served-By: cache-chi-kmdw8640021-CHI\r\n\r\n<!doctype html><html data-color-mode=auto data-light-theme=light data-dark-theme=dark_dimmed><head><title>Rate limit exceeded</title><link href=https://github.github.com/pages-staticassets/primer-tiny.css rel=stylesheet><style>@media (prefers-color-scheme:dark){.gh{filter:brightness(0) saturate(100%) invert(78%) sepia(12%) saturate(315%) hue-rotate(169deg) brightness(95%) contrast(86%)}}</style><meta name=viewport content=\"width=device-width,initial-scale=1,maximum-scale=1\"></head><body><div><div class=\"color-bg-primary width-full d-flex flex-column flex-items-center p-6 text-center\" style=min-height:100vh><img src=https://github.github.com/pages-staticassets/gh.svg width=48 height=48 class=\"color-icon-primary octicon gh\"><h1 class=\"f2-light mt-4\">Rate limit exceeded</h1><p class=mt-2>Please wait a few minutes before retrying your request.</p><dl class=\"width-full border color-border-muted color-bg-subtle rounded-2 d-flex flex-column flex-items-center p-3 mt-4\" style=max-width:480px><dt class=text-semibold>URL:<dd class=wb-break-all>ecoresponsable.numerique.gouv.fr<dt class=\"text-semibold mt-2\">IP address:<dd class=wb-break-all>135.232.177.178</dl><footer class=\"mt-4 d-flex flex-justify-center flex-items-center flex-wrap text-small color-fg-muted\"><img src=https://github.github.com/pages-staticassets/lock.svg width=16 height=16 class=flex-shrink-0> <span class=ml-2>Protected by&nbsp;<a href=https://pages.github.com/ class=Link target=_blank>GitHub Pages</a></span></footer></div></div></body></html>\n",
-      "ip": "185.199.111.153",
-      "timestamp": "2026-11-29T06:01:54.260939251Z",
-      "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
-      "matcher-status": true
-    },
-    {
-      "template": "http/misconfiguration/http-missing-security-headers.yaml",
-      "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
-      "template-id": "http-missing-security-headers",
-      "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
-      "info": {
-        "name": "HTTP Missing Security Headers",
-        "author": [
-          "socketz",
-          "geeknik",
-          "g4l1t0",
-          "convisoappsec",
-          "kurohost",
-          "dawid-czarnecki",
-          "forgedhallpass",
-          "jub0bs",
-          "userdehghani",
-          "celbahraoui",
-          "safejulian"
-        ],
-        "tags": [
-          "misconfig",
-          "headers",
-          "generic",
-          "vuln"
-        ],
-        "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
-        "severity": "info",
-        "metadata": {
-          "max-request": 1
-        },
-        "classification": {
-          "cve-id": null,
-          "cwe-id": [
-            "cwe-693"
-          ]
-        }
-      },
-      "matcher-name": "permissions-policy",
-      "type": "http",
-      "host": "ecoresponsable.numerique.gouv.fr",
-      "port": "443",
-      "scheme": "https",
-      "url": "https://ecoresponsable.numerique.gouv.fr",
-      "matched-at": "https://ecoresponsable.numerique.gouv.fr",
-      "request": "GET / HTTP/1.1\r\nHost: ecoresponsable.numerique.gouv.fr\r\nUser-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)\r\nAccept: */*\r\nAccept-Language: en\r\nAccept-Encoding: gzip\r\n\r\n",
-      "response": "HTTP/1.1 429 Unknown Error\r\nConnection: close\r\nContent-Length: 1524\r\nAccept-Ranges: bytes\r\nContent-Type: text/html; charset=utf-8\r\nDate: Sun, 29 Nov 2026 06:01:54 GMT\r\nRetry-After: 0\r\nServer: Varnish\r\nVia: 1.1 varnish\r\nX-Cache: MISS\r\nX-Cache-Hits: 0\r\nX-Served-By: cache-chi-kmdw8640021-CHI\r\n\r\n<!doctype html><html data-color-mode=auto data-light-theme=light data-dark-theme=dark_dimmed><head><title>Rate limit exceeded</title><link href=https://github.github.com/pages-staticassets/primer-tiny.css rel=stylesheet><style>@media (prefers-color-scheme:dark){.gh{filter:brightness(0) saturate(100%) invert(78%) sepia(12%) saturate(315%) hue-rotate(169deg) brightness(95%) contrast(86%)}}</style><meta name=viewport content=\"width=device-width,initial-scale=1,maximum-scale=1\"></head><body><div><div class=\"color-bg-primary width-full d-flex flex-column flex-items-center p-6 text-center\" style=min-height:100vh><img src=https://github.github.com/pages-staticassets/gh.svg width=48 height=48 class=\"color-icon-primary octicon gh\"><h1 class=\"f2-light mt-4\">Rate limit exceeded</h1><p class=mt-2>Please wait a few minutes before retrying your request.</p><dl class=\"width-full border color-border-muted color-bg-subtle rounded-2 d-flex flex-column flex-items-center p-3 mt-4\" style=max-width:480px><dt class=text-semibold>URL:<dd class=wb-break-all>ecoresponsable.numerique.gouv.fr<dt class=\"text-semibold mt-2\">IP address:<dd class=wb-break-all>135.232.177.178</dl><footer class=\"mt-4 d-flex flex-justify-center flex-items-center flex-wrap text-small color-fg-muted\"><img src=https://github.github.com/pages-staticassets/lock.svg width=16 height=16 class=flex-shrink-0> <span class=ml-2>Protected by&nbsp;<a href=https://pages.github.com/ class=Link target=_blank>GitHub Pages</a></span></footer></div></div></body></html>\n",
-      "ip": "185.199.111.153",
-      "timestamp": "2026-11-29T06:01:54.261673078Z",
+      "response": "HTTP/1.1 429 Unknown Error\r\nConnection: close\r\nContent-Length: 1521\r\nAccept-Ranges: bytes\r\nContent-Type: text/html; charset=utf-8\r\nDate: Sun, 06 Dec 2026 06:14:26 GMT\r\nRetry-After: 0\r\nServer: Varnish\r\nVia: 1.1 varnish\r\nX-Cache: MISS\r\nX-Cache-Hits: 0\r\nX-Served-By: cache-bur-kbur8200027-BUR\r\n\r\n<!doctype html><html data-color-mode=auto data-light-theme=light data-dark-theme=dark_dimmed><head><title>Rate limit exceeded</title><link href=https://github.github.com/pages-staticassets/primer-tiny.css rel=stylesheet><style>@media (prefers-color-scheme:dark){.gh{filter:brightness(0) saturate(100%) invert(78%) sepia(12%) saturate(315%) hue-rotate(169deg) brightness(95%) contrast(86%)}}</style><meta name=viewport content=\"width=device-width,initial-scale=1,maximum-scale=1\"></head><body><div><div class=\"color-bg-primary width-full d-flex flex-column flex-items-center p-6 text-center\" style=min-height:100vh><img src=https://github.github.com/pages-staticassets/gh.svg width=48 height=48 class=\"color-icon-primary octicon gh\"><h1 class=\"f2-light mt-4\">Rate limit exceeded</h1><p class=mt-2>Please wait a few minutes before retrying your request.</p><dl class=\"width-full border color-border-muted color-bg-subtle rounded-2 d-flex flex-column flex-items-center p-3 mt-4\" style=max-width:480px><dt class=text-semibold>URL:<dd class=wb-break-all>ecoresponsable.numerique.gouv.fr<dt class=\"text-semibold mt-2\">IP address:<dd class=wb-break-all>4.236.94.119</dl><footer class=\"mt-4 d-flex flex-justify-center flex-items-center flex-wrap text-small color-fg-muted\"><img src=https://github.github.com/pages-staticassets/lock.svg width=16 height=16 class=flex-shrink-0> <span class=ml-2>Protected by&nbsp;<a href=https://pages.github.com/ class=Link target=_blank>GitHub Pages</a></span></footer></div></div></body></html>\n",
+      "ip": "185.199.109.153",
+      "timestamp": "2026-12-06T06:14:26.149596816Z",
       "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
       "matcher-status": true
     },
@@ -701,9 +389,9 @@
       "url": "https://ecoresponsable.numerique.gouv.fr",
       "matched-at": "https://ecoresponsable.numerique.gouv.fr",
       "request": "GET / HTTP/1.1\r\nHost: ecoresponsable.numerique.gouv.fr\r\nUser-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)\r\nAccept: */*\r\nAccept-Language: en\r\nAccept-Encoding: gzip\r\n\r\n",
-      "response": "HTTP/1.1 429 Unknown Error\r\nConnection: close\r\nContent-Length: 1524\r\nAccept-Ranges: bytes\r\nContent-Type: text/html; charset=utf-8\r\nDate: Sun, 29 Nov 2026 06:01:54 GMT\r\nRetry-After: 0\r\nServer: Varnish\r\nVia: 1.1 varnish\r\nX-Cache: MISS\r\nX-Cache-Hits: 0\r\nX-Served-By: cache-chi-kmdw8640021-CHI\r\n\r\n<!doctype html><html data-color-mode=auto data-light-theme=light data-dark-theme=dark_dimmed><head><title>Rate limit exceeded</title><link href=https://github.github.com/pages-staticassets/primer-tiny.css rel=stylesheet><style>@media (prefers-color-scheme:dark){.gh{filter:brightness(0) saturate(100%) invert(78%) sepia(12%) saturate(315%) hue-rotate(169deg) brightness(95%) contrast(86%)}}</style><meta name=viewport content=\"width=device-width,initial-scale=1,maximum-scale=1\"></head><body><div><div class=\"color-bg-primary width-full d-flex flex-column flex-items-center p-6 text-center\" style=min-height:100vh><img src=https://github.github.com/pages-staticassets/gh.svg width=48 height=48 class=\"color-icon-primary octicon gh\"><h1 class=\"f2-light mt-4\">Rate limit exceeded</h1><p class=mt-2>Please wait a few minutes before retrying your request.</p><dl class=\"width-full border color-border-muted color-bg-subtle rounded-2 d-flex flex-column flex-items-center p-3 mt-4\" style=max-width:480px><dt class=text-semibold>URL:<dd class=wb-break-all>ecoresponsable.numerique.gouv.fr<dt class=\"text-semibold mt-2\">IP address:<dd class=wb-break-all>135.232.177.178</dl><footer class=\"mt-4 d-flex flex-justify-center flex-items-center flex-wrap text-small color-fg-muted\"><img src=https://github.github.com/pages-staticassets/lock.svg width=16 height=16 class=flex-shrink-0> <span class=ml-2>Protected by&nbsp;<a href=https://pages.github.com/ class=Link target=_blank>GitHub Pages</a></span></footer></div></div></body></html>\n",
-      "ip": "185.199.111.153",
-      "timestamp": "2026-11-29T06:01:54.262469136Z",
+      "response": "HTTP/1.1 429 Unknown Error\r\nConnection: close\r\nContent-Length: 1521\r\nAccept-Ranges: bytes\r\nContent-Type: text/html; charset=utf-8\r\nDate: Sun, 06 Dec 2026 06:14:26 GMT\r\nRetry-After: 0\r\nServer: Varnish\r\nVia: 1.1 varnish\r\nX-Cache: MISS\r\nX-Cache-Hits: 0\r\nX-Served-By: cache-bur-kbur8200027-BUR\r\n\r\n<!doctype html><html data-color-mode=auto data-light-theme=light data-dark-theme=dark_dimmed><head><title>Rate limit exceeded</title><link href=https://github.github.com/pages-staticassets/primer-tiny.css rel=stylesheet><style>@media (prefers-color-scheme:dark){.gh{filter:brightness(0) saturate(100%) invert(78%) sepia(12%) saturate(315%) hue-rotate(169deg) brightness(95%) contrast(86%)}}</style><meta name=viewport content=\"width=device-width,initial-scale=1,maximum-scale=1\"></head><body><div><div class=\"color-bg-primary width-full d-flex flex-column flex-items-center p-6 text-center\" style=min-height:100vh><img src=https://github.github.com/pages-staticassets/gh.svg width=48 height=48 class=\"color-icon-primary octicon gh\"><h1 class=\"f2-light mt-4\">Rate limit exceeded</h1><p class=mt-2>Please wait a few minutes before retrying your request.</p><dl class=\"width-full border color-border-muted color-bg-subtle rounded-2 d-flex flex-column flex-items-center p-3 mt-4\" style=max-width:480px><dt class=text-semibold>URL:<dd class=wb-break-all>ecoresponsable.numerique.gouv.fr<dt class=\"text-semibold mt-2\">IP address:<dd class=wb-break-all>4.236.94.119</dl><footer class=\"mt-4 d-flex flex-justify-center flex-items-center flex-wrap text-small color-fg-muted\"><img src=https://github.github.com/pages-staticassets/lock.svg width=16 height=16 class=flex-shrink-0> <span class=ml-2>Protected by&nbsp;<a href=https://pages.github.com/ class=Link target=_blank>GitHub Pages</a></span></footer></div></div></body></html>\n",
+      "ip": "185.199.109.153",
+      "timestamp": "2026-12-06T06:14:26.149829047Z",
       "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
       "matcher-status": true
     },
@@ -745,7 +433,7 @@
           ]
         }
       },
-      "matcher-name": "x-content-type-options",
+      "matcher-name": "x-permitted-cross-domain-policies",
       "type": "http",
       "host": "ecoresponsable.numerique.gouv.fr",
       "port": "443",
@@ -753,9 +441,9 @@
       "url": "https://ecoresponsable.numerique.gouv.fr",
       "matched-at": "https://ecoresponsable.numerique.gouv.fr",
       "request": "GET / HTTP/1.1\r\nHost: ecoresponsable.numerique.gouv.fr\r\nUser-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)\r\nAccept: */*\r\nAccept-Language: en\r\nAccept-Encoding: gzip\r\n\r\n",
-      "response": "HTTP/1.1 429 Unknown Error\r\nConnection: close\r\nContent-Length: 1524\r\nAccept-Ranges: bytes\r\nContent-Type: text/html; charset=utf-8\r\nDate: Sun, 29 Nov 2026 06:01:54 GMT\r\nRetry-After: 0\r\nServer: Varnish\r\nVia: 1.1 varnish\r\nX-Cache: MISS\r\nX-Cache-Hits: 0\r\nX-Served-By: cache-chi-kmdw8640021-CHI\r\n\r\n<!doctype html><html data-color-mode=auto data-light-theme=light data-dark-theme=dark_dimmed><head><title>Rate limit exceeded</title><link href=https://github.github.com/pages-staticassets/primer-tiny.css rel=stylesheet><style>@media (prefers-color-scheme:dark){.gh{filter:brightness(0) saturate(100%) invert(78%) sepia(12%) saturate(315%) hue-rotate(169deg) brightness(95%) contrast(86%)}}</style><meta name=viewport content=\"width=device-width,initial-scale=1,maximum-scale=1\"></head><body><div><div class=\"color-bg-primary width-full d-flex flex-column flex-items-center p-6 text-center\" style=min-height:100vh><img src=https://github.github.com/pages-staticassets/gh.svg width=48 height=48 class=\"color-icon-primary octicon gh\"><h1 class=\"f2-light mt-4\">Rate limit exceeded</h1><p class=mt-2>Please wait a few minutes before retrying your request.</p><dl class=\"width-full border color-border-muted color-bg-subtle rounded-2 d-flex flex-column flex-items-center p-3 mt-4\" style=max-width:480px><dt class=text-semibold>URL:<dd class=wb-break-all>ecoresponsable.numerique.gouv.fr<dt class=\"text-semibold mt-2\">IP address:<dd class=wb-break-all>135.232.177.178</dl><footer class=\"mt-4 d-flex flex-justify-center flex-items-center flex-wrap text-small color-fg-muted\"><img src=https://github.github.com/pages-staticassets/lock.svg width=16 height=16 class=flex-shrink-0> <span class=ml-2>Protected by&nbsp;<a href=https://pages.github.com/ class=Link target=_blank>GitHub Pages</a></span></footer></div></div></body></html>\n",
-      "ip": "185.199.111.153",
-      "timestamp": "2026-11-29T06:01:54.263236231Z",
+      "response": "HTTP/1.1 429 Unknown Error\r\nConnection: close\r\nContent-Length: 1521\r\nAccept-Ranges: bytes\r\nContent-Type: text/html; charset=utf-8\r\nDate: Sun, 06 Dec 2026 06:14:26 GMT\r\nRetry-After: 0\r\nServer: Varnish\r\nVia: 1.1 varnish\r\nX-Cache: MISS\r\nX-Cache-Hits: 0\r\nX-Served-By: cache-bur-kbur8200027-BUR\r\n\r\n<!doctype html><html data-color-mode=auto data-light-theme=light data-dark-theme=dark_dimmed><head><title>Rate limit exceeded</title><link href=https://github.github.com/pages-staticassets/primer-tiny.css rel=stylesheet><style>@media (prefers-color-scheme:dark){.gh{filter:brightness(0) saturate(100%) invert(78%) sepia(12%) saturate(315%) hue-rotate(169deg) brightness(95%) contrast(86%)}}</style><meta name=viewport content=\"width=device-width,initial-scale=1,maximum-scale=1\"></head><body><div><div class=\"color-bg-primary width-full d-flex flex-column flex-items-center p-6 text-center\" style=min-height:100vh><img src=https://github.github.com/pages-staticassets/gh.svg width=48 height=48 class=\"color-icon-primary octicon gh\"><h1 class=\"f2-light mt-4\">Rate limit exceeded</h1><p class=mt-2>Please wait a few minutes before retrying your request.</p><dl class=\"width-full border color-border-muted color-bg-subtle rounded-2 d-flex flex-column flex-items-center p-3 mt-4\" style=max-width:480px><dt class=text-semibold>URL:<dd class=wb-break-all>ecoresponsable.numerique.gouv.fr<dt class=\"text-semibold mt-2\">IP address:<dd class=wb-break-all>4.236.94.119</dl><footer class=\"mt-4 d-flex flex-justify-center flex-items-center flex-wrap text-small color-fg-muted\"><img src=https://github.github.com/pages-staticassets/lock.svg width=16 height=16 class=flex-shrink-0> <span class=ml-2>Protected by&nbsp;<a href=https://pages.github.com/ class=Link target=_blank>GitHub Pages</a></span></footer></div></div></body></html>\n",
+      "ip": "185.199.109.153",
+      "timestamp": "2026-12-06T06:14:26.150137763Z",
       "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
       "matcher-status": true
     },
@@ -805,9 +493,321 @@
       "url": "https://ecoresponsable.numerique.gouv.fr",
       "matched-at": "https://ecoresponsable.numerique.gouv.fr",
       "request": "GET / HTTP/1.1\r\nHost: ecoresponsable.numerique.gouv.fr\r\nUser-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)\r\nAccept: */*\r\nAccept-Language: en\r\nAccept-Encoding: gzip\r\n\r\n",
-      "response": "HTTP/1.1 429 Unknown Error\r\nConnection: close\r\nContent-Length: 1524\r\nAccept-Ranges: bytes\r\nContent-Type: text/html; charset=utf-8\r\nDate: Sun, 29 Nov 2026 06:01:54 GMT\r\nRetry-After: 0\r\nServer: Varnish\r\nVia: 1.1 varnish\r\nX-Cache: MISS\r\nX-Cache-Hits: 0\r\nX-Served-By: cache-chi-kmdw8640021-CHI\r\n\r\n<!doctype html><html data-color-mode=auto data-light-theme=light data-dark-theme=dark_dimmed><head><title>Rate limit exceeded</title><link href=https://github.github.com/pages-staticassets/primer-tiny.css rel=stylesheet><style>@media (prefers-color-scheme:dark){.gh{filter:brightness(0) saturate(100%) invert(78%) sepia(12%) saturate(315%) hue-rotate(169deg) brightness(95%) contrast(86%)}}</style><meta name=viewport content=\"width=device-width,initial-scale=1,maximum-scale=1\"></head><body><div><div class=\"color-bg-primary width-full d-flex flex-column flex-items-center p-6 text-center\" style=min-height:100vh><img src=https://github.github.com/pages-staticassets/gh.svg width=48 height=48 class=\"color-icon-primary octicon gh\"><h1 class=\"f2-light mt-4\">Rate limit exceeded</h1><p class=mt-2>Please wait a few minutes before retrying your request.</p><dl class=\"width-full border color-border-muted color-bg-subtle rounded-2 d-flex flex-column flex-items-center p-3 mt-4\" style=max-width:480px><dt class=text-semibold>URL:<dd class=wb-break-all>ecoresponsable.numerique.gouv.fr<dt class=\"text-semibold mt-2\">IP address:<dd class=wb-break-all>135.232.177.178</dl><footer class=\"mt-4 d-flex flex-justify-center flex-items-center flex-wrap text-small color-fg-muted\"><img src=https://github.github.com/pages-staticassets/lock.svg width=16 height=16 class=flex-shrink-0> <span class=ml-2>Protected by&nbsp;<a href=https://pages.github.com/ class=Link target=_blank>GitHub Pages</a></span></footer></div></div></body></html>\n",
-      "ip": "185.199.111.153",
-      "timestamp": "2026-11-29T06:01:54.263969467Z",
+      "response": "HTTP/1.1 429 Unknown Error\r\nConnection: close\r\nContent-Length: 1521\r\nAccept-Ranges: bytes\r\nContent-Type: text/html; charset=utf-8\r\nDate: Sun, 06 Dec 2026 06:14:26 GMT\r\nRetry-After: 0\r\nServer: Varnish\r\nVia: 1.1 varnish\r\nX-Cache: MISS\r\nX-Cache-Hits: 0\r\nX-Served-By: cache-bur-kbur8200027-BUR\r\n\r\n<!doctype html><html data-color-mode=auto data-light-theme=light data-dark-theme=dark_dimmed><head><title>Rate limit exceeded</title><link href=https://github.github.com/pages-staticassets/primer-tiny.css rel=stylesheet><style>@media (prefers-color-scheme:dark){.gh{filter:brightness(0) saturate(100%) invert(78%) sepia(12%) saturate(315%) hue-rotate(169deg) brightness(95%) contrast(86%)}}</style><meta name=viewport content=\"width=device-width,initial-scale=1,maximum-scale=1\"></head><body><div><div class=\"color-bg-primary width-full d-flex flex-column flex-items-center p-6 text-center\" style=min-height:100vh><img src=https://github.github.com/pages-staticassets/gh.svg width=48 height=48 class=\"color-icon-primary octicon gh\"><h1 class=\"f2-light mt-4\">Rate limit exceeded</h1><p class=mt-2>Please wait a few minutes before retrying your request.</p><dl class=\"width-full border color-border-muted color-bg-subtle rounded-2 d-flex flex-column flex-items-center p-3 mt-4\" style=max-width:480px><dt class=text-semibold>URL:<dd class=wb-break-all>ecoresponsable.numerique.gouv.fr<dt class=\"text-semibold mt-2\">IP address:<dd class=wb-break-all>4.236.94.119</dl><footer class=\"mt-4 d-flex flex-justify-center flex-items-center flex-wrap text-small color-fg-muted\"><img src=https://github.github.com/pages-staticassets/lock.svg width=16 height=16 class=flex-shrink-0> <span class=ml-2>Protected by&nbsp;<a href=https://pages.github.com/ class=Link target=_blank>GitHub Pages</a></span></footer></div></div></body></html>\n",
+      "ip": "185.199.109.153",
+      "timestamp": "2026-12-06T06:14:26.150373008Z",
+      "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
+      "matcher-status": true
+    },
+    {
+      "template": "http/misconfiguration/http-missing-security-headers.yaml",
+      "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
+      "template-id": "http-missing-security-headers",
+      "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
+      "info": {
+        "name": "HTTP Missing Security Headers",
+        "author": [
+          "socketz",
+          "geeknik",
+          "g4l1t0",
+          "convisoappsec",
+          "kurohost",
+          "dawid-czarnecki",
+          "forgedhallpass",
+          "jub0bs",
+          "userdehghani",
+          "celbahraoui",
+          "safejulian"
+        ],
+        "tags": [
+          "misconfig",
+          "headers",
+          "generic",
+          "vuln"
+        ],
+        "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
+        "severity": "info",
+        "metadata": {
+          "max-request": 1
+        },
+        "classification": {
+          "cve-id": null,
+          "cwe-id": [
+            "cwe-693"
+          ]
+        }
+      },
+      "matcher-name": "cross-origin-resource-policy",
+      "type": "http",
+      "host": "ecoresponsable.numerique.gouv.fr",
+      "port": "443",
+      "scheme": "https",
+      "url": "https://ecoresponsable.numerique.gouv.fr",
+      "matched-at": "https://ecoresponsable.numerique.gouv.fr",
+      "request": "GET / HTTP/1.1\r\nHost: ecoresponsable.numerique.gouv.fr\r\nUser-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)\r\nAccept: */*\r\nAccept-Language: en\r\nAccept-Encoding: gzip\r\n\r\n",
+      "response": "HTTP/1.1 429 Unknown Error\r\nConnection: close\r\nContent-Length: 1521\r\nAccept-Ranges: bytes\r\nContent-Type: text/html; charset=utf-8\r\nDate: Sun, 06 Dec 2026 06:14:26 GMT\r\nRetry-After: 0\r\nServer: Varnish\r\nVia: 1.1 varnish\r\nX-Cache: MISS\r\nX-Cache-Hits: 0\r\nX-Served-By: cache-bur-kbur8200027-BUR\r\n\r\n<!doctype html><html data-color-mode=auto data-light-theme=light data-dark-theme=dark_dimmed><head><title>Rate limit exceeded</title><link href=https://github.github.com/pages-staticassets/primer-tiny.css rel=stylesheet><style>@media (prefers-color-scheme:dark){.gh{filter:brightness(0) saturate(100%) invert(78%) sepia(12%) saturate(315%) hue-rotate(169deg) brightness(95%) contrast(86%)}}</style><meta name=viewport content=\"width=device-width,initial-scale=1,maximum-scale=1\"></head><body><div><div class=\"color-bg-primary width-full d-flex flex-column flex-items-center p-6 text-center\" style=min-height:100vh><img src=https://github.github.com/pages-staticassets/gh.svg width=48 height=48 class=\"color-icon-primary octicon gh\"><h1 class=\"f2-light mt-4\">Rate limit exceeded</h1><p class=mt-2>Please wait a few minutes before retrying your request.</p><dl class=\"width-full border color-border-muted color-bg-subtle rounded-2 d-flex flex-column flex-items-center p-3 mt-4\" style=max-width:480px><dt class=text-semibold>URL:<dd class=wb-break-all>ecoresponsable.numerique.gouv.fr<dt class=\"text-semibold mt-2\">IP address:<dd class=wb-break-all>4.236.94.119</dl><footer class=\"mt-4 d-flex flex-justify-center flex-items-center flex-wrap text-small color-fg-muted\"><img src=https://github.github.com/pages-staticassets/lock.svg width=16 height=16 class=flex-shrink-0> <span class=ml-2>Protected by&nbsp;<a href=https://pages.github.com/ class=Link target=_blank>GitHub Pages</a></span></footer></div></div></body></html>\n",
+      "ip": "185.199.109.153",
+      "timestamp": "2026-12-06T06:14:26.150598498Z",
+      "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
+      "matcher-status": true
+    },
+    {
+      "template": "http/misconfiguration/http-missing-security-headers.yaml",
+      "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
+      "template-id": "http-missing-security-headers",
+      "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
+      "info": {
+        "name": "HTTP Missing Security Headers",
+        "author": [
+          "socketz",
+          "geeknik",
+          "g4l1t0",
+          "convisoappsec",
+          "kurohost",
+          "dawid-czarnecki",
+          "forgedhallpass",
+          "jub0bs",
+          "userdehghani",
+          "celbahraoui",
+          "safejulian"
+        ],
+        "tags": [
+          "misconfig",
+          "headers",
+          "generic",
+          "vuln"
+        ],
+        "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
+        "severity": "info",
+        "metadata": {
+          "max-request": 1
+        },
+        "classification": {
+          "cve-id": null,
+          "cwe-id": [
+            "cwe-693"
+          ]
+        }
+      },
+      "matcher-name": "content-security-policy",
+      "type": "http",
+      "host": "ecoresponsable.numerique.gouv.fr",
+      "port": "443",
+      "scheme": "https",
+      "url": "https://ecoresponsable.numerique.gouv.fr",
+      "matched-at": "https://ecoresponsable.numerique.gouv.fr",
+      "request": "GET / HTTP/1.1\r\nHost: ecoresponsable.numerique.gouv.fr\r\nUser-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)\r\nAccept: */*\r\nAccept-Language: en\r\nAccept-Encoding: gzip\r\n\r\n",
+      "response": "HTTP/1.1 429 Unknown Error\r\nConnection: close\r\nContent-Length: 1521\r\nAccept-Ranges: bytes\r\nContent-Type: text/html; charset=utf-8\r\nDate: Sun, 06 Dec 2026 06:14:26 GMT\r\nRetry-After: 0\r\nServer: Varnish\r\nVia: 1.1 varnish\r\nX-Cache: MISS\r\nX-Cache-Hits: 0\r\nX-Served-By: cache-bur-kbur8200027-BUR\r\n\r\n<!doctype html><html data-color-mode=auto data-light-theme=light data-dark-theme=dark_dimmed><head><title>Rate limit exceeded</title><link href=https://github.github.com/pages-staticassets/primer-tiny.css rel=stylesheet><style>@media (prefers-color-scheme:dark){.gh{filter:brightness(0) saturate(100%) invert(78%) sepia(12%) saturate(315%) hue-rotate(169deg) brightness(95%) contrast(86%)}}</style><meta name=viewport content=\"width=device-width,initial-scale=1,maximum-scale=1\"></head><body><div><div class=\"color-bg-primary width-full d-flex flex-column flex-items-center p-6 text-center\" style=min-height:100vh><img src=https://github.github.com/pages-staticassets/gh.svg width=48 height=48 class=\"color-icon-primary octicon gh\"><h1 class=\"f2-light mt-4\">Rate limit exceeded</h1><p class=mt-2>Please wait a few minutes before retrying your request.</p><dl class=\"width-full border color-border-muted color-bg-subtle rounded-2 d-flex flex-column flex-items-center p-3 mt-4\" style=max-width:480px><dt class=text-semibold>URL:<dd class=wb-break-all>ecoresponsable.numerique.gouv.fr<dt class=\"text-semibold mt-2\">IP address:<dd class=wb-break-all>4.236.94.119</dl><footer class=\"mt-4 d-flex flex-justify-center flex-items-center flex-wrap text-small color-fg-muted\"><img src=https://github.github.com/pages-staticassets/lock.svg width=16 height=16 class=flex-shrink-0> <span class=ml-2>Protected by&nbsp;<a href=https://pages.github.com/ class=Link target=_blank>GitHub Pages</a></span></footer></div></div></body></html>\n",
+      "ip": "185.199.109.153",
+      "timestamp": "2026-12-06T06:14:26.150822947Z",
+      "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
+      "matcher-status": true
+    },
+    {
+      "template": "http/misconfiguration/http-missing-security-headers.yaml",
+      "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
+      "template-id": "http-missing-security-headers",
+      "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
+      "info": {
+        "name": "HTTP Missing Security Headers",
+        "author": [
+          "socketz",
+          "geeknik",
+          "g4l1t0",
+          "convisoappsec",
+          "kurohost",
+          "dawid-czarnecki",
+          "forgedhallpass",
+          "jub0bs",
+          "userdehghani",
+          "celbahraoui",
+          "safejulian"
+        ],
+        "tags": [
+          "misconfig",
+          "headers",
+          "generic",
+          "vuln"
+        ],
+        "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
+        "severity": "info",
+        "metadata": {
+          "max-request": 1
+        },
+        "classification": {
+          "cve-id": null,
+          "cwe-id": [
+            "cwe-693"
+          ]
+        }
+      },
+      "matcher-name": "permissions-policy",
+      "type": "http",
+      "host": "ecoresponsable.numerique.gouv.fr",
+      "port": "443",
+      "scheme": "https",
+      "url": "https://ecoresponsable.numerique.gouv.fr",
+      "matched-at": "https://ecoresponsable.numerique.gouv.fr",
+      "request": "GET / HTTP/1.1\r\nHost: ecoresponsable.numerique.gouv.fr\r\nUser-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)\r\nAccept: */*\r\nAccept-Language: en\r\nAccept-Encoding: gzip\r\n\r\n",
+      "response": "HTTP/1.1 429 Unknown Error\r\nConnection: close\r\nContent-Length: 1521\r\nAccept-Ranges: bytes\r\nContent-Type: text/html; charset=utf-8\r\nDate: Sun, 06 Dec 2026 06:14:26 GMT\r\nRetry-After: 0\r\nServer: Varnish\r\nVia: 1.1 varnish\r\nX-Cache: MISS\r\nX-Cache-Hits: 0\r\nX-Served-By: cache-bur-kbur8200027-BUR\r\n\r\n<!doctype html><html data-color-mode=auto data-light-theme=light data-dark-theme=dark_dimmed><head><title>Rate limit exceeded</title><link href=https://github.github.com/pages-staticassets/primer-tiny.css rel=stylesheet><style>@media (prefers-color-scheme:dark){.gh{filter:brightness(0) saturate(100%) invert(78%) sepia(12%) saturate(315%) hue-rotate(169deg) brightness(95%) contrast(86%)}}</style><meta name=viewport content=\"width=device-width,initial-scale=1,maximum-scale=1\"></head><body><div><div class=\"color-bg-primary width-full d-flex flex-column flex-items-center p-6 text-center\" style=min-height:100vh><img src=https://github.github.com/pages-staticassets/gh.svg width=48 height=48 class=\"color-icon-primary octicon gh\"><h1 class=\"f2-light mt-4\">Rate limit exceeded</h1><p class=mt-2>Please wait a few minutes before retrying your request.</p><dl class=\"width-full border color-border-muted color-bg-subtle rounded-2 d-flex flex-column flex-items-center p-3 mt-4\" style=max-width:480px><dt class=text-semibold>URL:<dd class=wb-break-all>ecoresponsable.numerique.gouv.fr<dt class=\"text-semibold mt-2\">IP address:<dd class=wb-break-all>4.236.94.119</dl><footer class=\"mt-4 d-flex flex-justify-center flex-items-center flex-wrap text-small color-fg-muted\"><img src=https://github.github.com/pages-staticassets/lock.svg width=16 height=16 class=flex-shrink-0> <span class=ml-2>Protected by&nbsp;<a href=https://pages.github.com/ class=Link target=_blank>GitHub Pages</a></span></footer></div></div></body></html>\n",
+      "ip": "185.199.109.153",
+      "timestamp": "2026-12-06T06:14:26.151061627Z",
+      "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
+      "matcher-status": true
+    },
+    {
+      "template": "http/misconfiguration/http-missing-security-headers.yaml",
+      "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
+      "template-id": "http-missing-security-headers",
+      "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
+      "info": {
+        "name": "HTTP Missing Security Headers",
+        "author": [
+          "socketz",
+          "geeknik",
+          "g4l1t0",
+          "convisoappsec",
+          "kurohost",
+          "dawid-czarnecki",
+          "forgedhallpass",
+          "jub0bs",
+          "userdehghani",
+          "celbahraoui",
+          "safejulian"
+        ],
+        "tags": [
+          "misconfig",
+          "headers",
+          "generic",
+          "vuln"
+        ],
+        "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
+        "severity": "info",
+        "metadata": {
+          "max-request": 1
+        },
+        "classification": {
+          "cve-id": null,
+          "cwe-id": [
+            "cwe-693"
+          ]
+        }
+      },
+      "matcher-name": "x-content-type-options",
+      "type": "http",
+      "host": "ecoresponsable.numerique.gouv.fr",
+      "port": "443",
+      "scheme": "https",
+      "url": "https://ecoresponsable.numerique.gouv.fr",
+      "matched-at": "https://ecoresponsable.numerique.gouv.fr",
+      "request": "GET / HTTP/1.1\r\nHost: ecoresponsable.numerique.gouv.fr\r\nUser-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)\r\nAccept: */*\r\nAccept-Language: en\r\nAccept-Encoding: gzip\r\n\r\n",
+      "response": "HTTP/1.1 429 Unknown Error\r\nConnection: close\r\nContent-Length: 1521\r\nAccept-Ranges: bytes\r\nContent-Type: text/html; charset=utf-8\r\nDate: Sun, 06 Dec 2026 06:14:26 GMT\r\nRetry-After: 0\r\nServer: Varnish\r\nVia: 1.1 varnish\r\nX-Cache: MISS\r\nX-Cache-Hits: 0\r\nX-Served-By: cache-bur-kbur8200027-BUR\r\n\r\n<!doctype html><html data-color-mode=auto data-light-theme=light data-dark-theme=dark_dimmed><head><title>Rate limit exceeded</title><link href=https://github.github.com/pages-staticassets/primer-tiny.css rel=stylesheet><style>@media (prefers-color-scheme:dark){.gh{filter:brightness(0) saturate(100%) invert(78%) sepia(12%) saturate(315%) hue-rotate(169deg) brightness(95%) contrast(86%)}}</style><meta name=viewport content=\"width=device-width,initial-scale=1,maximum-scale=1\"></head><body><div><div class=\"color-bg-primary width-full d-flex flex-column flex-items-center p-6 text-center\" style=min-height:100vh><img src=https://github.github.com/pages-staticassets/gh.svg width=48 height=48 class=\"color-icon-primary octicon gh\"><h1 class=\"f2-light mt-4\">Rate limit exceeded</h1><p class=mt-2>Please wait a few minutes before retrying your request.</p><dl class=\"width-full border color-border-muted color-bg-subtle rounded-2 d-flex flex-column flex-items-center p-3 mt-4\" style=max-width:480px><dt class=text-semibold>URL:<dd class=wb-break-all>ecoresponsable.numerique.gouv.fr<dt class=\"text-semibold mt-2\">IP address:<dd class=wb-break-all>4.236.94.119</dl><footer class=\"mt-4 d-flex flex-justify-center flex-items-center flex-wrap text-small color-fg-muted\"><img src=https://github.github.com/pages-staticassets/lock.svg width=16 height=16 class=flex-shrink-0> <span class=ml-2>Protected by&nbsp;<a href=https://pages.github.com/ class=Link target=_blank>GitHub Pages</a></span></footer></div></div></body></html>\n",
+      "ip": "185.199.109.153",
+      "timestamp": "2026-12-06T06:14:26.151286717Z",
+      "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
+      "matcher-status": true
+    },
+    {
+      "template": "http/misconfiguration/http-missing-security-headers.yaml",
+      "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
+      "template-id": "http-missing-security-headers",
+      "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
+      "info": {
+        "name": "HTTP Missing Security Headers",
+        "author": [
+          "socketz",
+          "geeknik",
+          "g4l1t0",
+          "convisoappsec",
+          "kurohost",
+          "dawid-czarnecki",
+          "forgedhallpass",
+          "jub0bs",
+          "userdehghani",
+          "celbahraoui",
+          "safejulian"
+        ],
+        "tags": [
+          "misconfig",
+          "headers",
+          "generic",
+          "vuln"
+        ],
+        "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
+        "severity": "info",
+        "metadata": {
+          "max-request": 1
+        },
+        "classification": {
+          "cve-id": null,
+          "cwe-id": [
+            "cwe-693"
+          ]
+        }
+      },
+      "matcher-name": "referrer-policy",
+      "type": "http",
+      "host": "ecoresponsable.numerique.gouv.fr",
+      "port": "443",
+      "scheme": "https",
+      "url": "https://ecoresponsable.numerique.gouv.fr",
+      "matched-at": "https://ecoresponsable.numerique.gouv.fr",
+      "request": "GET / HTTP/1.1\r\nHost: ecoresponsable.numerique.gouv.fr\r\nUser-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)\r\nAccept: */*\r\nAccept-Language: en\r\nAccept-Encoding: gzip\r\n\r\n",
+      "response": "HTTP/1.1 429 Unknown Error\r\nConnection: close\r\nContent-Length: 1521\r\nAccept-Ranges: bytes\r\nContent-Type: text/html; charset=utf-8\r\nDate: Sun, 06 Dec 2026 06:14:26 GMT\r\nRetry-After: 0\r\nServer: Varnish\r\nVia: 1.1 varnish\r\nX-Cache: MISS\r\nX-Cache-Hits: 0\r\nX-Served-By: cache-bur-kbur8200027-BUR\r\n\r\n<!doctype html><html data-color-mode=auto data-light-theme=light data-dark-theme=dark_dimmed><head><title>Rate limit exceeded</title><link href=https://github.github.com/pages-staticassets/primer-tiny.css rel=stylesheet><style>@media (prefers-color-scheme:dark){.gh{filter:brightness(0) saturate(100%) invert(78%) sepia(12%) saturate(315%) hue-rotate(169deg) brightness(95%) contrast(86%)}}</style><meta name=viewport content=\"width=device-width,initial-scale=1,maximum-scale=1\"></head><body><div><div class=\"color-bg-primary width-full d-flex flex-column flex-items-center p-6 text-center\" style=min-height:100vh><img src=https://github.github.com/pages-staticassets/gh.svg width=48 height=48 class=\"color-icon-primary octicon gh\"><h1 class=\"f2-light mt-4\">Rate limit exceeded</h1><p class=mt-2>Please wait a few minutes before retrying your request.</p><dl class=\"width-full border color-border-muted color-bg-subtle rounded-2 d-flex flex-column flex-items-center p-3 mt-4\" style=max-width:480px><dt class=text-semibold>URL:<dd class=wb-break-all>ecoresponsable.numerique.gouv.fr<dt class=\"text-semibold mt-2\">IP address:<dd class=wb-break-all>4.236.94.119</dl><footer class=\"mt-4 d-flex flex-justify-center flex-items-center flex-wrap text-small color-fg-muted\"><img src=https://github.github.com/pages-staticassets/lock.svg width=16 height=16 class=flex-shrink-0> <span class=ml-2>Protected by&nbsp;<a href=https://pages.github.com/ class=Link target=_blank>GitHub Pages</a></span></footer></div></div></body></html>\n",
+      "ip": "185.199.109.153",
+      "timestamp": "2026-12-06T06:14:26.151580861Z",
+      "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
+      "matcher-status": true
+    },
+    {
+      "template": "http/misconfiguration/http-missing-security-headers.yaml",
+      "template-url": "https://cloud.projectdiscovery.io/public/http-missing-security-headers",
+      "template-id": "http-missing-security-headers",
+      "template-path": "/home/runner/nuclei-templates/http/misconfiguration/http-missing-security-headers.yaml",
+      "info": {
+        "name": "HTTP Missing Security Headers",
+        "author": [
+          "socketz",
+          "geeknik",
+          "g4l1t0",
+          "convisoappsec",
+          "kurohost",
+          "dawid-czarnecki",
+          "forgedhallpass",
+          "jub0bs",
+          "userdehghani",
+          "celbahraoui",
+          "safejulian"
+        ],
+        "tags": [
+          "misconfig",
+          "headers",
+          "generic",
+          "vuln"
+        ],
+        "description": "This template searches for missing HTTP security headers. The impact of these missing headers can vary.\n",
+        "severity": "info",
+        "metadata": {
+          "max-request": 1
+        },
+        "classification": {
+          "cve-id": null,
+          "cwe-id": [
+            "cwe-693"
+          ]
+        }
+      },
+      "matcher-name": "cross-origin-embedder-policy",
+      "type": "http",
+      "host": "ecoresponsable.numerique.gouv.fr",
+      "port": "443",
+      "scheme": "https",
+      "url": "https://ecoresponsable.numerique.gouv.fr",
+      "matched-at": "https://ecoresponsable.numerique.gouv.fr",
+      "request": "GET / HTTP/1.1\r\nHost: ecoresponsable.numerique.gouv.fr\r\nUser-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)\r\nAccept: */*\r\nAccept-Language: en\r\nAccept-Encoding: gzip\r\n\r\n",
+      "response": "HTTP/1.1 429 Unknown Error\r\nConnection: close\r\nContent-Length: 1521\r\nAccept-Ranges: bytes\r\nContent-Type: text/html; charset=utf-8\r\nDate: Sun, 06 Dec 2026 06:14:26 GMT\r\nRetry-After: 0\r\nServer: Varnish\r\nVia: 1.1 varnish\r\nX-Cache: MISS\r\nX-Cache-Hits: 0\r\nX-Served-By: cache-bur-kbur8200027-BUR\r\n\r\n<!doctype html><html data-color-mode=auto data-light-theme=light data-dark-theme=dark_dimmed><head><title>Rate limit exceeded</title><link href=https://github.github.com/pages-staticassets/primer-tiny.css rel=stylesheet><style>@media (prefers-color-scheme:dark){.gh{filter:brightness(0) saturate(100%) invert(78%) sepia(12%) saturate(315%) hue-rotate(169deg) brightness(95%) contrast(86%)}}</style><meta name=viewport content=\"width=device-width,initial-scale=1,maximum-scale=1\"></head><body><div><div class=\"color-bg-primary width-full d-flex flex-column flex-items-center p-6 text-center\" style=min-height:100vh><img src=https://github.github.com/pages-staticassets/gh.svg width=48 height=48 class=\"color-icon-primary octicon gh\"><h1 class=\"f2-light mt-4\">Rate limit exceeded</h1><p class=mt-2>Please wait a few minutes before retrying your request.</p><dl class=\"width-full border color-border-muted color-bg-subtle rounded-2 d-flex flex-column flex-items-center p-3 mt-4\" style=max-width:480px><dt class=text-semibold>URL:<dd class=wb-break-all>ecoresponsable.numerique.gouv.fr<dt class=\"text-semibold mt-2\">IP address:<dd class=wb-break-all>4.236.94.119</dl><footer class=\"mt-4 d-flex flex-justify-center flex-items-center flex-wrap text-small color-fg-muted\"><img src=https://github.github.com/pages-staticassets/lock.svg width=16 height=16 class=flex-shrink-0> <span class=ml-2>Protected by&nbsp;<a href=https://pages.github.com/ class=Link target=_blank>GitHub Pages</a></span></footer></div></div></body></html>\n",
+      "ip": "185.199.109.153",
+      "timestamp": "2026-12-06T06:14:26.151881144Z",
       "curl-command": "curl -X 'GET' -d '' -H 'Accept: */*' -H 'Accept-Language: en' -H 'User-Agent: Nuclei - Open-source project (github.com/projectdiscovery/nuclei)' 'https://ecoresponsable.numerique.gouv.fr'",
       "matcher-status": true
     },
@@ -839,8 +839,8 @@
       "extracted-results": [
         "Let's Encrypt"
       ],
-      "ip": "185.199.111.153",
-      "timestamp": "2026-11-29T06:02:01.250765972Z",
+      "ip": "185.199.109.153",
+      "timestamp": "2026-12-06T06:14:35.197092908Z",
       "matcher-status": true
     },
     {
@@ -871,8 +871,8 @@
       "extracted-results": [
         "ecoresponsable.numerique.gouv.fr"
       ],
-      "ip": "185.199.111.153",
-      "timestamp": "2026-11-29T06:02:01.25102792Z",
+      "ip": "185.199.109.153",
+      "timestamp": "2026-12-06T06:14:35.197256746Z",
       "matcher-status": true
     }
   ]
