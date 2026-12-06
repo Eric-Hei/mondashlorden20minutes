@@ -9,16 +9,16 @@
     "testsPassed": 5,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Sun, 29 Nov 2026 05:54:15 GMT",
+      "date": "Sun, 06 Dec 2026 06:10:41 GMT",
       "set-cookie": [
-        "bot_mitigation_cookie=S6ZJG37B25QWJBCMIBBADBDGDHQ6XQDLFWFWYAOXJ5CIWQXSS5WJCNOLGEHLCNHZ3DBQVKFC4P7TOVO2B5YMD5X5S7BRZUA442FHH2O6NQDTQYJTKT6Q====; Path=/; SameSite=lax"
+        "bot_mitigation_cookie=Z3QAZNJ546DNNZW5XA2SVRRKMNGFSNJWOVQRMPOC7PHHJWNEYD26WY4XT6KCC2FPAOC6ST72CP4SEV4I4G7HIU7KVQKCD3L7MEXJEZCRRYM3H6FZGZDA====; Path=/; SameSite=lax"
       ],
       "content-type": "text/html",
       "cache-control": "no-store",
       "x-robots-tag": "noindex",
       "vary": "Accept-Encoding",
       "content-length": "206",
-      "x-cp-via": "C2-dab398cd-be0bbe69",
+      "x-cp-via": "C2-a21075b2-be0bbe69",
       "connection": "close"
     }
   },
